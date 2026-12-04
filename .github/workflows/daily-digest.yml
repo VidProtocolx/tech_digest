@@ -9,6 +9,7 @@ permissions:
   contents: write
   pages: write
   id-token: write
+  models: read      # free AI from GitHub Models - no API key needed
 
 concurrency:
   group: digest
@@ -29,7 +30,7 @@ jobs:
           pip install -r backend/requirements.txt
           python backend/build_digest.py
         env:
-          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}   # built in, nothing to set up
 
       - name: Save today's digest to the repo (keeps the archive)
         run: |

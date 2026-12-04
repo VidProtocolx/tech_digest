@@ -20,6 +20,10 @@ frontend/public/data/     <- one JSON per day (last 30 days kept)
 
 ## One-time setup (about 15 minutes)
 
+0. **Move the schedule file into place** (from inside this folder):
+   ```bash
+   mkdir -p .github/workflows && mv daily-digest.yml .github/workflows/
+   ```
 1. **Put it on GitHub.** Make a new repository (private is fine if you have GitHub Pro,
    otherwise public, since Pages on a free account needs a public repo), then from this folder:
    ```bash

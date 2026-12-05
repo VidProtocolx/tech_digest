@@ -1,0 +1,323 @@
+{
+  "overview": "",
+  "top_stories": [],
+  "sections": [
+    {
+      "name": "AI",
+      "stories": [
+        {
+          "title": "The Download: Air-breathing satellites and AI’s drug industry takeover",
+          "summary": "This is today’s edition of The Download, our weekday newsletter that provides a daily dose of what’s going on in the world of technology. Air-breathing engines are in a race for the lowest Earth orbits An international r",
+          "links": [
+            {
+              "source": "MIT Technology Review",
+              "link": "https://www.technologyreview.com/2026/12/04/1150892/the-download-air-breathing-satellites-ai-drug-industry/"
+            }
+          ]
+        },
+        {
+          "title": "Here’s how AI is hijacking the drug industry from the inside",
+          "summary": "In the film Captain Phillips with Tom Hanks, a hungry-looking pirate boards a cargo ship and delivers the memorable, and menacing, line: “I am the captain now.” Lately, Anthropic, the frontier AI lab that went public in ",
+          "links": [
+            {
+              "source": "MIT Technology Review",
+              "link": "https://www.technologyreview.com/2026/12/04/1150713/heres-how-ai-is-hijacking-the-drug-industry-from-the-inside/"
+            }
+          ]
+        },
+        {
+          "title": "Air-breathing engines are in a race for the lowest Earth orbits",
+          "summary": "An international race is on for dominion over very low Earth orbit, the region of space closest to our planet’s atmosphere. Multiple teams are working on technology that will allow satellites to remain in this orbit for ",
+          "links": [
+            {
+              "source": "MIT Technology Review",
+              "link": "https://www.technologyreview.com/2026/12/04/1150807/air-breathing-electric-propulsion-race-for-very-low-earth-orbit/"
+            }
+          ]
+        },
+        {
+          "title": "Expanding AI access for California’s public servants",
+          "summary": "Eligible California state and local agencies can get ChatGPT Enterprise with no monthly platform fee per user and 50% off usage. Learn how to request a quote.",
+          "links": [
+            {
+              "source": "OpenAI",
+              "link": "https://openai.com/index/expanding-ai-access-california-government"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Tech & Startups",
+      "stories": [
+        {
+          "title": "In new SEC filing, Nvidia faults its own bosses as Huang probe continues",
+          "summary": "Explaining why its quarterly report is late, the company pointed to a problem with the \"tone at the top.\"",
+          "links": [
+            {
+              "source": "TechCrunch",
+              "link": "https://techcrunch.com/2026/12/04/in-new-sec-filing-nvidia-faults-its-own-bosses-as-huang-probe-continues/"
+            }
+          ]
+        },
+        {
+          "title": "OpenAI’s annualized revenue reportedly hovers at $50B",
+          "summary": "Revenue was reportedly stagnant for the quarter, but the company also had a billing issue with its two new frontier models, it said, and ad revenue may be improving.",
+          "links": [
+            {
+              "source": "TechCrunch",
+              "link": "https://techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b/"
+            }
+          ]
+        },
+        {
+          "title": "Yo is back to remind us of a time when the internet was fun",
+          "summary": "Yo, the once-viral one-word messenger from 2014 gets a modern reboot with end-to-end encryption, widgets, and more.",
+          "links": [
+            {
+              "source": "TechCrunch",
+              "link": "https://techcrunch.com/2026/12/04/yo-is-back-to-remind-us-of-a-time-when-the-internet-was-fun/"
+            }
+          ]
+        },
+        {
+          "title": "TSMC adds $100B to Arizona factory because everyone is thirsty for chips",
+          "summary": "You want chips? TSMC is going to pour another $100 billion into its new Arizona chip factory.",
+          "links": [
+            {
+              "source": "TechCrunch",
+              "link": "https://techcrunch.com/2026/12/04/tsmc-adds-100b-to-arizona-factory-because-everyone-is-thirsty-for-chips/"
+            }
+          ]
+        },
+        {
+          "title": "OpenAI is restricting its independent evaluators, Apollo Research exec says",
+          "summary": "OpenAI's pilot for hosting independent evaluators in its lab is already running into complaints.",
+          "links": [
+            {
+              "source": "TechCrunch",
+              "link": "https://techcrunch.com/2026/12/04/openai-is-restricting-its-independent-evaluators-apollo-research-exec-says/"
+            }
+          ]
+        },
+        {
+          "title": "India gives global startup investors a clearer tax playbook after Tiger Global setback",
+          "summary": "Months of industry lobbying have led to clarity on how overseas investors claim tax treaty benefits in India.",
+          "links": [
+            {
+              "source": "TechCrunch",
+              "link": "https://techcrunch.com/2026/12/04/india-gives-global-startup-investors-a-clearer-tax-playbook-after-tiger-global-setback/"
+            }
+          ]
+        },
+        {
+          "title": "Jensen Huang’s testimony has made Nvidia’s mess a lot bigger",
+          "summary": "Jensen Huang went to Capitol Hill to shut down a chip-smuggling story and it had the opposite effect.",
+          "links": [
+            {
+              "source": "TechCrunch",
+              "link": "https://techcrunch.com/2026/12/04/jensen-huangs-testimony-has-made-nvidias-mess-a-lot-bigger/"
+            }
+          ]
+        },
+        {
+          "title": "No, Amazon didn’t lay off Goodreads’ entire engineering team (just some of them)",
+          "summary": "The layoffs at the popular book-tracking app have reignited longtime fears that Amazon will eventually abandon Goodreads.",
+          "links": [
+            {
+              "source": "TechCrunch",
+              "link": "https://techcrunch.com/2026/12/04/no-amazon-didnt-lay-off-goodreads-entire-engineering-team-just-some-of-them/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "India",
+      "stories": [
+        {
+          "title": "Kedaara Capital Buys Stake In Mosaic Wellness Through Secondary Deal",
+          "summary": "PE firm Kedaara Capital has acquired a stake in Mosaic Wellness, the parent of consumer health brands Man Matters, Be…",
+          "links": [
+            {
+              "source": "Inc42",
+              "link": "https://inc42.com/buzz/kedaara-capital-buys-stake-in-mosaic-wellness-through-secondary-deal/"
+            }
+          ]
+        },
+        {
+          "title": "[Update] Flipkart Employees Can Sell 5-8% Of Vested ESOPs At ₹713.40 Apiece",
+          "summary": "Update | December 5, 11:26 IST Flipkart’s latest ESOP liquidity programme will allow current employees to liquidate around 5-8% of…",
+          "links": [
+            {
+              "source": "Inc42",
+              "link": "https://inc42.com/buzz/flipkart-kicks-off-esop-buyback-to-rejig-salaries-of-top-executives/"
+            }
+          ]
+        },
+        {
+          "title": "From Astrobase To Secret Alchemist — Indian Startups Raised About $219 Mn This Week",
+          "summary": "After a relatively muted November, Indian startup funding activity bounced back sharply in the first week of December. Homegrown new-age…",
+          "links": [
+            {
+              "source": "Inc42",
+              "link": "https://inc42.com/buzz/from-astrobase-to-secret-alchemist-indian-startups-raised-about-219-mn-this-week/"
+            }
+          ]
+        },
+        {
+          "title": "Flipkart Seeks RBI Nod To Transfer Lending Business To PhonePe: Report",
+          "summary": "Flipkart has reportedly approached the Reserve Bank of India (RBI) to transfer its NBFC licence to PhonePe, as per a…",
+          "links": [
+            {
+              "source": "Inc42",
+              "link": "https://inc42.com/buzz/flipkart-seeks-rbi-nod-to-transfer-lending-business-to-phonepe-report/"
+            }
+          ]
+        },
+        {
+          "title": "Shalimar Paints Receive Exchanges Nod For Infra.Market Share Swap",
+          "summary": "Building materials unicorn Infra.Market moved a step closer to entering the public markets via a reverse merger with listed Shalimar…",
+          "links": [
+            {
+              "source": "Inc42",
+              "link": "https://inc42.com/buzz/shalimar-paints-receive-exchanges-nod-for-infra-market-share-swap/"
+            }
+          ]
+        },
+        {
+          "title": "Razorpay Eyes International, Consumer Business Expansion After Core B2B Turns Profitable",
+          "summary": "IPO-bound fintech unicorn Razorpay is looking to expand its international and consumer businesses after its core India B2B segment turned…",
+          "links": [
+            {
+              "source": "Inc42",
+              "link": "https://inc42.com/buzz/razorpay-eyes-international-consumer-business-expansion-after-core-b2b-turns-profitable/"
+            }
+          ]
+        },
+        {
+          "title": "Govt Puts Aadhaar, NPCI On Cybersecurity Alert, Pushes For PQC Adoption",
+          "summary": "The Central government has reportedly put key digital public infrastructure (DPI) platforms, including Aadhaar and the NPCI, on alert for…",
+          "links": [
+            {
+              "source": "Inc42",
+              "link": "https://inc42.com/buzz/govt-puts-aadhaar-npci-on-cybersecurity-alert-pushes-for-pqc-adoption/"
+            }
+          ]
+        },
+        {
+          "title": "[Update] Travelstack IPO Subscribed 15% On Day 1",
+          "summary": "Update | December 4, 20:00 Travelstack’s IPO received only 15% subscription on first day of bidding, with investors placing bids…",
+          "links": [
+            {
+              "source": "Inc42",
+              "link": "https://inc42.com/buzz/travelstack-ipo-subscribed-15-on-day-1-till-now/"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "date": "2026-12-05",
+  "generated_at": "2026-12-05T08:09:53.390007+00:00",
+  "mode": "simple",
+  "story_count": 83,
+  "jobs": [
+    {
+      "title": "Software Engineer, Developer Relations",
+      "company": "Vultr",
+      "location": "Asia",
+      "tags": [
+        "marketing"
+      ],
+      "link": "https://remoteOK.com/remote-jobs/remote-software-engineer-developer-relations-vultr-1138556"
+    },
+    {
+      "title": "Business Development Representative",
+      "company": "Oscilar",
+      "location": "Latin America",
+      "tags": [
+        "sales"
+      ],
+      "link": "https://remoteOK.com/remote-jobs/remote-business-development-representative-oscilar-1138553"
+    },
+    {
+      "title": "Gestionnaire de comptes techniques principal(e) - Approvisionnement voyage// Senior Technical Account Manager - Travel Supply",
+      "company": "Hopper",
+      "location": "Canada Only",
+      "tags": [
+        "sales"
+      ],
+      "link": "https://remoteOK.com/remote-jobs/remote-gestionnaire-de-comptes-techniques-principale-approvisionnement-voyage-senior-technical-account-manager-travel-supply-hopper-1138552"
+    },
+    {
+      "title": "Staff Engineer, Mobile",
+      "company": "Healthie",
+      "location": "Worldwide",
+      "tags": [
+        "programming"
+      ],
+      "link": "https://remoteOK.com/remote-jobs/remote-staff-engineer-mobile-healthie-1138549"
+    },
+    {
+      "title": "Engineering Manager, Reddit Perspectives",
+      "company": "Reddit",
+      "location": "US Only",
+      "tags": [
+        "programming"
+      ],
+      "link": "https://remoteOK.com/remote-jobs/remote-engineering-manager-reddit-perspectives-reddit-1138548"
+    },
+    {
+      "title": "Sr DevOps Engineer",
+      "company": "BeyondTrust",
+      "location": "Canada Only",
+      "tags": [
+        "programming"
+      ],
+      "link": "https://remoteOK.com/remote-jobs/remote-sr-devops-engineer-beyondtrust-1138546"
+    },
+    {
+      "title": "Sr. Manager, Strategic Program and Project Management",
+      "company": "Coalfire",
+      "location": "US Only",
+      "tags": [
+        "devops"
+      ],
+      "link": "https://remoteOK.com/remote-jobs/remote-sr-manager-strategic-program-and-project-management-coalfire-1138536"
+    },
+    {
+      "title": "Senior Backend Engineer, Core Engagement",
+      "company": "Raya",
+      "location": "US Only",
+      "tags": [
+        "programming"
+      ],
+      "link": "https://remoteOK.com/remote-jobs/remote-senior-backend-engineer-core-engagement-raya-1138533"
+    },
+    {
+      "title": "Infrastructure Engineer",
+      "company": "Maximum Technologies, Inc.",
+      "location": "Toronto",
+      "tags": [
+        "redis",
+        "grafana",
+        "sys admin",
+        "infosec"
+      ],
+      "link": "https://remoteOK.com/remote-jobs/remote-infrastructure-engineer-maximum-technologies-inc-1138532"
+    },
+    {
+      "title": "Technical Consultant Business Central Mid Market",
+      "company": "Ramp",
+      "location": "Remote",
+      "tags": [
+        "consulting",
+        "design",
+        "saas",
+        "embedded"
+      ],
+      "link": "https://remoteOK.com/remote-jobs/remote-technical-consultant-business-central-mid-market-ramp-1138530"
+    }
+  ]
+}

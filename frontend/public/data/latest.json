@@ -4,129 +4,88 @@
   "sections": [
     {
       "name": "AI",
-      "stories": [
-        {
-          "title": "The Download: Air-breathing satellites and AI’s drug industry takeover",
-          "summary": "This is today’s edition of The Download, our weekday newsletter that provides a daily dose of what’s going on in the world of technology. Air-breathing engines are in a race for the lowest Earth orbits An international r",
-          "links": [
-            {
-              "source": "MIT Technology Review",
-              "link": "https://www.technologyreview.com/2026/12/04/1150892/the-download-air-breathing-satellites-ai-drug-industry/"
-            }
-          ]
-        },
-        {
-          "title": "Here’s how AI is hijacking the drug industry from the inside",
-          "summary": "In the film Captain Phillips with Tom Hanks, a hungry-looking pirate boards a cargo ship and delivers the memorable, and menacing, line: “I am the captain now.” Lately, Anthropic, the frontier AI lab that went public in ",
-          "links": [
-            {
-              "source": "MIT Technology Review",
-              "link": "https://www.technologyreview.com/2026/12/04/1150713/heres-how-ai-is-hijacking-the-drug-industry-from-the-inside/"
-            }
-          ]
-        },
-        {
-          "title": "Air-breathing engines are in a race for the lowest Earth orbits",
-          "summary": "An international race is on for dominion over very low Earth orbit, the region of space closest to our planet’s atmosphere. Multiple teams are working on technology that will allow satellites to remain in this orbit for ",
-          "links": [
-            {
-              "source": "MIT Technology Review",
-              "link": "https://www.technologyreview.com/2026/12/04/1150807/air-breathing-electric-propulsion-race-for-very-low-earth-orbit/"
-            }
-          ]
-        },
-        {
-          "title": "Expanding AI access for California’s public servants",
-          "summary": "Eligible California state and local agencies can get ChatGPT Enterprise with no monthly platform fee per user and 50% off usage. Learn how to request a quote.",
-          "links": [
-            {
-              "source": "OpenAI",
-              "link": "https://openai.com/index/expanding-ai-access-california-government"
-            }
-          ]
-        }
-      ]
+      "stories": []
     },
     {
       "name": "Tech & Startups",
       "stories": [
         {
-          "title": "In new SEC filing, Nvidia faults its own bosses as Huang probe continues",
-          "summary": "Explaining why its quarterly report is late, the company pointed to a problem with the \"tone at the top.\"",
+          "title": "OpenAI and Anthropic say newfound cryptography vulnerabilities ‘aren’t an immediate threat’",
+          "summary": "OpenAI and Anthropic released a joint statement discussing recent research that apparently set off alarms at federal security agencies.",
           "links": [
             {
               "source": "TechCrunch",
-              "link": "https://techcrunch.com/2026/12/04/in-new-sec-filing-nvidia-faults-its-own-bosses-as-huang-probe-continues/"
+              "link": "https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/"
             }
           ]
         },
         {
-          "title": "OpenAI’s annualized revenue reportedly hovers at $50B",
-          "summary": "Revenue was reportedly stagnant for the quarter, but the company also had a billing issue with its two new frontier models, it said, and ad revenue may be improving.",
+          "title": "YouTube says it’s cutting off ‘fully AI’ tracks from subscription payouts",
+          "summary": "YouTube stopped short of removing or fully demonetizing AI-generated music.",
           "links": [
             {
               "source": "TechCrunch",
-              "link": "https://techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b/"
+              "link": "https://techcrunch.com/2026/12/05/youtube-says-its-cutting-off-fully-ai-tracks-from-subscription-payouts/"
             }
           ]
         },
         {
-          "title": "Yo is back to remind us of a time when the internet was fun",
-          "summary": "Yo, the once-viral one-word messenger from 2014 gets a modern reboot with end-to-end encryption, widgets, and more.",
+          "title": "XGIMI Elfin Flip 4K projector review: Impressive picture quality in a compact package",
+          "summary": "The Elfin Flip 4K is cheaper than most 4K triple-laser projectors, which I think makes it a great option for those just getting started with laser projectors.",
           "links": [
             {
               "source": "TechCrunch",
-              "link": "https://techcrunch.com/2026/12/04/yo-is-back-to-remind-us-of-a-time-when-the-internet-was-fun/"
+              "link": "https://techcrunch.com/2026/12/05/xgimi-elfin-flip-4k-projector-review-impressive-picture-quality-in-a-compact-package/"
             }
           ]
         },
         {
-          "title": "TSMC adds $100B to Arizona factory because everyone is thirsty for chips",
-          "summary": "You want chips? TSMC is going to pour another $100 billion into its new Arizona chip factory.",
+          "title": "Jensen Huang does not recall",
+          "summary": "Nvidia CEO Jensen Huang said, “I do not recall” 138 times and “I don’t know” 122 times during his closed door congressional testimony.",
           "links": [
             {
               "source": "TechCrunch",
-              "link": "https://techcrunch.com/2026/12/04/tsmc-adds-100b-to-arizona-factory-because-everyone-is-thirsty-for-chips/"
+              "link": "https://techcrunch.com/2026/12/05/jensen-huang-does-not-recall/"
             }
           ]
         },
         {
-          "title": "OpenAI is restricting its independent evaluators, Apollo Research exec says",
-          "summary": "OpenAI's pilot for hosting independent evaluators in its lab is already running into complaints.",
+          "title": "Pebble’s $75 ring puts AI agents at your fingertips",
+          "summary": "Pebble's Index 01 can take good notes and reminders, even if you don't use AI.",
           "links": [
             {
               "source": "TechCrunch",
-              "link": "https://techcrunch.com/2026/12/04/openai-is-restricting-its-independent-evaluators-apollo-research-exec-says/"
+              "link": "https://techcrunch.com/2026/12/05/pebbles-75-ring-puts-ai-agents-at-your-fingertips/"
             }
           ]
         },
         {
-          "title": "India gives global startup investors a clearer tax playbook after Tiger Global setback",
-          "summary": "Months of industry lobbying have led to clarity on how overseas investors claim tax treaty benefits in India.",
+          "title": "8 more iPhone Duo apps that put its foldable screen to good use",
+          "summary": "With 400,000 apps now optimized for the iPhone Duo, indie developers continue to surprise us with creative uses for Apple's foldable.",
           "links": [
             {
               "source": "TechCrunch",
-              "link": "https://techcrunch.com/2026/12/04/india-gives-global-startup-investors-a-clearer-tax-playbook-after-tiger-global-setback/"
+              "link": "https://techcrunch.com/2026/12/05/8-more-iphone-duo-apps-that-put-its-foldable-screen-to-good-use/"
             }
           ]
         },
         {
-          "title": "Jensen Huang’s testimony has made Nvidia’s mess a lot bigger",
-          "summary": "Jensen Huang went to Capitol Hill to shut down a chip-smuggling story and it had the opposite effect.",
+          "title": "Brooklyn art space faces backlash after hosting Palantir holiday party",
+          "summary": "Pioneer Works, a non-profit arts venue in Red Hook, Brooklyn, is facing intense backlash and has been forced to apologize after hosting Palantir's holiday party. Dozens of artists, including residents like DJ Haram, have",
           "links": [
             {
-              "source": "TechCrunch",
-              "link": "https://techcrunch.com/2026/12/04/jensen-huangs-testimony-has-made-nvidias-mess-a-lot-bigger/"
+              "source": "The Verge",
+              "link": "https://www.theverge.com/ai-artificial-intelligence/1050956/brooklyn-art-space-faces-backlash-after-hosting-palantir-holiday-party"
             }
           ]
         },
         {
-          "title": "No, Amazon didn’t lay off Goodreads’ entire engineering team (just some of them)",
-          "summary": "The layoffs at the popular book-tracking app have reignited longtime fears that Amazon will eventually abandon Goodreads.",
+          "title": "Yo, one of the most pointless apps ever, is back",
+          "summary": "A decade after it originally shut down, Yo is back. In 2014, one of the silliest apps ever created, Yo, debuted. It allowed you to send a \"yo\" to a friend - literally just the word \"yo\" - and then they could send one bac",
           "links": [
             {
-              "source": "TechCrunch",
-              "link": "https://techcrunch.com/2026/12/04/no-amazon-didnt-lay-off-goodreads-entire-engineering-team-just-some-of-them/"
+              "source": "The Verge",
+              "link": "https://www.theverge.com/tech/1050940/yo-social-app-back"
             }
           ]
         }
@@ -136,188 +95,182 @@
       "name": "India",
       "stories": [
         {
-          "title": "Kedaara Capital Buys Stake In Mosaic Wellness Through Secondary Deal",
-          "summary": "PE firm Kedaara Capital has acquired a stake in Mosaic Wellness, the parent of consumer health brands Man Matters, Be…",
+          "title": "Rocket Crash: Reality Check For India’s AI Dream",
+          "summary": "Five months is a long time in the world of AI. Long enough to build a product, acquire a million…",
           "links": [
             {
               "source": "Inc42",
-              "link": "https://inc42.com/buzz/kedaara-capital-buys-stake-in-mosaic-wellness-through-secondary-deal/"
+              "link": "https://inc42.com/features/rocket-crash-reality-check-for-indias-ai-dream/"
             }
           ]
         },
         {
-          "title": "[Update] Flipkart Employees Can Sell 5-8% Of Vested ESOPs At ₹713.40 Apiece",
-          "summary": "Update | December 5, 11:26 IST Flipkart’s latest ESOP liquidity programme will allow current employees to liquidate around 5-8% of…",
+          "title": "Passing The Baton: Top Founder And CEO Exits In 2026",
+          "summary": "A host of high-profile departures reshaped India’s startup ecosystem this year. From Bengaluru to Gurugram, listed new-age tech companies, unicorns…",
           "links": [
             {
               "source": "Inc42",
-              "link": "https://inc42.com/buzz/flipkart-kicks-off-esop-buyback-to-rejig-salaries-of-top-executives/"
+              "link": "https://inc42.com/buzz/passing-the-baton-top-founder-and-ceo-exits-in-2026/"
             }
           ]
         },
         {
-          "title": "From Astrobase To Secret Alchemist — Indian Startups Raised About $219 Mn This Week",
-          "summary": "After a relatively muted November, Indian startup funding activity bounced back sharply in the first week of December. Homegrown new-age…",
+          "title": "Alienkind Logs ₹5.8 Cr Loss On ₹6.5 Cr Revenue In FY26",
+          "summary": "Gen Z-focused quick service restaurant (QSR) chain Alienkind reported an operating revenue of ₹6.5 Cr in FY26, its first full…",
           "links": [
             {
               "source": "Inc42",
-              "link": "https://inc42.com/buzz/from-astrobase-to-secret-alchemist-indian-startups-raised-about-219-mn-this-week/"
+              "link": "https://inc42.com/buzz/alienkind-logs-%e2%82%b95-8-cr-loss-on-%e2%82%b96-5-cr-revenue-in-fy26/"
             }
           ]
         },
         {
-          "title": "Flipkart Seeks RBI Nod To Transfer Lending Business To PhonePe: Report",
-          "summary": "Flipkart has reportedly approached the Reserve Bank of India (RBI) to transfer its NBFC licence to PhonePe, as per a…",
+          "title": "After Tiger Global Ruling, Can Revised Tax Treaty Rules Ease Investor Concerns?",
+          "summary": "The Central Board of Direct Taxes (CBDT) has revised the rules for foreign investors seeking tax treaty benefits, a move…",
           "links": [
             {
               "source": "Inc42",
-              "link": "https://inc42.com/buzz/flipkart-seeks-rbi-nod-to-transfer-lending-business-to-phonepe-report/"
+              "link": "https://inc42.com/buzz/after-tiger-global-ruling-can-new-tax-treaty-rules-ease-investor-concerns/"
             }
           ]
         },
         {
-          "title": "Shalimar Paints Receive Exchanges Nod For Infra.Market Share Swap",
-          "summary": "Building materials unicorn Infra.Market moved a step closer to entering the public markets via a reverse merger with listed Shalimar…",
+          "title": "Indian Soonicorn Tracker: List Of India’s Unicorns Of Tomorrow",
+          "summary": "The days when almost every other fast-growing startup could attract large investor cheques are over. After multiple instances of corporate…",
           "links": [
             {
               "source": "Inc42",
-              "link": "https://inc42.com/buzz/shalimar-paints-receive-exchanges-nod-for-infra-market-share-swap/"
+              "link": "https://inc42.com/features/indian-soonicorn-tracker-list-of-indias-unicorns-of-tomorrow/"
             }
           ]
         },
         {
-          "title": "Razorpay Eyes International, Consumer Business Expansion After Core B2B Turns Profitable",
-          "summary": "IPO-bound fintech unicorn Razorpay is looking to expand its international and consumer businesses after its core India B2B segment turned…",
+          "title": "Groww, PhysicsWallah Gain As New-Age Tech Stocks Add $4 Bn In M-Cap This Week",
+          "summary": "A majority of new-age tech stocks advanced this week, although gains across the pack contrasted with sharp declines in some…",
           "links": [
             {
               "source": "Inc42",
-              "link": "https://inc42.com/buzz/razorpay-eyes-international-consumer-business-expansion-after-core-b2b-turns-profitable/"
+              "link": "https://inc42.com/buzz/groww-physicswallah-gain-as-new-age-tech-stocks-add-4-bn-in-m-cap-this-week/"
             }
           ]
         },
         {
-          "title": "Govt Puts Aadhaar, NPCI On Cybersecurity Alert, Pushes For PQC Adoption",
-          "summary": "The Central government has reportedly put key digital public infrastructure (DPI) platforms, including Aadhaar and the NPCI, on alert for…",
+          "title": "Indian Listed New-Age Tech Company Tracker: Market Cap, Revenue & More",
+          "summary": "For years, we at Inc42 have tracked the Indian tech startup ecosystem and seen it grow from a kid to…",
           "links": [
             {
               "source": "Inc42",
-              "link": "https://inc42.com/buzz/govt-puts-aadhaar-npci-on-cybersecurity-alert-pushes-for-pqc-adoption/"
+              "link": "https://inc42.com/features/indian-listed-new-age-tech-company-tracker-market-cap-revenue-more/"
             }
           ]
         },
         {
-          "title": "[Update] Travelstack IPO Subscribed 15% On Day 1",
-          "summary": "Update | December 4, 20:00 Travelstack’s IPO received only 15% subscription on first day of bidding, with investors placing bids…",
+          "title": "Madhuri Dixit’s Son Ryan Nene’s AI Startup Interlatent Secures Y Combinator Backing",
+          "summary": "AI startup Interlatent, cofounded by actor Madhuri Dixit’s son Ryan Nene, announced that it has secured backing from US startup…",
           "links": [
             {
               "source": "Inc42",
-              "link": "https://inc42.com/buzz/travelstack-ipo-subscribed-15-on-day-1-till-now/"
+              "link": "https://inc42.com/buzz/madhuri-dixits-son-ryan-nenes-ai-startup-interlatent-secures-y-combinator-backing/"
             }
           ]
         }
       ]
     }
   ],
-  "date": "2026-12-05",
-  "generated_at": "2026-12-05T08:09:53.390007+00:00",
+  "date": "2026-12-06",
+  "generated_at": "2026-12-06T07:54:52.435742+00:00",
   "mode": "simple",
-  "story_count": 83,
+  "story_count": 44,
   "jobs": [
     {
-      "title": "Software Engineer, Developer Relations",
-      "company": "Vultr",
+      "title": "Senior GRC & Customer Trust Engineer",
+      "company": "Lattice",
+      "location": "Canada Only",
+      "tags": [
+        "programming"
+      ],
+      "link": "https://remoteOK.com/remote-jobs/remote-senior-grc-customer-trust-engineer-lattice-1138595"
+    },
+    {
+      "title": "Senior Client Partner App Dev, APAC",
+      "company": "Reddit",
       "location": "Asia",
+      "tags": [
+        "sales"
+      ],
+      "link": "https://remoteOK.com/remote-jobs/remote-senior-client-partner-app-dev-apac-reddit-1138589"
+    },
+    {
+      "title": "Senior Client Account Manager App Dev, APAC",
+      "company": "Reddit",
+      "location": "Asia",
+      "tags": [
+        "sales"
+      ],
+      "link": "https://remoteOK.com/remote-jobs/remote-senior-client-account-manager-app-dev-apac-reddit-1138588"
+    },
+    {
+      "title": "Senior Account Executive App Dev, APAC",
+      "company": "Reddit",
+      "location": "Asia",
+      "tags": [
+        "sales"
+      ],
+      "link": "https://remoteOK.com/remote-jobs/remote-senior-account-executive-app-dev-apac-reddit-1138585"
+    },
+    {
+      "title": "Head of Global Campaigns",
+      "company": "Asana",
+      "location": "Worldwide",
       "tags": [
         "marketing"
       ],
-      "link": "https://remoteOK.com/remote-jobs/remote-software-engineer-developer-relations-vultr-1138556"
+      "link": "https://remoteOK.com/remote-jobs/remote-head-of-global-campaigns-asana-1138584"
     },
     {
-      "title": "Business Development Representative",
-      "company": "Oscilar",
-      "location": "Latin America",
-      "tags": [
-        "sales"
-      ],
-      "link": "https://remoteOK.com/remote-jobs/remote-business-development-representative-oscilar-1138553"
-    },
-    {
-      "title": "Gestionnaire de comptes techniques principal(e) - Approvisionnement voyage// Senior Technical Account Manager - Travel Supply",
-      "company": "Hopper",
-      "location": "Canada Only",
-      "tags": [
-        "sales"
-      ],
-      "link": "https://remoteOK.com/remote-jobs/remote-gestionnaire-de-comptes-techniques-principale-approvisionnement-voyage-senior-technical-account-manager-travel-supply-hopper-1138552"
-    },
-    {
-      "title": "Staff Engineer, Mobile",
-      "company": "Healthie",
-      "location": "Worldwide",
-      "tags": [
-        "programming"
-      ],
-      "link": "https://remoteOK.com/remote-jobs/remote-staff-engineer-mobile-healthie-1138549"
-    },
-    {
-      "title": "Engineering Manager, Reddit Perspectives",
-      "company": "Reddit",
-      "location": "US Only",
-      "tags": [
-        "programming"
-      ],
-      "link": "https://remoteOK.com/remote-jobs/remote-engineering-manager-reddit-perspectives-reddit-1138548"
-    },
-    {
-      "title": "Sr DevOps Engineer",
-      "company": "BeyondTrust",
+      "title": "Senior Staff Engineer",
+      "company": "Nagarro",
       "location": "Canada Only",
       "tags": [
         "programming"
       ],
-      "link": "https://remoteOK.com/remote-jobs/remote-sr-devops-engineer-beyondtrust-1138546"
+      "link": "https://remoteOK.com/remote-jobs/remote-senior-staff-engineer-nagarro-1138574"
     },
     {
-      "title": "Sr. Manager, Strategic Program and Project Management",
-      "company": "Coalfire",
-      "location": "US Only",
+      "title": "Client Development Manager",
+      "company": "Sibylline Ltd",
+      "location": "UK Only",
       "tags": [
-        "devops"
+        "sales"
       ],
-      "link": "https://remoteOK.com/remote-jobs/remote-sr-manager-strategic-program-and-project-management-coalfire-1138536"
+      "link": "https://remoteOK.com/remote-jobs/remote-client-development-manager-sibylline-ltd-1138564"
     },
     {
-      "title": "Senior Backend Engineer, Core Engagement",
-      "company": "Raya",
+      "title": "Junior Performance Marketer (Remote - Ukraine)",
+      "company": "EverAI",
+      "location": "Europe",
+      "tags": [
+        "programming"
+      ],
+      "link": "https://remoteOK.com/remote-jobs/remote-junior-performance-marketer-remote-ukraine-everai-1138561"
+    },
+    {
+      "title": "Device Fingerprint - Researcher",
+      "company": "Sardine",
       "location": "US Only",
       "tags": [
         "programming"
       ],
-      "link": "https://remoteOK.com/remote-jobs/remote-senior-backend-engineer-core-engagement-raya-1138533"
+      "link": "https://remoteOK.com/remote-jobs/remote-device-fingerprint-researcher-sardine-1138560"
     },
     {
-      "title": "Infrastructure Engineer",
-      "company": "Maximum Technologies, Inc.",
-      "location": "Toronto",
+      "title": "Principal Software Engineer, Runtime (Seattle Preferred)",
+      "company": "Docker",
+      "location": "US Only",
       "tags": [
-        "redis",
-        "grafana",
-        "sys admin",
-        "infosec"
+        "programming"
       ],
-      "link": "https://remoteOK.com/remote-jobs/remote-infrastructure-engineer-maximum-technologies-inc-1138532"
-    },
-    {
-      "title": "Technical Consultant Business Central Mid Market",
-      "company": "Ramp",
-      "location": "Remote",
-      "tags": [
-        "consulting",
-        "design",
-        "saas",
-        "embedded"
-      ],
-      "link": "https://remoteOK.com/remote-jobs/remote-technical-consultant-business-central-mid-market-ramp-1138530"
+      "link": "https://remoteOK.com/remote-jobs/remote-principal-software-engineer-runtime-seattle-preferred-docker-1138559"
     }
   ]
 }

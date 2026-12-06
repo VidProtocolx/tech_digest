@@ -1,0 +1,276 @@
+{
+  "overview": "",
+  "top_stories": [],
+  "sections": [
+    {
+      "name": "AI",
+      "stories": []
+    },
+    {
+      "name": "Tech & Startups",
+      "stories": [
+        {
+          "title": "OpenAI and Anthropic say newfound cryptography vulnerabilities ‘aren’t an immediate threat’",
+          "summary": "OpenAI and Anthropic released a joint statement discussing recent research that apparently set off alarms at federal security agencies.",
+          "links": [
+            {
+              "source": "TechCrunch",
+              "link": "https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/"
+            }
+          ]
+        },
+        {
+          "title": "YouTube says it’s cutting off ‘fully AI’ tracks from subscription payouts",
+          "summary": "YouTube stopped short of removing or fully demonetizing AI-generated music.",
+          "links": [
+            {
+              "source": "TechCrunch",
+              "link": "https://techcrunch.com/2026/12/05/youtube-says-its-cutting-off-fully-ai-tracks-from-subscription-payouts/"
+            }
+          ]
+        },
+        {
+          "title": "XGIMI Elfin Flip 4K projector review: Impressive picture quality in a compact package",
+          "summary": "The Elfin Flip 4K is cheaper than most 4K triple-laser projectors, which I think makes it a great option for those just getting started with laser projectors.",
+          "links": [
+            {
+              "source": "TechCrunch",
+              "link": "https://techcrunch.com/2026/12/05/xgimi-elfin-flip-4k-projector-review-impressive-picture-quality-in-a-compact-package/"
+            }
+          ]
+        },
+        {
+          "title": "Jensen Huang does not recall",
+          "summary": "Nvidia CEO Jensen Huang said, “I do not recall” 138 times and “I don’t know” 122 times during his closed door congressional testimony.",
+          "links": [
+            {
+              "source": "TechCrunch",
+              "link": "https://techcrunch.com/2026/12/05/jensen-huang-does-not-recall/"
+            }
+          ]
+        },
+        {
+          "title": "Pebble’s $75 ring puts AI agents at your fingertips",
+          "summary": "Pebble's Index 01 can take good notes and reminders, even if you don't use AI.",
+          "links": [
+            {
+              "source": "TechCrunch",
+              "link": "https://techcrunch.com/2026/12/05/pebbles-75-ring-puts-ai-agents-at-your-fingertips/"
+            }
+          ]
+        },
+        {
+          "title": "8 more iPhone Duo apps that put its foldable screen to good use",
+          "summary": "With 400,000 apps now optimized for the iPhone Duo, indie developers continue to surprise us with creative uses for Apple's foldable.",
+          "links": [
+            {
+              "source": "TechCrunch",
+              "link": "https://techcrunch.com/2026/12/05/8-more-iphone-duo-apps-that-put-its-foldable-screen-to-good-use/"
+            }
+          ]
+        },
+        {
+          "title": "Brooklyn art space faces backlash after hosting Palantir holiday party",
+          "summary": "Pioneer Works, a non-profit arts venue in Red Hook, Brooklyn, is facing intense backlash and has been forced to apologize after hosting Palantir's holiday party. Dozens of artists, including residents like DJ Haram, have",
+          "links": [
+            {
+              "source": "The Verge",
+              "link": "https://www.theverge.com/ai-artificial-intelligence/1050956/brooklyn-art-space-faces-backlash-after-hosting-palantir-holiday-party"
+            }
+          ]
+        },
+        {
+          "title": "Yo, one of the most pointless apps ever, is back",
+          "summary": "A decade after it originally shut down, Yo is back. In 2014, one of the silliest apps ever created, Yo, debuted. It allowed you to send a \"yo\" to a friend - literally just the word \"yo\" - and then they could send one bac",
+          "links": [
+            {
+              "source": "The Verge",
+              "link": "https://www.theverge.com/tech/1050940/yo-social-app-back"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "India",
+      "stories": [
+        {
+          "title": "Rocket Crash: Reality Check For India’s AI Dream",
+          "summary": "Five months is a long time in the world of AI. Long enough to build a product, acquire a million…",
+          "links": [
+            {
+              "source": "Inc42",
+              "link": "https://inc42.com/features/rocket-crash-reality-check-for-indias-ai-dream/"
+            }
+          ]
+        },
+        {
+          "title": "Passing The Baton: Top Founder And CEO Exits In 2026",
+          "summary": "A host of high-profile departures reshaped India’s startup ecosystem this year. From Bengaluru to Gurugram, listed new-age tech companies, unicorns…",
+          "links": [
+            {
+              "source": "Inc42",
+              "link": "https://inc42.com/buzz/passing-the-baton-top-founder-and-ceo-exits-in-2026/"
+            }
+          ]
+        },
+        {
+          "title": "Alienkind Logs ₹5.8 Cr Loss On ₹6.5 Cr Revenue In FY26",
+          "summary": "Gen Z-focused quick service restaurant (QSR) chain Alienkind reported an operating revenue of ₹6.5 Cr in FY26, its first full…",
+          "links": [
+            {
+              "source": "Inc42",
+              "link": "https://inc42.com/buzz/alienkind-logs-%e2%82%b95-8-cr-loss-on-%e2%82%b96-5-cr-revenue-in-fy26/"
+            }
+          ]
+        },
+        {
+          "title": "After Tiger Global Ruling, Can Revised Tax Treaty Rules Ease Investor Concerns?",
+          "summary": "The Central Board of Direct Taxes (CBDT) has revised the rules for foreign investors seeking tax treaty benefits, a move…",
+          "links": [
+            {
+              "source": "Inc42",
+              "link": "https://inc42.com/buzz/after-tiger-global-ruling-can-new-tax-treaty-rules-ease-investor-concerns/"
+            }
+          ]
+        },
+        {
+          "title": "Indian Soonicorn Tracker: List Of India’s Unicorns Of Tomorrow",
+          "summary": "The days when almost every other fast-growing startup could attract large investor cheques are over. After multiple instances of corporate…",
+          "links": [
+            {
+              "source": "Inc42",
+              "link": "https://inc42.com/features/indian-soonicorn-tracker-list-of-indias-unicorns-of-tomorrow/"
+            }
+          ]
+        },
+        {
+          "title": "Groww, PhysicsWallah Gain As New-Age Tech Stocks Add $4 Bn In M-Cap This Week",
+          "summary": "A majority of new-age tech stocks advanced this week, although gains across the pack contrasted with sharp declines in some…",
+          "links": [
+            {
+              "source": "Inc42",
+              "link": "https://inc42.com/buzz/groww-physicswallah-gain-as-new-age-tech-stocks-add-4-bn-in-m-cap-this-week/"
+            }
+          ]
+        },
+        {
+          "title": "Indian Listed New-Age Tech Company Tracker: Market Cap, Revenue & More",
+          "summary": "For years, we at Inc42 have tracked the Indian tech startup ecosystem and seen it grow from a kid to…",
+          "links": [
+            {
+              "source": "Inc42",
+              "link": "https://inc42.com/features/indian-listed-new-age-tech-company-tracker-market-cap-revenue-more/"
+            }
+          ]
+        },
+        {
+          "title": "Madhuri Dixit’s Son Ryan Nene’s AI Startup Interlatent Secures Y Combinator Backing",
+          "summary": "AI startup Interlatent, cofounded by actor Madhuri Dixit’s son Ryan Nene, announced that it has secured backing from US startup…",
+          "links": [
+            {
+              "source": "Inc42",
+              "link": "https://inc42.com/buzz/madhuri-dixits-son-ryan-nenes-ai-startup-interlatent-secures-y-combinator-backing/"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "date": "2026-12-06",
+  "generated_at": "2026-12-06T07:54:52.435742+00:00",
+  "mode": "simple",
+  "story_count": 44,
+  "jobs": [
+    {
+      "title": "Senior GRC & Customer Trust Engineer",
+      "company": "Lattice",
+      "location": "Canada Only",
+      "tags": [
+        "programming"
+      ],
+      "link": "https://remoteOK.com/remote-jobs/remote-senior-grc-customer-trust-engineer-lattice-1138595"
+    },
+    {
+      "title": "Senior Client Partner App Dev, APAC",
+      "company": "Reddit",
+      "location": "Asia",
+      "tags": [
+        "sales"
+      ],
+      "link": "https://remoteOK.com/remote-jobs/remote-senior-client-partner-app-dev-apac-reddit-1138589"
+    },
+    {
+      "title": "Senior Client Account Manager App Dev, APAC",
+      "company": "Reddit",
+      "location": "Asia",
+      "tags": [
+        "sales"
+      ],
+      "link": "https://remoteOK.com/remote-jobs/remote-senior-client-account-manager-app-dev-apac-reddit-1138588"
+    },
+    {
+      "title": "Senior Account Executive App Dev, APAC",
+      "company": "Reddit",
+      "location": "Asia",
+      "tags": [
+        "sales"
+      ],
+      "link": "https://remoteOK.com/remote-jobs/remote-senior-account-executive-app-dev-apac-reddit-1138585"
+    },
+    {
+      "title": "Head of Global Campaigns",
+      "company": "Asana",
+      "location": "Worldwide",
+      "tags": [
+        "marketing"
+      ],
+      "link": "https://remoteOK.com/remote-jobs/remote-head-of-global-campaigns-asana-1138584"
+    },
+    {
+      "title": "Senior Staff Engineer",
+      "company": "Nagarro",
+      "location": "Canada Only",
+      "tags": [
+        "programming"
+      ],
+      "link": "https://remoteOK.com/remote-jobs/remote-senior-staff-engineer-nagarro-1138574"
+    },
+    {
+      "title": "Client Development Manager",
+      "company": "Sibylline Ltd",
+      "location": "UK Only",
+      "tags": [
+        "sales"
+      ],
+      "link": "https://remoteOK.com/remote-jobs/remote-client-development-manager-sibylline-ltd-1138564"
+    },
+    {
+      "title": "Junior Performance Marketer (Remote - Ukraine)",
+      "company": "EverAI",
+      "location": "Europe",
+      "tags": [
+        "programming"
+      ],
+      "link": "https://remoteOK.com/remote-jobs/remote-junior-performance-marketer-remote-ukraine-everai-1138561"
+    },
+    {
+      "title": "Device Fingerprint - Researcher",
+      "company": "Sardine",
+      "location": "US Only",
+      "tags": [
+        "programming"
+      ],
+      "link": "https://remoteOK.com/remote-jobs/remote-device-fingerprint-researcher-sardine-1138560"
+    },
+    {
+      "title": "Principal Software Engineer, Runtime (Seattle Preferred)",
+      "company": "Docker",
+      "location": "US Only",
+      "tags": [
+        "programming"
+      ],
+      "link": "https://remoteOK.com/remote-jobs/remote-principal-software-engineer-runtime-seattle-preferred-docker-1138559"
+    }
+  ]
+}

@@ -10,82 +10,82 @@
       "name": "Tech & Startups",
       "stories": [
         {
-          "title": "OpenAI and Anthropic say newfound cryptography vulnerabilities ‘aren’t an immediate threat’",
-          "summary": "OpenAI and Anthropic released a joint statement discussing recent research that apparently set off alarms at federal security agencies.",
+          "title": "Vibe-coding startup Anything shuts down its AI app builder a year after reaching $100M valuation",
+          "summary": "Anything is recommending that its app-building customers migrate to rival Replit.",
           "links": [
             {
               "source": "TechCrunch",
-              "link": "https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/"
+              "link": "https://techcrunch.com/2026/12/06/vibe-coding-startup-anything-shuts-down-its-ai-app-builder-a-year-after-reaching-100m-valuation/"
             }
           ]
         },
         {
-          "title": "YouTube says it’s cutting off ‘fully AI’ tracks from subscription payouts",
-          "summary": "YouTube stopped short of removing or fully demonetizing AI-generated music.",
+          "title": "SNL lampoons the ‘bipartisan whoopass’ of Jensen Huang’s Senate hearing",
+          "summary": "This was probably inevitable.",
           "links": [
             {
               "source": "TechCrunch",
-              "link": "https://techcrunch.com/2026/12/05/youtube-says-its-cutting-off-fully-ai-tracks-from-subscription-payouts/"
+              "link": "https://techcrunch.com/2026/12/06/snl-lampoons-the-bipartisan-whoopass-of-jensen-huangs-senate-hearing/"
             }
           ]
         },
         {
-          "title": "XGIMI Elfin Flip 4K projector review: Impressive picture quality in a compact package",
-          "summary": "The Elfin Flip 4K is cheaper than most 4K triple-laser projectors, which I think makes it a great option for those just getting started with laser projectors.",
+          "title": "Attorney General Todd Blanche doesn’t think Nvidia committed any crimes",
+          "summary": "The U.S. attorney general appeared on multiple Sunday news shows to defend Nvidia.",
           "links": [
             {
               "source": "TechCrunch",
-              "link": "https://techcrunch.com/2026/12/05/xgimi-elfin-flip-4k-projector-review-impressive-picture-quality-in-a-compact-package/"
+              "link": "https://techcrunch.com/2026/12/06/attorney-general-todd-blanche-doesnt-think-nvidia-committed-any-crimes/"
             }
           ]
         },
         {
-          "title": "Jensen Huang does not recall",
-          "summary": "Nvidia CEO Jensen Huang said, “I do not recall” 138 times and “I don’t know” 122 times during his closed door congressional testimony.",
+          "title": "TechCrunch Mobility: Motional CEO on Zoox, AI, and Hyundai’s role in scaling robotaxis",
+          "summary": "Welcome back to TechCrunch Mobility, your hub for the future of transportation and, now more than ever, the role AI is playing in it.",
           "links": [
             {
               "source": "TechCrunch",
-              "link": "https://techcrunch.com/2026/12/05/jensen-huang-does-not-recall/"
+              "link": "https://techcrunch.com/2026/12/06/techcrunch-mobility-motional-ceo-on-zoox-ai-and-hyundais-role-in-scaling-robotaxis/"
             }
           ]
         },
         {
-          "title": "Pebble’s $75 ring puts AI agents at your fingertips",
-          "summary": "Pebble's Index 01 can take good notes and reminders, even if you don't use AI.",
+          "title": "Pangram CEO says we should ‘not pretend’ its AI detector is ‘infallible’",
+          "summary": "Even Pangram CEO Max Spero thinks that it’s a mistake to treat the startup’s AI detection tool as “infallible.”",
           "links": [
             {
               "source": "TechCrunch",
-              "link": "https://techcrunch.com/2026/12/05/pebbles-75-ring-puts-ai-agents-at-your-fingertips/"
+              "link": "https://techcrunch.com/2026/12/06/pangram-ceo-says-we-should-not-pretend-its-ai-detector-is-infallible/"
             }
           ]
         },
         {
-          "title": "8 more iPhone Duo apps that put its foldable screen to good use",
-          "summary": "With 400,000 apps now optimized for the iPhone Duo, indie developers continue to surprise us with creative uses for Apple's foldable.",
+          "title": "Done obsessing over Spotify Wrapped? Meet the copycats",
+          "summary": "Once you're done obsessing over Spotify Wrapped 2026, and that mysterious audio twin of yours, here are other copycats to check out.",
           "links": [
             {
               "source": "TechCrunch",
-              "link": "https://techcrunch.com/2026/12/05/8-more-iphone-duo-apps-that-put-its-foldable-screen-to-good-use/"
+              "link": "https://techcrunch.com/2026/12/06/done-obsessing-over-spotify-wrapped-meet-the-copycats/"
             }
           ]
         },
         {
-          "title": "Brooklyn art space faces backlash after hosting Palantir holiday party",
-          "summary": "Pioneer Works, a non-profit arts venue in Red Hook, Brooklyn, is facing intense backlash and has been forced to apologize after hosting Palantir's holiday party. Dozens of artists, including residents like DJ Haram, have",
+          "title": "Trump reportedly used TikTok settlement to fund DC arch and ballroom projects",
+          "summary": "The New York Times is reporting that the Trump administration used $300 million from the TikTok settlement to fund its dramatic remaking of DC, including the stalled arch project and the White House ballroom. The Times n",
           "links": [
             {
               "source": "The Verge",
-              "link": "https://www.theverge.com/ai-artificial-intelligence/1050956/brooklyn-art-space-faces-backlash-after-hosting-palantir-holiday-party"
+              "link": "https://www.theverge.com/policy/1051105/trump-tiktok-settlement-fund-dc-makeover"
             }
           ]
         },
         {
-          "title": "Yo, one of the most pointless apps ever, is back",
-          "summary": "A decade after it originally shut down, Yo is back. In 2014, one of the silliest apps ever created, Yo, debuted. It allowed you to send a \"yo\" to a friend - literally just the word \"yo\" - and then they could send one bac",
+          "title": "Apple could build an App Store for AI agents",
+          "summary": "We know Apple is racing to turn Siri into a fully agentic AI chatbot and is working to integrate it with third-party services. There had been speculation that those third-party extensions could get their own section of t",
           "links": [
             {
               "source": "The Verge",
-              "link": "https://www.theverge.com/tech/1050940/yo-social-app-back"
+              "link": "https://www.theverge.com/ai-artificial-intelligence/1051081/apple-ai-agent-app-store"
             }
           ]
         }
@@ -95,182 +95,185 @@
       "name": "India",
       "stories": [
         {
-          "title": "Rocket Crash: Reality Check For India’s AI Dream",
-          "summary": "Five months is a long time in the world of AI. Long enough to build a product, acquire a million…",
+          "title": "YourNest VC Launches ₹1,500 Cr Deeptech Focused Fund",
+          "summary": "YourNest Venture Capital has launched its fourth venture capital fund, YourNest India VC Fund IV, with a corpus of ₹1,500…",
           "links": [
             {
               "source": "Inc42",
-              "link": "https://inc42.com/features/rocket-crash-reality-check-for-indias-ai-dream/"
+              "link": "https://inc42.com/buzz/yournest-vc-launches-%e2%82%b91500-cr-deeptech-focused-fund/"
             }
           ]
         },
         {
-          "title": "Passing The Baton: Top Founder And CEO Exits In 2026",
-          "summary": "A host of high-profile departures reshaped India’s startup ecosystem this year. From Bengaluru to Gurugram, listed new-age tech companies, unicorns…",
+          "title": "Namma Yatri Parent Moving Tech Raises ₹27 Cr To Expand Mobility Network",
+          "summary": "Bengaluru-based Moving Tech Innovations, the parent company of ride-hailing platform Namma Yatri, has raised ₹27 Cr (about $3.1Mn) in a…",
           "links": [
             {
               "source": "Inc42",
-              "link": "https://inc42.com/buzz/passing-the-baton-top-founder-and-ceo-exits-in-2026/"
+              "link": "https://inc42.com/buzz/namma-yatri-parent-moving-tech-raises-%e2%82%b927-cr-to-expand-mobility-network/"
             }
           ]
         },
         {
-          "title": "Alienkind Logs ₹5.8 Cr Loss On ₹6.5 Cr Revenue In FY26",
-          "summary": "Gen Z-focused quick service restaurant (QSR) chain Alienkind reported an operating revenue of ₹6.5 Cr in FY26, its first full…",
+          "title": "Cancer Diagnostics Startup PathnSitu Raises ₹105 Cr To Expand Globally",
+          "summary": "Hyderabad-based cancer diagnostics startup PathnSitu Biotechnologies has raised ₹105 Cr (about $11.3 Mn) in its first institutional funding round led…",
           "links": [
             {
               "source": "Inc42",
-              "link": "https://inc42.com/buzz/alienkind-logs-%e2%82%b95-8-cr-loss-on-%e2%82%b96-5-cr-revenue-in-fy26/"
+              "link": "https://inc42.com/buzz/cancer-diagnostics-startup-pathnsitu-raises-%e2%82%b9105-cr-to-expand-globally/"
             }
           ]
         },
         {
-          "title": "After Tiger Global Ruling, Can Revised Tax Treaty Rules Ease Investor Concerns?",
-          "summary": "The Central Board of Direct Taxes (CBDT) has revised the rules for foreign investors seeking tax treaty benefits, a move…",
+          "title": "HCLTech Plans $500 Mn Fund For AI, Deeptech Startups: Report",
+          "summary": "IT services major HCLTech is in talks to launch a $500 Mn (about ₹4,650 Cr) fund to back AI and…",
           "links": [
             {
               "source": "Inc42",
-              "link": "https://inc42.com/buzz/after-tiger-global-ruling-can-new-tax-treaty-rules-ease-investor-concerns/"
+              "link": "https://inc42.com/buzz/hcltech-plans-500-mn-fund-for-ai-deeptech-startups-report/"
             }
           ]
         },
         {
-          "title": "Indian Soonicorn Tracker: List Of India’s Unicorns Of Tomorrow",
-          "summary": "The days when almost every other fast-growing startup could attract large investor cheques are over. After multiple instances of corporate…",
+          "title": "FirstCry Subsidiary Swara Baby Cuts IPO Size To ₹632 Cr After Undersubscription",
+          "summary": "Swara Baby Products, a subsidiary of FirstCry parent Brainbees Solutions, reduced its IPO size by 21% to ₹631.7 Cr from…",
           "links": [
             {
               "source": "Inc42",
-              "link": "https://inc42.com/features/indian-soonicorn-tracker-list-of-indias-unicorns-of-tomorrow/"
+              "link": "https://inc42.com/buzz/firstcry-subsidiary-swara-baby-cuts-ipo-size-to-%e2%82%b9632-cr-after-undersubscription/"
             }
           ]
         },
         {
-          "title": "Groww, PhysicsWallah Gain As New-Age Tech Stocks Add $4 Bn In M-Cap This Week",
-          "summary": "A majority of new-age tech stocks advanced this week, although gains across the pack contrasted with sharp declines in some…",
+          "title": "Fibe Sets ₹170–₹179 IPO Price Band, Eyes ₹6,800 Cr Valuation",
+          "summary": "Lending tech startup Fibe has fixed a price band of ₹170 to ₹179 per share for its upcoming IPO, targeting…",
           "links": [
             {
               "source": "Inc42",
-              "link": "https://inc42.com/buzz/groww-physicswallah-gain-as-new-age-tech-stocks-add-4-bn-in-m-cap-this-week/"
+              "link": "https://inc42.com/buzz/fibe-sets-%e2%82%b9170-%e2%82%b9179-ipo-price-band-eyes-%e2%82%b96800-cr-valuation/"
             }
           ]
         },
         {
-          "title": "Indian Listed New-Age Tech Company Tracker: Market Cap, Revenue & More",
-          "summary": "For years, we at Inc42 have tracked the Indian tech startup ecosystem and seen it grow from a kid to…",
+          "title": "Atomberg’s IPO To Open On December 11, Fresh Issue Cut To ₹425 Cr",
+          "summary": "Consumer appliances company Atomberg will open its IPO on Friday, joining a busy week for new-age tech IPOs that also…",
           "links": [
             {
               "source": "Inc42",
-              "link": "https://inc42.com/features/indian-listed-new-age-tech-company-tracker-market-cap-revenue-more/"
+              "link": "https://inc42.com/buzz/atombergs-ipo-to-open-on-december-11-fresh-issue-cut-to-%e2%82%b9425-cr/"
             }
           ]
         },
         {
-          "title": "Madhuri Dixit’s Son Ryan Nene’s AI Startup Interlatent Secures Y Combinator Backing",
-          "summary": "AI startup Interlatent, cofounded by actor Madhuri Dixit’s son Ryan Nene, announced that it has secured backing from US startup…",
+          "title": "OYO Parent PRISM Sets ₹12-13 IPO Price Band, Eyes ₹23,000 Cr Valuation",
+          "summary": "Hospitality major OYO’s parent PRISM has fixed a price band of ₹12-₹13 per share for its ₹3,350 Cr IPO, targeting…",
           "links": [
             {
               "source": "Inc42",
-              "link": "https://inc42.com/buzz/madhuri-dixits-son-ryan-nenes-ai-startup-interlatent-secures-y-combinator-backing/"
+              "link": "https://inc42.com/buzz/oyo-parent-prism-sets-%e2%82%b912-13-ipo-price-band-eyes-%e2%82%b923000-cr-valuation/"
             }
           ]
         }
       ]
     }
   ],
-  "date": "2026-12-06",
-  "generated_at": "2026-12-06T07:54:52.435742+00:00",
+  "date": "2026-12-07",
+  "generated_at": "2026-12-07T08:41:57.352426+00:00",
   "mode": "simple",
-  "story_count": 44,
+  "story_count": 57,
   "jobs": [
     {
-      "title": "Senior GRC & Customer Trust Engineer",
-      "company": "Lattice",
+      "title": "Staff Software Engineer",
+      "company": "AECOM",
+      "location": "US Only",
+      "tags": [
+        "devops"
+      ],
+      "link": "https://remoteOK.com/remote-jobs/remote-staff-software-engineer-aecom-1138655"
+    },
+    {
+      "title": "VP of Business Development and Admissions",
+      "company": "MeBe",
+      "location": "Fresno",
+      "tags": [
+        "exec",
+        "customer support",
+        "marketing",
+        "speech"
+      ],
+      "link": "https://remoteOK.com/remote-jobs/remote-vp-of-business-development-and-admissions-mebe-1138656"
+    },
+    {
+      "title": "Solutions Architect, Onchain Compliance - EMEA",
+      "company": "TRM Labs",
+      "location": "Europe",
+      "tags": [
+        "product"
+      ],
+      "link": "https://remoteOK.com/remote-jobs/remote-solutions-architect-onchain-compliance-emea-trm-labs-1138647"
+    },
+    {
+      "title": "Senior Staff SRE, Architecture Engineering: Hosted Runners",
+      "company": "GitLab",
       "location": "Canada Only",
       "tags": [
-        "programming"
+        "devops"
       ],
-      "link": "https://remoteOK.com/remote-jobs/remote-senior-grc-customer-trust-engineer-lattice-1138595"
+      "link": "https://remoteOK.com/remote-jobs/remote-senior-staff-sre-architecture-engineering-hosted-runners-gitlab-1138642"
     },
     {
-      "title": "Senior Client Partner App Dev, APAC",
-      "company": "Reddit",
-      "location": "Asia",
-      "tags": [
-        "sales"
-      ],
-      "link": "https://remoteOK.com/remote-jobs/remote-senior-client-partner-app-dev-apac-reddit-1138589"
-    },
-    {
-      "title": "Senior Client Account Manager App Dev, APAC",
-      "company": "Reddit",
-      "location": "Asia",
-      "tags": [
-        "sales"
-      ],
-      "link": "https://remoteOK.com/remote-jobs/remote-senior-client-account-manager-app-dev-apac-reddit-1138588"
-    },
-    {
-      "title": "Senior Account Executive App Dev, APAC",
-      "company": "Reddit",
-      "location": "Asia",
-      "tags": [
-        "sales"
-      ],
-      "link": "https://remoteOK.com/remote-jobs/remote-senior-account-executive-app-dev-apac-reddit-1138585"
-    },
-    {
-      "title": "Head of Global Campaigns",
-      "company": "Asana",
-      "location": "Worldwide",
-      "tags": [
-        "marketing"
-      ],
-      "link": "https://remoteOK.com/remote-jobs/remote-head-of-global-campaigns-asana-1138584"
-    },
-    {
-      "title": "Senior Staff Engineer",
-      "company": "Nagarro",
+      "title": "Site Reliability Engineer, Infrastructure Platforms (Intermediate to Staff)",
+      "company": "GitLab",
       "location": "Canada Only",
       "tags": [
-        "programming"
+        "devops"
       ],
-      "link": "https://remoteOK.com/remote-jobs/remote-senior-staff-engineer-nagarro-1138574"
+      "link": "https://remoteOK.com/remote-jobs/remote-site-reliability-engineer-infrastructure-platforms-intermediate-to-staff-gitlab-1138641"
     },
     {
-      "title": "Client Development Manager",
-      "company": "Sibylline Ltd",
-      "location": "UK Only",
-      "tags": [
-        "sales"
-      ],
-      "link": "https://remoteOK.com/remote-jobs/remote-client-development-manager-sibylline-ltd-1138564"
-    },
-    {
-      "title": "Junior Performance Marketer (Remote - Ukraine)",
-      "company": "EverAI",
+      "title": "Staff AI Engineer - Grafana AI/ML | Germany | Remote",
+      "company": "Grafana Labs",
       "location": "Europe",
       "tags": [
         "programming"
       ],
-      "link": "https://remoteOK.com/remote-jobs/remote-junior-performance-marketer-remote-ukraine-everai-1138561"
+      "link": "https://remoteOK.com/remote-jobs/remote-staff-ai-engineer-grafana-ai-ml-germany-remote-grafana-labs-1138639"
     },
     {
-      "title": "Device Fingerprint - Researcher",
-      "company": "Sardine",
+      "title": "Staff AI Engineer - Grafana AI/ML | Spain | Remote",
+      "company": "Grafana Labs",
+      "location": "Europe",
+      "tags": [
+        "programming"
+      ],
+      "link": "https://remoteOK.com/remote-jobs/remote-staff-ai-engineer-grafana-ai-ml-spain-remote-grafana-labs-1138638"
+    },
+    {
+      "title": "Staff AI Engineer - Grafana AI/ML | United Kingdom | Remote",
+      "company": "Grafana Labs",
+      "location": "UK Only",
+      "tags": [
+        "programming"
+      ],
+      "link": "https://remoteOK.com/remote-jobs/remote-staff-ai-engineer-grafana-ai-ml-united-kingdom-remote-grafana-labs-1138637"
+    },
+    {
+      "title": "Mainframe Systems Programmer - IMS Physical",
+      "company": "Ensono",
       "location": "US Only",
       "tags": [
         "programming"
       ],
-      "link": "https://remoteOK.com/remote-jobs/remote-device-fingerprint-researcher-sardine-1138560"
+      "link": "https://remoteOK.com/remote-jobs/remote-mainframe-systems-programmer-ims-physical-ensono-1138636"
     },
     {
-      "title": "Principal Software Engineer, Runtime (Seattle Preferred)",
-      "company": "Docker",
+      "title": "Staff Software Engineer, Developer Success",
+      "company": "Twilio",
       "location": "US Only",
       "tags": [
         "programming"
       ],
-      "link": "https://remoteOK.com/remote-jobs/remote-principal-software-engineer-runtime-seattle-preferred-docker-1138559"
+      "link": "https://remoteOK.com/remote-jobs/remote-staff-software-engineer-developer-success-twilio-1138632"
     }
   ]
 }

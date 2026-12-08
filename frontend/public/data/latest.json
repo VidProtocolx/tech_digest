@@ -4,88 +4,143 @@
   "sections": [
     {
       "name": "AI",
-      "stories": []
+      "stories": [
+        {
+          "title": "Why nostalgia and retro tech went mainstream this year",
+          "summary": "Kari Lawler isn’t your typical twentysomething. Talk of the latest smartphone is not her vibe. But mention the Commodore Amiga A500, a computer released in 1987, and her eyes light up. Lawler, a YouTuber, has amassed 100",
+          "links": [
+            {
+              "source": "MIT Technology Review",
+              "link": "https://www.technologyreview.com/2026/12/08/1150606/nostalgia-retro-tech-mainstream/"
+            }
+          ]
+        },
+        {
+          "title": "AI’s cryptography scare exposed a communication problem that isn’t going away",
+          "summary": "This story originally appeared in The Algorithm, our weekly newsletter on AI. To get stories like this in your inbox first, sign up here. Cryptography—which hides sensitive data like bank information and state secrets be",
+          "links": [
+            {
+              "source": "MIT Technology Review",
+              "link": "https://www.technologyreview.com/2026/12/07/1151431/ais-cryptography-scare-exposed-a-communication-problem-that-isnt-going-away/"
+            }
+          ]
+        },
+        {
+          "title": "The Download: OpenAI’s chief scientist has an AI slowdown plan",
+          "summary": "This is today’s edition of The Download, our weekday newsletter that provides a daily dose of what’s going on in the world of technology. OpenAI’s chief scientist: “We must establish a stopping point” —Will Douglas Heave",
+          "links": [
+            {
+              "source": "MIT Technology Review",
+              "link": "https://www.technologyreview.com/2026/12/07/1151275/the-download-openai-chief-scientist-ai-slowdown/"
+            }
+          ]
+        },
+        {
+          "title": "OpenAI’s chief scientist: “We must establish a stopping point”",
+          "summary": "Each time I speak to OpenAI’s chief scientist, Jakub Pachocki, he sounds more worried about the future than he did the time before. “The scenario I am most concerned about is that we will enter an arms race on AI,” he to",
+          "links": [
+            {
+              "source": "MIT Technology Review",
+              "link": "https://www.technologyreview.com/2026/12/07/1151253/openais-chief-scientist-we-must-establish-a-stopping-point/"
+            }
+          ]
+        },
+        {
+          "title": "Join Google and Kaggle’s new AI Evaluation Intensive",
+          "summary": "Abstract intersecting boxes",
+          "links": [
+            {
+              "source": "Google AI",
+              "link": "https://blog.google/innovation-and-ai/technology/developers-tools/kaggle-ai-evaluation-intensive-course-january-2027/"
+            }
+          ]
+        }
+      ]
     },
     {
       "name": "Tech & Startups",
       "stories": [
         {
-          "title": "Vibe-coding startup Anything shuts down its AI app builder a year after reaching $100M valuation",
-          "summary": "Anything is recommending that its app-building customers migrate to rival Replit.",
+          "title": "Inco AI wants to speed up AI inference using, you guessed it, AI agents",
+          "summary": "Inco, a six-month-old startup that just raised $45 million, uses AI agents to make other AI run faster and cheaper, but because the chips it needs are expensive and its research is free for anyone to use, it's betting th",
           "links": [
             {
               "source": "TechCrunch",
-              "link": "https://techcrunch.com/2026/12/06/vibe-coding-startup-anything-shuts-down-its-ai-app-builder-a-year-after-reaching-100m-valuation/"
+              "link": "https://techcrunch.com/2026/12/08/inco-ai-wants-to-speed-up-ai-inference-using-you-guessed-it-ai-agents/"
             }
           ]
         },
         {
-          "title": "SNL lampoons the ‘bipartisan whoopass’ of Jensen Huang’s Senate hearing",
-          "summary": "This was probably inevitable.",
+          "title": "Move other lithium-ion. Thermal batteries are heating up.",
+          "summary": "EarthEn says its thermal batteries could power industry and data centers alike at a cost that makes them cost competitive with lithium-ion batteries.",
           "links": [
             {
               "source": "TechCrunch",
-              "link": "https://techcrunch.com/2026/12/06/snl-lampoons-the-bipartisan-whoopass-of-jensen-huangs-senate-hearing/"
+              "link": "https://techcrunch.com/2026/12/08/move-other-lithium-ion-thermal-batteries-are-heating-up/"
             }
           ]
         },
         {
-          "title": "Attorney General Todd Blanche doesn’t think Nvidia committed any crimes",
-          "summary": "The U.S. attorney general appeared on multiple Sunday news shows to defend Nvidia.",
+          "title": "Instinct and DoorDash team up for agent-led deliveries",
+          "summary": "Want AI to order a burrito for you? A new partnership between Instinct and DoorDash threatens to bring a new level of automation to food delivery.",
           "links": [
             {
               "source": "TechCrunch",
-              "link": "https://techcrunch.com/2026/12/06/attorney-general-todd-blanche-doesnt-think-nvidia-committed-any-crimes/"
+              "link": "https://techcrunch.com/2026/12/07/instinct-and-doordash-team-up-for-agent-led-deliveries/"
             }
           ]
         },
         {
-          "title": "TechCrunch Mobility: Motional CEO on Zoox, AI, and Hyundai’s role in scaling robotaxis",
-          "summary": "Welcome back to TechCrunch Mobility, your hub for the future of transportation and, now more than ever, the role AI is playing in it.",
+          "title": "Allstate CEO says widespread tech outage was ‘necessary’ and done ‘intentionally’",
+          "summary": "In an internal video obtained by TechCrunch, Allstate’s leadership discussed security threats but stopped short of confirming a cyberattack.",
           "links": [
             {
               "source": "TechCrunch",
-              "link": "https://techcrunch.com/2026/12/06/techcrunch-mobility-motional-ceo-on-zoox-ai-and-hyundais-role-in-scaling-robotaxis/"
+              "link": "https://techcrunch.com/2026/12/07/allstate-ceo-says-widespread-tech-outage-was-necessary-and-done-intentionally/"
+            },
+            {
+              "source": "Hacker News",
+              "link": "https://techcrunch.com/2026/12/07/allstate-ceo-says-widespread-tech-outage-was-necessary-and-done-intentionally/"
             }
           ]
         },
         {
-          "title": "Pangram CEO says we should ‘not pretend’ its AI detector is ‘infallible’",
-          "summary": "Even Pangram CEO Max Spero thinks that it’s a mistake to treat the startup’s AI detection tool as “infallible.”",
+          "title": "Nvidia’s secret deal with Beijing regulators helped Chinese AI labs catch up",
+          "summary": "DeepSeek said it used technology subject to a secret deal between Nvidia and the Chinese government to train a frontier LLM in 2024.",
           "links": [
             {
               "source": "TechCrunch",
-              "link": "https://techcrunch.com/2026/12/06/pangram-ceo-says-we-should-not-pretend-its-ai-detector-is-infallible/"
+              "link": "https://techcrunch.com/2026/12/07/nvidias-secret-deal-with-beijing-regulators-helped-chinese-ai-labs-catch-up/"
             }
           ]
         },
         {
-          "title": "Done obsessing over Spotify Wrapped? Meet the copycats",
-          "summary": "Once you're done obsessing over Spotify Wrapped 2026, and that mysterious audio twin of yours, here are other copycats to check out.",
+          "title": "Suno wants to redefine what counts as AI-generated music with new label",
+          "summary": "The new label doesn't indicate that there was no or minimal use of AI in the creation process.",
           "links": [
             {
               "source": "TechCrunch",
-              "link": "https://techcrunch.com/2026/12/06/done-obsessing-over-spotify-wrapped-meet-the-copycats/"
+              "link": "https://techcrunch.com/2026/12/07/suno-wants-to-redefine-what-counts-as-ai-generated-music-with-new-label/"
             }
           ]
         },
         {
-          "title": "Trump reportedly used TikTok settlement to fund DC arch and ballroom projects",
-          "summary": "The New York Times is reporting that the Trump administration used $300 million from the TikTok settlement to fund its dramatic remaking of DC, including the stalled arch project and the White House ballroom. The Times n",
+          "title": "Meet the quantum diamond microscope — it could soon peer inside your brain",
+          "summary": "Lucid Matter is developing a quantum diamond microscope capable of detecting electrical signals inside the brain with unprecedented speed.",
           "links": [
             {
-              "source": "The Verge",
-              "link": "https://www.theverge.com/policy/1051105/trump-tiktok-settlement-fund-dc-makeover"
+              "source": "TechCrunch",
+              "link": "https://techcrunch.com/2026/12/07/meet-the-quantum-diamond-microscope-it-could-soon-peer-inside-your-brain/"
             }
           ]
         },
         {
-          "title": "Apple could build an App Store for AI agents",
-          "summary": "We know Apple is racing to turn Siri into a fully agentic AI chatbot and is working to integrate it with third-party services. There had been speculation that those third-party extensions could get their own section of t",
+          "title": "Wing and DoorDash ramp up as drone delivery goes mainstream",
+          "summary": "Alphabet-owned Wing and DoorDash are expanding their drone delivery partnership once again — this time announcing plans to launch in 50 communities across 10 major U.S. metropolitan areas in 2027.",
           "links": [
             {
-              "source": "The Verge",
-              "link": "https://www.theverge.com/ai-artificial-intelligence/1051081/apple-ai-agent-app-store"
+              "source": "TechCrunch",
+              "link": "https://techcrunch.com/2026/12/07/wing-and-doordash-ramp-up-as-drone-delivery-goes-mainstream/"
             }
           ]
         }
@@ -95,185 +150,192 @@
       "name": "India",
       "stories": [
         {
-          "title": "YourNest VC Launches ₹1,500 Cr Deeptech Focused Fund",
-          "summary": "YourNest Venture Capital has launched its fourth venture capital fund, YourNest India VC Fund IV, with a corpus of ₹1,500…",
+          "title": "Ex-OfBusiness CBO Nitin Jain Joins Nurture Aerospace As Cofounder",
+          "summary": "Nitin Jain, cofounder of OfBusiness and its lending arm Oxyzo, has joined defence tech startup Nurture Aerospace as a cofounder. …",
           "links": [
             {
               "source": "Inc42",
-              "link": "https://inc42.com/buzz/yournest-vc-launches-%e2%82%b91500-cr-deeptech-focused-fund/"
+              "link": "https://inc42.com/buzz/ex-ofbusiness-cbo-nitin-jain-joins-nurture-aerospace-as-cofounder/"
             }
           ]
         },
         {
-          "title": "Namma Yatri Parent Moving Tech Raises ₹27 Cr To Expand Mobility Network",
-          "summary": "Bengaluru-based Moving Tech Innovations, the parent company of ride-hailing platform Namma Yatri, has raised ₹27 Cr (about $3.1Mn) in a…",
+          "title": "Warmup Ventures Partially Exits Boba Bhai With 6.3X Return",
+          "summary": "Early stage investor Warmup Ventures partially exited QSR chain Boba Bhai, generating a 6.3X return on the investment sold. The…",
           "links": [
             {
               "source": "Inc42",
-              "link": "https://inc42.com/buzz/namma-yatri-parent-moving-tech-raises-%e2%82%b927-cr-to-expand-mobility-network/"
+              "link": "https://inc42.com/buzz/warmup-ventures-partially-exits-boba-bhai-with-6-3x-return/"
             }
           ]
         },
         {
-          "title": "Cancer Diagnostics Startup PathnSitu Raises ₹105 Cr To Expand Globally",
-          "summary": "Hyderabad-based cancer diagnostics startup PathnSitu Biotechnologies has raised ₹105 Cr (about $11.3 Mn) in its first institutional funding round led…",
+          "title": "India’s Electronics Industry Caught Between US Tariffs, China Link",
+          "summary": "India and the United States may be making “good progress” towards the much-touted bilateral trade agreement, but a fresh trade…",
           "links": [
             {
               "source": "Inc42",
-              "link": "https://inc42.com/buzz/cancer-diagnostics-startup-pathnsitu-raises-%e2%82%b9105-cr-to-expand-globally/"
+              "link": "https://inc42.com/features/indias-electronics-industry-caught-between-us-tariffs-china-link/"
             }
           ]
         },
         {
-          "title": "HCLTech Plans $500 Mn Fund For AI, Deeptech Startups: Report",
-          "summary": "IT services major HCLTech is in talks to launch a $500 Mn (about ₹4,650 Cr) fund to back AI and…",
+          "title": "Travelstack IPO: Issue Subscribed 65% On Day 3 So Far",
+          "summary": "Traveltech company Travelstack’s initial public offering (IPO) continued to receive underwhelming investor response on the final day of bidding. The…",
           "links": [
             {
               "source": "Inc42",
-              "link": "https://inc42.com/buzz/hcltech-plans-500-mn-fund-for-ai-deeptech-startups-report/"
+              "link": "https://inc42.com/buzz/travelstack-ipo-issue-subscribed-65-on-day-3-so-far/"
             }
           ]
         },
         {
-          "title": "FirstCry Subsidiary Swara Baby Cuts IPO Size To ₹632 Cr After Undersubscription",
-          "summary": "Swara Baby Products, a subsidiary of FirstCry parent Brainbees Solutions, reduced its IPO size by 21% to ₹631.7 Cr from…",
+          "title": "Brokers In November: Groww Adds 96K Active Clients, Zerodha Reverses October Decline",
+          "summary": "Groww continued to widen its lead over rival stockbrokers in November, adding the highest number of active clients as investor…",
           "links": [
             {
               "source": "Inc42",
-              "link": "https://inc42.com/buzz/firstcry-subsidiary-swara-baby-cuts-ipo-size-to-%e2%82%b9632-cr-after-undersubscription/"
+              "link": "https://inc42.com/buzz/brokers-in-november-groww-adds-96k-active-clients-zerodha-reverses-october-decline/"
             }
           ]
         },
         {
-          "title": "Fibe Sets ₹170–₹179 IPO Price Band, Eyes ₹6,800 Cr Valuation",
-          "summary": "Lending tech startup Fibe has fixed a price band of ₹170 to ₹179 per share for its upcoming IPO, targeting…",
+          "title": "Sachin Tendulkar To Double Down On JetSynthesys With New Investment: Report",
+          "summary": "Indian cricketer Sachin Tendulkar is reportedly set to invest an additional $2-3 Mn in Pune-based digital entertainment and technology company…",
           "links": [
             {
               "source": "Inc42",
-              "link": "https://inc42.com/buzz/fibe-sets-%e2%82%b9170-%e2%82%b9179-ipo-price-band-eyes-%e2%82%b96800-cr-valuation/"
+              "link": "https://inc42.com/buzz/sachin-tendulkar-to-double-down-on-jetsynthesys-with-new-investment-report/"
             }
           ]
         },
         {
-          "title": "Atomberg’s IPO To Open On December 11, Fresh Issue Cut To ₹425 Cr",
-          "summary": "Consumer appliances company Atomberg will open its IPO on Friday, joining a busy week for new-age tech IPOs that also…",
+          "title": "TK Kurien To Step Down As Premji Invest CEO, CFO Ravi Kiran Vadapally To Succeed",
+          "summary": "Premji Invest CEO and managing partner TK Kurien will step down after nearly a decade at the helm, with CFO…",
           "links": [
             {
               "source": "Inc42",
-              "link": "https://inc42.com/buzz/atombergs-ipo-to-open-on-december-11-fresh-issue-cut-to-%e2%82%b9425-cr/"
+              "link": "https://inc42.com/buzz/tk-kurien-to-step-down-as-premji-invest-ceo-cfo-ravi-kiran-vadapally-to-succeed/"
             }
           ]
         },
         {
-          "title": "OYO Parent PRISM Sets ₹12-13 IPO Price Band, Eyes ₹23,000 Cr Valuation",
-          "summary": "Hospitality major OYO’s parent PRISM has fixed a price band of ₹12-₹13 per share for its ₹3,350 Cr IPO, targeting…",
+          "title": "Sachin Bansal’s Navi Bags $100 Mn From Elevation Capital, Prosus",
+          "summary": "Sachin Bansal-led fintech startup Navi has raised an additional $100 Mn in a Series B funding round led by Elevation…",
           "links": [
             {
               "source": "Inc42",
-              "link": "https://inc42.com/buzz/oyo-parent-prism-sets-%e2%82%b912-13-ipo-price-band-eyes-%e2%82%b923000-cr-valuation/"
+              "link": "https://inc42.com/buzz/sachin-bansals-navi-bags-100-mn-from-elevation-capital-prosus/"
+            },
+            {
+              "source": "YourStory",
+              "link": "https://yourstory.com/2026/12/navi-raises-additional-usd-100m-from-elevation-capital-prosus"
             }
           ]
         }
       ]
     }
   ],
-  "date": "2026-12-07",
-  "generated_at": "2026-12-07T08:41:57.352426+00:00",
+  "date": "2026-12-08",
+  "generated_at": "2026-12-08T11:04:17.627927+00:00",
   "mode": "simple",
-  "story_count": 57,
+  "story_count": 86,
   "jobs": [
     {
-      "title": "Staff Software Engineer",
-      "company": "AECOM",
-      "location": "US Only",
-      "tags": [
-        "devops"
-      ],
-      "link": "https://remoteOK.com/remote-jobs/remote-staff-software-engineer-aecom-1138655"
-    },
-    {
-      "title": "VP of Business Development and Admissions",
-      "company": "MeBe",
-      "location": "Fresno",
-      "tags": [
-        "exec",
-        "customer support",
-        "marketing",
-        "speech"
-      ],
-      "link": "https://remoteOK.com/remote-jobs/remote-vp-of-business-development-and-admissions-mebe-1138656"
-    },
-    {
-      "title": "Solutions Architect, Onchain Compliance - EMEA",
-      "company": "TRM Labs",
+      "title": "Sr. Product Manager - AI Builder",
+      "company": "Intermedia",
       "location": "Europe",
       "tags": [
         "product"
       ],
-      "link": "https://remoteOK.com/remote-jobs/remote-solutions-architect-onchain-compliance-emea-trm-labs-1138647"
+      "link": "https://remoteOK.com/remote-jobs/remote-sr-product-manager-ai-builder-intermedia-1138703"
     },
     {
-      "title": "Senior Staff SRE, Architecture Engineering: Hosted Runners",
-      "company": "GitLab",
-      "location": "Canada Only",
+      "title": "Senior Consultant - Enterprise Consulting",
+      "company": "Informa Group Plc.",
+      "location": "US Only",
       "tags": [
         "devops"
       ],
-      "link": "https://remoteOK.com/remote-jobs/remote-senior-staff-sre-architecture-engineering-hosted-runners-gitlab-1138642"
+      "link": "https://remoteOK.com/remote-jobs/remote-senior-consultant-enterprise-consulting-informa-group-plc-1138699"
     },
     {
-      "title": "Site Reliability Engineer, Infrastructure Platforms (Intermediate to Staff)",
-      "company": "GitLab",
-      "location": "Canada Only",
+      "title": "Senior Software Engineer - Databases SRE | Gemany | Remote",
+      "company": "Grafana Labs",
+      "location": "Europe",
       "tags": [
         "devops"
       ],
-      "link": "https://remoteOK.com/remote-jobs/remote-site-reliability-engineer-infrastructure-platforms-intermediate-to-staff-gitlab-1138641"
+      "link": "https://remoteOK.com/remote-jobs/remote-senior-software-engineer-databases-sre-gemany-remote-grafana-labs-1138691"
     },
     {
-      "title": "Staff AI Engineer - Grafana AI/ML | Germany | Remote",
+      "title": "Senior Software Engineer - Databases SRE | Sweden | Remote",
+      "company": "Grafana Labs",
+      "location": "Europe",
+      "tags": [
+        "devops"
+      ],
+      "link": "https://remoteOK.com/remote-jobs/remote-senior-software-engineer-databases-sre-sweden-remote-grafana-labs-1138690"
+    },
+    {
+      "title": "Staff Integration Engineer",
+      "company": "ÅURA",
+      "location": "US Only",
+      "tags": [
+        "devops"
+      ],
+      "link": "https://remoteOK.com/remote-jobs/remote-staff-integration-engineer-oura-1138685"
+    },
+    {
+      "title": "Senior Integration Engineer",
+      "company": "ÅURA",
+      "location": "US Only",
+      "tags": [
+        "devops"
+      ],
+      "link": "https://remoteOK.com/remote-jobs/remote-senior-integration-engineer-oura-1138684"
+    },
+    {
+      "title": "Staff AI Engineer - Grafana AI/ML | Sweden | Remote",
       "company": "Grafana Labs",
       "location": "Europe",
       "tags": [
         "programming"
       ],
-      "link": "https://remoteOK.com/remote-jobs/remote-staff-ai-engineer-grafana-ai-ml-germany-remote-grafana-labs-1138639"
+      "link": "https://remoteOK.com/remote-jobs/remote-staff-ai-engineer-grafana-ai-ml-sweden-remote-grafana-labs-1138682"
     },
     {
-      "title": "Staff AI Engineer - Grafana AI/ML | Spain | Remote",
-      "company": "Grafana Labs",
-      "location": "Europe",
+      "title": "Senior Security Engineer AI and Cloud",
+      "company": "SimSpace Corporation",
+      "location": "Remote",
       "tags": [
-        "programming"
+        "infosec",
+        "design",
+        "sys admin",
+        "technical"
       ],
-      "link": "https://remoteOK.com/remote-jobs/remote-staff-ai-engineer-grafana-ai-ml-spain-remote-grafana-labs-1138638"
+      "link": "https://remoteOK.com/remote-jobs/remote-senior-security-engineer-ai-and-cloud-simspace-corporation-1138681"
     },
     {
-      "title": "Staff AI Engineer - Grafana AI/ML | United Kingdom | Remote",
-      "company": "Grafana Labs",
-      "location": "UK Only",
+      "title": "Software Engineer",
+      "company": "BHG Financial",
+      "location": "Remote, Florida",
       "tags": [
-        "programming"
+        "dev",
+        "design",
+        "c sharp",
+        "react"
       ],
-      "link": "https://remoteOK.com/remote-jobs/remote-staff-ai-engineer-grafana-ai-ml-united-kingdom-remote-grafana-labs-1138637"
+      "link": "https://remoteOK.com/remote-jobs/remote-software-engineer-bhg-financial-1138680"
     },
     {
-      "title": "Mainframe Systems Programmer - IMS Physical",
-      "company": "Ensono",
-      "location": "US Only",
+      "title": "Quality Assurance Engineer (Enterprise Solutions)",
+      "company": "CFRA Research",
+      "location": "Asia",
       "tags": [
-        "programming"
+        "devops"
       ],
-      "link": "https://remoteOK.com/remote-jobs/remote-mainframe-systems-programmer-ims-physical-ensono-1138636"
-    },
-    {
-      "title": "Staff Software Engineer, Developer Success",
-      "company": "Twilio",
-      "location": "US Only",
-      "tags": [
-        "programming"
-      ],
-      "link": "https://remoteOK.com/remote-jobs/remote-staff-software-engineer-developer-success-twilio-1138632"
+      "link": "https://remoteOK.com/remote-jobs/remote-quality-assurance-engineer-enterprise-solutions-cfra-research-1138679"
     }
   ]
 }

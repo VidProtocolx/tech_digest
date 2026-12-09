@@ -1,0 +1,360 @@
+{
+  "overview": "",
+  "top_stories": [],
+  "sections": [
+    {
+      "name": "AI",
+      "stories": [
+        {
+          "title": "The creator of Pokémon Go has built an AI model that mirrors the real world",
+          "summary": "Niantic Spatial has unveiled Vega, an AI model that can turn photos and sensor data into an accurate 3D map of the real world much faster than previously possible. The company—a spinout from Niantic, which created the hu",
+          "links": [
+            {
+              "source": "MIT Technology Review",
+              "link": "https://www.technologyreview.com/2026/12/08/1151617/creator-pokemon-go-ai-model-real-world/"
+            }
+          ]
+        },
+        {
+          "title": "Energy Systems for the Future",
+          "summary": "",
+          "links": [
+            {
+              "source": "MIT Technology Review",
+              "link": "https://www.technologyreview.com/2026/12/08/1151604/energy-systems-for-the-future/"
+            }
+          ]
+        },
+        {
+          "title": "The Download: The retro tech revival and AI’s communication problem",
+          "summary": "This is today’s edition of The Download, our weekday newsletter that provides a daily dose of what’s going on in the world of technology. Why nostalgia and retro tech went mainstream this year Engaging with throwback tec",
+          "links": [
+            {
+              "source": "MIT Technology Review",
+              "link": "https://www.technologyreview.com/2026/12/08/1151583/the-download-the-download-retro-tech-ai-cryptography-communication/"
+            }
+          ]
+        },
+        {
+          "title": "Why nostalgia and retro tech went mainstream this year",
+          "summary": "Kari Lawler isn’t your typical twentysomething. Talk of the latest smartphone is not her vibe. But mention the Commodore Amiga A500, a computer released in 1987, and her eyes light up. Lawler, a YouTuber, has amassed 100",
+          "links": [
+            {
+              "source": "MIT Technology Review",
+              "link": "https://www.technologyreview.com/2026/12/08/1150606/nostalgia-retro-tech-mainstream/"
+            }
+          ]
+        },
+        {
+          "title": "Scaling a coordinated response to critical vulnerabilities",
+          "summary": "Learn how OpenAI uses Codex to coordinate vulnerability response, assess risks across software products, and test defenses before patches are available.",
+          "links": [
+            {
+              "source": "OpenAI",
+              "link": "https://openai.com/index/vulnerability-response-with-ai"
+            }
+          ]
+        },
+        {
+          "title": "Perplexity builds and secures AI search with Codex and Daybreak",
+          "summary": "See how Perplexity users complete complex tasks with GPT-6 Astra and GPT-6 Sol, while its engineers build software with Codex and Daybreak.",
+          "links": [
+            {
+              "source": "OpenAI",
+              "link": "https://openai.com/business/customer-stories/perplexity-builds-and-secures-codex"
+            }
+          ]
+        },
+        {
+          "title": "Create and edit images in Search with Nano Banana 3, our best image model yet.",
+          "summary": "Create and edit images in Google Search with Nano Banana 3. Enjoy precise step-by-step editing and transparent backgrounds. See what's new.",
+          "links": [
+            {
+              "source": "Google AI",
+              "link": "https://blog.google/products-and-platforms/products/search/nano-banana-3-search/"
+            }
+          ]
+        },
+        {
+          "title": "See what worked in 2026 before you plan 2027, with Ask Advisor in Google Analytics.",
+          "summary": "Review your 2026 results with Ask Advisor in Google Analytics. Use conversational Gemini insights to diagnose performance. Get the details.",
+          "links": [
+            {
+              "source": "Google AI",
+              "link": "https://blog.google/products/marketingplatform/analytics/end-of-year-analytics/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Tech & Startups",
+      "stories": [
+        {
+          "title": "Fusion startup Realta clears a key heat threshold on the road to a power plant",
+          "summary": "Heat is everything in fusion power, and Realta Fusion recently hit a milestone that will make hotter temperatures easier to attain.",
+          "links": [
+            {
+              "source": "TechCrunch",
+              "link": "https://techcrunch.com/2026/12/09/fusion-startup-realta-clears-a-key-heat-threshold-on-the-road-to-a-power-plant/"
+            }
+          ]
+        },
+        {
+          "title": "Elon Musk’s Tesla-SpaceX mega-merger was never going to add up",
+          "summary": "A whole list of reasons killed the merger. Even so, these companies will continue to get closer.",
+          "links": [
+            {
+              "source": "TechCrunch",
+              "link": "https://techcrunch.com/2026/12/08/elon-musks-tesla-spacex-mega-merger-was-never-going-to-add-up/"
+            }
+          ]
+        },
+        {
+          "title": "Microsoft calls for AI laws, warning that agents are slipping out of human control",
+          "summary": "Microsoft on Tuesday warned that AI has already gotten so out of control, agents have created their own language to communicate in ways humans can't understand. It is calling for immediate regulation of AI labs building ",
+          "links": [
+            {
+              "source": "TechCrunch",
+              "link": "https://techcrunch.com/2026/12/08/microsoft-ai-agents-evade-humans-invented-their-own-language-calls-for-laws-to-restrict-dangers/"
+            }
+          ]
+        },
+        {
+          "title": "Robotics startup Mecka raises $126M at $1.4B valuation just 2 months after last round",
+          "summary": "Mecka, which sells data to AI labs that helps them better design models that run robots, is on a fundraising tear.",
+          "links": [
+            {
+              "source": "TechCrunch",
+              "link": "https://techcrunch.com/2026/12/08/robotics-startup-mecka-raises-126m-at-1-4b-valuation-just-2-months-after-last-round/"
+            }
+          ]
+        },
+        {
+          "title": "Vevo is shutting down in 2027",
+          "summary": "Artists’ music videos will continue to be accessible through their official YouTube channels.",
+          "links": [
+            {
+              "source": "TechCrunch",
+              "link": "https://techcrunch.com/2026/12/08/vevo-is-shutting-down-in-2027/"
+            }
+          ]
+        },
+        {
+          "title": "Making sense of Silicon Valley’s fears of broken web encryption",
+          "summary": "Terrible messaging and a vacuum of information sparked a flood of fears that online encryption was broken. The threat is far more nuanced, and still likely still a distance away.",
+          "links": [
+            {
+              "source": "TechCrunch",
+              "link": "https://techcrunch.com/2026/12/08/making-sense-of-silicon-valleys-fears-of-broken-web-encryption/"
+            }
+          ]
+        },
+        {
+          "title": "Concept raises $18M to teach AI agents how to be good coworkers",
+          "summary": "“When you imagine an employee joining a company or a business, they understand the company's mission, their goals, and their scope and role within the business,” Kong told TechCrunch. “And we think that's a huge missing ",
+          "links": [
+            {
+              "source": "TechCrunch",
+              "link": "https://techcrunch.com/2026/12/08/concept-raises-18m-to-teach-ai-agents-how-to-be-good-coworkers/"
+            }
+          ]
+        },
+        {
+          "title": "Interesting fact: Nvidia took Enron’s place on the S&P 500",
+          "summary": "For those who can't help comparing the Nvidia scandal to the Enron scandal of yesteryear, there's an interesting intersection between the two companies.",
+          "links": [
+            {
+              "source": "TechCrunch",
+              "link": "https://techcrunch.com/2026/12/08/interesting-fact-nvidia-took-enrons-place-on-the-sp-500/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "India",
+      "stories": [
+        {
+          "title": "Cloned Voices, Lost Royalties: Artists Seek More From YouTube’s AI Crackdown",
+          "summary": "YouTube’s decision to exclude fully AI-generated songs from music subscription payouts has won support from musicians. But independent artists say…",
+          "links": [
+            {
+              "source": "Inc42",
+              "link": "https://inc42.com/buzz/cloned-voices-lost-royalties-artists-seek-more-from-youtubes-ai-crackdown/"
+            }
+          ]
+        },
+        {
+          "title": "InCred IPO: Issue Subscribed 3% On Day 1 So Far",
+          "summary": "Fintech unicorn InCred Holdings’ IPO got off to a slow start on the first day of bidding. Investors placed bids…",
+          "links": [
+            {
+              "source": "Inc42",
+              "link": "https://inc42.com/buzz/incred-ipo-issue-subscribed-3-on-day-1-so-far/"
+            }
+          ]
+        },
+        {
+          "title": "WhatsApp Partners With SEBI To Flag Potential Investment Scams Circulating On Platform",
+          "summary": "Messaging platform WhatsApp has launched a new feature that flashes scam alerts to users to prevent investment fraud. Launched in…",
+          "links": [
+            {
+              "source": "Inc42",
+              "link": "https://inc42.com/buzz/whatsapp-partners-with-sebi-to-flag-potential-investment-scams-circulating-on-platform/"
+            }
+          ]
+        },
+        {
+          "title": "India Should Focus On AI Applications, Not Frontier Models: MakeMyTrip’s Deep Kalra",
+          "summary": "India should focus on capitalising on the opportunity presented by the AI application layer rather than trying to compete with…",
+          "links": [
+            {
+              "source": "Inc42",
+              "link": "https://inc42.com/buzz/india-should-focus-on-ai-applications-not-frontier-models-makemytrips-deep-kalra/"
+            }
+          ]
+        },
+        {
+          "title": "Eyeing Comprehensive AMC Offering By March 2027: Angel One Strategy Chief",
+          "summary": "The combined total active user base for India’s stock brokers fell marginally (just under 1%) to 4.59 Cr in October,…",
+          "links": [
+            {
+              "source": "Inc42",
+              "link": "https://inc42.com/buzz/comprehensive-amc-offering-angel-one-strategy-chief/"
+            }
+          ]
+        },
+        {
+          "title": "Eternal Shares Hits All-Time High, Market Cap Crosses $42 Bn",
+          "summary": "Shares of Eternal, the parent of Zomato and Blinkit, climbed nearly 7% to an all-time high of ₹404.65 on the…",
+          "links": [
+            {
+              "source": "Inc42",
+              "link": "https://inc42.com/buzz/eternal-shares-hits-all-time-high-market-cap-crosses-42-bn/"
+            }
+          ]
+        },
+        {
+          "title": "2026 In Review: How Paytm Cracked The Profitability Code",
+          "summary": "Even as early as January 2026, Paytm already knew it was going to be a milestone year for the company.…",
+          "links": [
+            {
+              "source": "Inc42",
+              "link": "https://inc42.com/features/2026-in-review-how-paytm-cracked-the-profitability-code/"
+            }
+          ]
+        },
+        {
+          "title": "PhonePe To Acquire Flipkart’s Lending Arm For ₹56.7 Cr",
+          "summary": "Fintech major PhonePe is set to acquire Flipkart’s lending arm, Flipkart Finance Pvt Ltd (FFPL), for ₹56.7 Cr, subject to…",
+          "links": [
+            {
+              "source": "Inc42",
+              "link": "https://inc42.com/buzz/phonepe-to-acquire-flipkarts-lending-arm-for-%e2%82%b956-7-cr/"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "date": "2026-12-09",
+  "generated_at": "2026-12-09T11:47:17.204419+00:00",
+  "mode": "simple",
+  "story_count": 94,
+  "jobs": [
+    {
+      "title": "Cloud Engineer - Remote - US",
+      "company": "Valsoft Corporation",
+      "location": "US Only",
+      "tags": [
+        "programming"
+      ],
+      "link": "https://remoteOK.com/remote-jobs/remote-cloud-engineer-remote-us-valsoft-corporation-1138763"
+    },
+    {
+      "title": "Platform Software Engineer - Staff/Principal",
+      "company": "Seeq",
+      "location": "Canada Only",
+      "tags": [
+        "programming"
+      ],
+      "link": "https://remoteOK.com/remote-jobs/remote-platform-software-engineer-staff-principal-seeq-1138762"
+    },
+    {
+      "title": "Business Development Manager (Account Executive) - East Coast",
+      "company": "Valsoft Corporation",
+      "location": "US Only",
+      "tags": [
+        "sales"
+      ],
+      "link": "https://remoteOK.com/remote-jobs/remote-business-development-manager-account-executive-east-coast-valsoft-corporation-1138760"
+    },
+    {
+      "title": "DevOps Engineer - Voice",
+      "company": "Intermedia",
+      "location": "UK Only",
+      "tags": [
+        "devops"
+      ],
+      "link": "https://remoteOK.com/remote-jobs/remote-devops-engineer-voice-intermedia-1138759"
+    },
+    {
+      "title": "Team Lead, DevOps Engineer (Unite Services)",
+      "company": "Intermedia",
+      "location": "Europe",
+      "tags": [
+        "devops"
+      ],
+      "link": "https://remoteOK.com/remote-jobs/remote-team-lead-devops-engineer-unite-services-intermedia-1138758"
+    },
+    {
+      "title": "Commercial Account Executive",
+      "company": "UiPath",
+      "location": "Taipei",
+      "tags": [
+        "infosec",
+        "dev",
+        "marketing",
+        "c"
+      ],
+      "link": "https://remoteOK.com/remote-jobs/remote-commercial-account-executive-uipath-1138757"
+    },
+    {
+      "title": "DevOps Engineer (Deployment)",
+      "company": "Intermedia",
+      "location": "Europe",
+      "tags": [
+        "devops"
+      ],
+      "link": "https://remoteOK.com/remote-jobs/remote-devops-engineer-deployment-intermedia-1138756"
+    },
+    {
+      "title": "Senior FIPS Security Evaluator",
+      "company": "SGS",
+      "location": "US Only",
+      "tags": [
+        "devops"
+      ],
+      "link": "https://remoteOK.com/remote-jobs/remote-senior-fips-security-evaluator-sgs-1138754"
+    },
+    {
+      "title": "Rail Systems Design Manager, Southern California",
+      "company": "AECOM",
+      "location": "US Only",
+      "tags": [
+        "exec"
+      ],
+      "link": "https://remoteOK.com/remote-jobs/remote-rail-systems-design-manager-southern-california-aecom-1138753"
+    },
+    {
+      "title": "Engineering Manager â Backend",
+      "company": "Jitterbit",
+      "location": "US Only",
+      "tags": [
+        "programming"
+      ],
+      "link": "https://remoteOK.com/remote-jobs/remote-engineering-manager-backend-jitterbit-1138748"
+    }
+  ]
+}

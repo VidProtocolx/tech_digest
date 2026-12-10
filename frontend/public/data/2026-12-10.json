@@ -1,0 +1,372 @@
+{
+  "overview": "",
+  "top_stories": [],
+  "sections": [
+    {
+      "name": "AI",
+      "stories": [
+        {
+          "title": "The Download: An AI doomsday forecast and the end of gas stations",
+          "summary": "This is today’s edition of The Download, our weekday newsletter that provides a daily dose of what’s going on in the world of technology. A landmark report forecast AI doom by 2030. We checked if it’s on track In April 2",
+          "links": [
+            {
+              "source": "MIT Technology Review",
+              "link": "https://www.technologyreview.com/2026/12/10/1152196/the-download-ai-2027-doomsday-forecast-gas-stations-evs/"
+            }
+          ]
+        },
+        {
+          "title": "The EV transition is coming. What happens to gas stations?",
+          "summary": "Imagine a future where most drivers have switched to EVs and there are just a handful of gas-powered stragglers driving around your city. Those holdouts will still need to fuel up, but they certainly won’t need all the g",
+          "links": [
+            {
+              "source": "MIT Technology Review",
+              "link": "https://www.technologyreview.com/2026/12/10/1152063/gas-stations-closing/"
+            }
+          ]
+        },
+        {
+          "title": "A landmark report forecast AI doom by 2030. We checked if it’s on track",
+          "summary": "In April 2025, a nonprofit research group called the AI Futures Project released an influential report called “AI 2027,” which attempted to predict, in extreme detail, exactly how AI might develop over the following mont",
+          "links": [
+            {
+              "source": "MIT Technology Review",
+              "link": "https://www.technologyreview.com/2026/12/09/1151901/ai-2027-report-checked-if-on-track/"
+            }
+          ]
+        },
+        {
+          "title": "Fraud prevention as a catalyst for growth",
+          "summary": "At financing platform Fundwell, the organization wanted to go beyond lending to build a full suite of digital and financial tools that could help businesses manage money more efficiently. It was struggling to scale, howe",
+          "links": [
+            {
+              "source": "MIT Technology Review",
+              "link": "https://www.technologyreview.com/2026/12/09/1148896/fraud-prevention-as-a-catalyst-for-growth/"
+            }
+          ]
+        },
+        {
+          "title": "The Download: AI maps the world, and reverse game theory",
+          "summary": "This is today’s edition of The Download, our weekday newsletter that provides a daily dose of what’s going on in the world of technology. The creator of Pokémon Go has built an AI model that mirrors the real world Nianti",
+          "links": [
+            {
+              "source": "MIT Technology Review",
+              "link": "https://www.technologyreview.com/2026/12/09/1151930/the-download-pokemon-go-ai-map-reverse-game-theory/"
+            }
+          ]
+        },
+        {
+          "title": "Honoring human rights defenders",
+          "summary": "On Human Rights Day, OpenAI shares resources for human rights defenders who use AI. Learn how to secure your account, manage data, and report concerns.",
+          "links": [
+            {
+              "source": "OpenAI",
+              "link": "https://openai.com/index/honoring-human-rights-defenders"
+            }
+          ]
+        },
+        {
+          "title": "OpenAI and Moonshot partner to introduce earlier interventions to help prevent violence-related harm",
+          "summary": "Learn how OpenAI and Moonshot are strengthening ChatGPT safeguards with in-chat warnings and temporary account pauses to help prevent violence-related harm.",
+          "links": [
+            {
+              "source": "OpenAI",
+              "link": "https://openai.com/index/violence-interventions-in-chatgpt"
+            }
+          ]
+        },
+        {
+          "title": "How Mazda and OpenAI are rethinking automotive design with Astra",
+          "summary": "Mazda and OpenAI explore AI agents for automotive design, using simulations to test crash components, improve aerodynamics, and inform future research.",
+          "links": [
+            {
+              "source": "OpenAI",
+              "link": "https://openai.com/index/mazda-openai-automotive-design-astra"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Tech & Startups",
+      "stories": [
+        {
+          "title": "Tesla Supercharging veterans raise $20M to power EVs, robotaxis and AI data centers",
+          "summary": "Hubber, a London-based startup, is building out members-only sites called PowerHubs, which are equipped with ultra-rapid charging bays that can deliver up to 600 kilowatts of power.",
+          "links": [
+            {
+              "source": "TechCrunch",
+              "link": "https://techcrunch.com/2026/12/10/tesla-supercharging-veterans-raise-20m-to-power-evs-robotaxis-and-ai/"
+            }
+          ]
+        },
+        {
+          "title": "Government immigration systems around the world exposed millions of people’s passports and travel data",
+          "summary": "A security researcher found several countries' immigration systems exposed to the web. The bugs, now fixed, spilled millions of people's records online.",
+          "links": [
+            {
+              "source": "TechCrunch",
+              "link": "https://techcrunch.com/2026/12/10/government-immigration-systems-around-the-world-exposed-millions-of-peoples-passports-and-travel-data/"
+            }
+          ]
+        },
+        {
+          "title": "Palantir alums hit $1.35B valuation betting on what AI coding tools miss",
+          "summary": "Conduct's valuation has jumped 4.5-fold in less than six months as investors double down on AI-driven software modernization for enterprises.",
+          "links": [
+            {
+              "source": "TechCrunch",
+              "link": "https://techcrunch.com/2026/12/10/palantir-alums-hit-1-35b-valuation-betting-on-what-ai-coding-tools-miss/"
+            }
+          ]
+        },
+        {
+          "title": "Uber launches EV charging features to get more drivers to go electric",
+          "summary": "The Charge with Uber feature lets drivers find available chargers, compare prices, initiate charging sessions, and pay for them, all within the Uber Driver app.",
+          "links": [
+            {
+              "source": "TechCrunch",
+              "link": "https://techcrunch.com/2026/12/10/uber-launches-ev-charging-feature-to-get-more-drivers-to-go-electric/"
+            }
+          ]
+        },
+        {
+          "title": "Nothing plans to be more than a challenger in AI wearables, says Carl Pei",
+          "summary": "Pei said that Nothing is not an AI-native company yet in its processes and he wants it to move faster.",
+          "links": [
+            {
+              "source": "TechCrunch",
+              "link": "https://techcrunch.com/2026/12/09/nothing-plans-to-be-more-than-a-challenger-in-ai-wearables-says-carl-pei/"
+            }
+          ]
+        },
+        {
+          "title": "Nvidia just issued a slew of new warnings about problems with its business",
+          "summary": "Nvidia's official 10-Q was overflowing with warnings and admissions of its business issues, ranging from export compliance to China sales to neocloud troubles.",
+          "links": [
+            {
+              "source": "TechCrunch",
+              "link": "https://techcrunch.com/2026/12/09/nvidia-just-issued-a-slew-of-new-warnings-about-problems-with-its-business/"
+            }
+          ]
+        },
+        {
+          "title": "Former product chief at X launches trust infrastructure startup called Foil",
+          "summary": "A new startup seeks to help companies tell the difference between good bots and bad bots, as agents increasingly become integrated into the flow of digital life.",
+          "links": [
+            {
+              "source": "TechCrunch",
+              "link": "https://techcrunch.com/2026/12/09/former-product-chief-at-x-launches-trust-infrastructure-startup-called-foil/"
+            }
+          ]
+        },
+        {
+          "title": "AI drug discovery startup Valkai hits $1.5B valuation after checks from Sequoia, Index, a16z",
+          "summary": "Valkai, a startup run by 29-year-old Vignesh Rajendran, announced a Series B round of funding on Wednesday that values the nearly two-year-old company at $1.5 billion.",
+          "links": [
+            {
+              "source": "TechCrunch",
+              "link": "https://techcrunch.com/2026/12/09/ai-drug-discovery-startup-valkai-hits-1-5b-valuation-after-checks-from-sequoia-index-a16z/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "India",
+      "stories": [
+        {
+          "title": "Ultrahuman Gets Breakthrough In Oura Dispute As US Rejects Latter’s Patent Claims",
+          "summary": "Smart ring maker Ultrahuman has received a breather in its ongoing legal battle with Finnish smart ring maker Oura, after…",
+          "links": [
+            {
+              "source": "Inc42",
+              "link": "https://inc42.com/buzz/ultrahuman-gets-breakthrough-in-oura-dispute-as-us-rejects-latters-patent-claims/"
+            }
+          ]
+        },
+        {
+          "title": "Fireflies.ai Eyes Cheaper India Subscriptions, Recorder Preorders To Open In Jan",
+          "summary": "AI-powered meeting assistant startup Fireflies.ai will open preorders for its hardware recorder, Fly, next month, cofounder and CEO Krish Ramineni…",
+          "links": [
+            {
+              "source": "Inc42",
+              "link": "https://inc42.com/buzz/fireflies-ai-eyes-cheaper-india-subscriptions-recorder-preorders-to-open-in-jan/"
+            }
+          ]
+        },
+        {
+          "title": "Travelstack IPO: Accel Rakes In ₹96 Cr, Anupam Mittal Mints 44.1X Return",
+          "summary": "FabHotels’ parent Travelstack Tech’s IPO has delivered significant returns to some of its early investors, with Shaadi.com founder Anupam Mittal…",
+          "links": [
+            {
+              "source": "Inc42",
+              "link": "https://inc42.com/buzz/travelstack-ipo-accel-rakes-in-%e2%82%b996-cr-anupam-mittal-mints-44-1x-return/"
+            }
+          ]
+        },
+        {
+          "title": "[Update] InCred IPO Subscribed 69% On Day 2, QIBs Lead Demand",
+          "summary": "Update | December 10, 2026, 17:35 IST Subscription for InCred Holdings’ IPO remained slow by the end of the second…",
+          "links": [
+            {
+              "source": "Inc42",
+              "link": "https://inc42.com/buzz/incred-ipo-subscribed-67-on-day-2-till-now-qibs-lead-demand/"
+            }
+          ]
+        },
+        {
+          "title": "Months After Centre’s FDI Easing, Amazon Launches Inventory-Based Exports From India",
+          "summary": "Months after the government notified inventory-based cross border ecommerce export, ecommerce giant Amazon unveiled its inventory-led model for ecommerce exports…",
+          "links": [
+            {
+              "source": "Inc42",
+              "link": "https://inc42.com/buzz/amazon-takes-inventory-based-route-to-exports-months-after-centre-clears-the-way/"
+            }
+          ]
+        },
+        {
+          "title": "Quick Commerce In 2026: A Tale Of Two Balance Sheets",
+          "summary": "A rising tide is said to lift all boats. In business, however, this is not always true. India’s quick commerce…",
+          "links": [
+            {
+              "source": "Inc42",
+              "link": "https://inc42.com/features/quick-commerce-in-2026-a-tale-of-two-balance-sheets/"
+            }
+          ]
+        },
+        {
+          "title": "[Update] Fibe IPO: Issue Subscribed 31% On Day 1, QIB Quota Oversubscribed",
+          "summary": "Update | December 10, 17:30 IST Fibe’s IPO ended day one with a 31% subscription, with investors bidding for 1.78…",
+          "links": [
+            {
+              "source": "Inc42",
+              "link": "https://inc42.com/buzz/fibe-ipo-issue-subscribed-13-on-day-1-so-far/"
+            }
+          ]
+        },
+        {
+          "title": "Kwality Wall’s To Acquire Majority Stake In Go Zero",
+          "summary": "Ice cream maker Kwality Wall’s (India) is in advanced talks to acquire a majority stake in homegrown ice cream brand…",
+          "links": [
+            {
+              "source": "Inc42",
+              "link": "https://inc42.com/buzz/kwality-walls-to-acquire-majority-stake-in-go-zero/"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "date": "2026-12-10",
+  "generated_at": "2026-12-10T14:40:29.264896+00:00",
+  "mode": "simple",
+  "story_count": 94,
+  "jobs": [
+    {
+      "title": "AI Research Engineer (Multi-Modal Agents)",
+      "company": "Tether Operations Limited",
+      "location": "UK Only",
+      "tags": [
+        "programming"
+      ],
+      "link": "https://remoteOK.com/remote-jobs/remote-ai-research-engineer-multi-modal-agents-tether-operations-limited-1138810"
+    },
+    {
+      "title": "ðï¸Affiliate Manager Sales Manager Job Code 179582160868857",
+      "company": "Coconut",
+      "location": "Remote",
+      "tags": [
+        "dev",
+        "exec",
+        "technical",
+        "customer support"
+      ],
+      "link": "https://remoteOK.com/remote-jobs/remote-affiliate-manager-sales-manager-job-code-179582160868857-coconut-1138807"
+    },
+    {
+      "title": "Core Systems Automation Engineer",
+      "company": "Intermedia",
+      "location": "US Only",
+      "tags": [
+        "devops"
+      ],
+      "link": "https://remoteOK.com/remote-jobs/remote-core-systems-automation-engineer-intermedia-1138803"
+    },
+    {
+      "title": "Staff Customer Engineer",
+      "company": "Collibra",
+      "location": "Asia",
+      "tags": [
+        "programming"
+      ],
+      "link": "https://remoteOK.com/remote-jobs/remote-staff-customer-engineer-collibra-1138799"
+    },
+    {
+      "title": "System Engineering Manager, Strategics - FSI - UK",
+      "company": "Everpure",
+      "location": "UK Only",
+      "tags": [
+        "sales"
+      ],
+      "link": "https://remoteOK.com/remote-jobs/remote-system-engineering-manager-strategics-fsi-uk-everpure-1138797"
+    },
+    {
+      "title": "Senior Pre-Sales Systems Engineer, Commercial - Richmond",
+      "company": "Everpure",
+      "location": "US Only",
+      "tags": [
+        "sales"
+      ],
+      "link": "https://remoteOK.com/remote-jobs/remote-senior-pre-sales-systems-engineer-commercial-richmond-everpure-1138796"
+    },
+    {
+      "title": "Head of Design Growth",
+      "company": "Owner.com",
+      "location": "San Francisco",
+      "tags": [
+        "design",
+        "marketing",
+        "ios",
+        "sys admin"
+      ],
+      "link": "https://remoteOK.com/remote-jobs/remote-head-of-design-growth-owner-com-1138785"
+    },
+    {
+      "title": "Paid Media Specialist",
+      "company": "Noventra Group Europe",
+      "location": "Remote",
+      "tags": [
+        "marketing",
+        "ads",
+        "facebook ads",
+        "google ads"
+      ],
+      "link": "https://remoteOK.com/remote-jobs/remote-paid-media-specialist-noventra-group-europe-1138780"
+    },
+    {
+      "title": "Associate Director of Clinical Product Strategy",
+      "company": "Ro",
+      "location": "New York, NY or Remote",
+      "tags": [
+        "exec",
+        "design",
+        "education",
+        "technical"
+      ],
+      "link": "https://remoteOK.com/remote-jobs/remote-associate-director-of-clinical-product-strategy-ro-1138772"
+    },
+    {
+      "title": "Entry Level Market Specialist ( Full Training Provide",
+      "company": "HILLSIDE ASSETS LIMITED",
+      "location": "Remote",
+      "tags": [
+        "other",
+        "crypto",
+        "finance",
+        "remote"
+      ],
+      "link": "https://remoteOK.com/remote-jobs/remote-entry-level-market-specialist-full-training-provide-hillside-assets-limited-1138770"
+    }
+  ]
+}

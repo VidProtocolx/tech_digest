@@ -6,6 +6,36 @@
       "name": "AI",
       "stories": [
         {
+          "title": "The Download: AI’s IVF gamble and Nvidia’s anti-smuggling plan",
+          "summary": "This is today’s edition of The Download, our weekday newsletter that provides a daily dose of what’s going on in the world of technology. AI is infiltrating IVF. We don’t know if it’s actually helping. Artificial intelli",
+          "links": [
+            {
+              "source": "MIT Technology Review",
+              "link": "https://www.technologyreview.com/2026/12/11/1152456/the-download-ai-ivf-biocreep-nvidia-chip-smuggling/"
+            }
+          ]
+        },
+        {
+          "title": "Four not-quite-breakthroughs that will shape 2027",
+          "summary": "Every year, our newsroom produces a list of 10 Breakthrough Technologies. It’s one of our favorite projects, and one we put a lot of thought into. We hope it helps our audience know which advances are really worth your a",
+          "links": [
+            {
+              "source": "MIT Technology Review",
+              "link": "https://www.technologyreview.com/2026/12/11/1152143/2027-breakthroughs-organ-preservation-tech/"
+            }
+          ]
+        },
+        {
+          "title": "AI is infiltrating IVF. We don’t know if it’s actually helping.",
+          "summary": "Artificial intelligence is rapidly infiltrating medicine. AI tools are being used to transcribe doctor appointments, triage patients, and analyze scans. And they might even be able to help people have babies. That’s the ",
+          "links": [
+            {
+              "source": "MIT Technology Review",
+              "link": "https://www.technologyreview.com/2026/12/11/1152260/ai-is-infiltrating-ivf-we-dont-know-if-its-actually-helping/"
+            }
+          ]
+        },
+        {
           "title": "The Download: An AI doomsday forecast and the end of gas stations",
           "summary": "This is today’s edition of The Download, our weekday newsletter that provides a daily dose of what’s going on in the world of technology. A landmark report forecast AI doom by 2030. We checked if it’s on track In April 2",
           "links": [
@@ -26,32 +56,22 @@
           ]
         },
         {
-          "title": "A landmark report forecast AI doom by 2030. We checked if it’s on track",
-          "summary": "In April 2025, a nonprofit research group called the AI Futures Project released an influential report called “AI 2027,” which attempted to predict, in extreme detail, exactly how AI might develop over the following mont",
+          "title": "Roundtables: What’s Working, What’s Changing, What’s Next in 2027",
+          "summary": "Listen to the session or watch below As 2026 comes to a close, what were the biggest storylines that unfolded across AI and climate tech? And what’s coming in 2027? Join MIT Technology Review executive editor Niall Firth",
           "links": [
             {
               "source": "MIT Technology Review",
-              "link": "https://www.technologyreview.com/2026/12/09/1151901/ai-2027-report-checked-if-on-track/"
+              "link": "https://www.technologyreview.com/2026/12/10/1150376/roundtables-whats-working-whats-changing-whats-next-in-2027/"
             }
           ]
         },
         {
-          "title": "Fraud prevention as a catalyst for growth",
-          "summary": "At financing platform Fundwell, the organization wanted to go beyond lending to build a full suite of digital and financial tools that could help businesses manage money more efficiently. It was struggling to scale, howe",
+          "title": "Investing in San Francisco",
+          "summary": "OpenAI is committing up to $100 million in loans to the Housing Accelerator Fund. The goal is to help stalled housing projects in San Francisco break ground.",
           "links": [
             {
-              "source": "MIT Technology Review",
-              "link": "https://www.technologyreview.com/2026/12/09/1148896/fraud-prevention-as-a-catalyst-for-growth/"
-            }
-          ]
-        },
-        {
-          "title": "The Download: AI maps the world, and reverse game theory",
-          "summary": "This is today’s edition of The Download, our weekday newsletter that provides a daily dose of what’s going on in the world of technology. The creator of Pokémon Go has built an AI model that mirrors the real world Nianti",
-          "links": [
-            {
-              "source": "MIT Technology Review",
-              "link": "https://www.technologyreview.com/2026/12/09/1151930/the-download-pokemon-go-ai-map-reverse-game-theory/"
+              "source": "OpenAI",
+              "link": "https://openai.com/index/investing-in-san-francisco-housing"
             }
           ]
         },
@@ -64,26 +84,6 @@
               "link": "https://openai.com/index/honoring-human-rights-defenders"
             }
           ]
-        },
-        {
-          "title": "OpenAI and Moonshot partner to introduce earlier interventions to help prevent violence-related harm",
-          "summary": "Learn how OpenAI and Moonshot are strengthening ChatGPT safeguards with in-chat warnings and temporary account pauses to help prevent violence-related harm.",
-          "links": [
-            {
-              "source": "OpenAI",
-              "link": "https://openai.com/index/violence-interventions-in-chatgpt"
-            }
-          ]
-        },
-        {
-          "title": "How Mazda and OpenAI are rethinking automotive design with Astra",
-          "summary": "Mazda and OpenAI explore AI agents for automotive design, using simulations to test crash components, improve aerodynamics, and inform future research.",
-          "links": [
-            {
-              "source": "OpenAI",
-              "link": "https://openai.com/index/mazda-openai-automotive-design-astra"
-            }
-          ]
         }
       ]
     },
@@ -91,82 +91,82 @@
       "name": "Tech & Startups",
       "stories": [
         {
-          "title": "Tesla Supercharging veterans raise $20M to power EVs, robotaxis and AI data centers",
-          "summary": "Hubber, a London-based startup, is building out members-only sites called PowerHubs, which are equipped with ultra-rapid charging bays that can deliver up to 600 kilowatts of power.",
+          "title": "AI agent Instinct rolls out its own app ahead of WhatsApp removal",
+          "summary": "Instinct isn't the only AI agent being pushed off WhatsApp; startups such as Twin are, too.",
           "links": [
             {
               "source": "TechCrunch",
-              "link": "https://techcrunch.com/2026/12/10/tesla-supercharging-veterans-raise-20m-to-power-evs-robotaxis-and-ai/"
+              "link": "https://techcrunch.com/2026/12/10/ai-agent-instinct-rolls-out-its-own-app-ahead-of-whatsapp-removal/"
             }
           ]
         },
         {
-          "title": "Government immigration systems around the world exposed millions of people’s passports and travel data",
-          "summary": "A security researcher found several countries' immigration systems exposed to the web. The bugs, now fixed, spilled millions of people's records online.",
+          "title": "Ex-special forces founders raise $24.5M to bring military tactics to disasters",
+          "summary": "Prime Minute, a startup run partly by military veterans, wants to knock out wildfires while they're still small by dropping self-steering canisters of water or foam from high up.",
           "links": [
             {
               "source": "TechCrunch",
-              "link": "https://techcrunch.com/2026/12/10/government-immigration-systems-around-the-world-exposed-millions-of-peoples-passports-and-travel-data/"
+              "link": "https://techcrunch.com/2026/12/10/ex-special-forces-founders-raise-24-5m-to-bring-military-tactics-to-disasters/"
             }
           ]
         },
         {
-          "title": "Palantir alums hit $1.35B valuation betting on what AI coding tools miss",
-          "summary": "Conduct's valuation has jumped 4.5-fold in less than six months as investors double down on AI-driven software modernization for enterprises.",
+          "title": "Nvidia’s stock gives back its Huang bump entirely",
+          "summary": "Jensen Huang received a hero's welcome on Nov. 23. Less than three weeks later, Nvidia's stock has given back virtually all of the gains that came with it.",
           "links": [
             {
               "source": "TechCrunch",
-              "link": "https://techcrunch.com/2026/12/10/palantir-alums-hit-1-35b-valuation-betting-on-what-ai-coding-tools-miss/"
+              "link": "https://techcrunch.com/2026/12/10/nvidias-stock-gives-back-its-huang-bump-entirely/"
             }
           ]
         },
         {
-          "title": "Uber launches EV charging features to get more drivers to go electric",
-          "summary": "The Charge with Uber feature lets drivers find available chargers, compare prices, initiate charging sessions, and pay for them, all within the Uber Driver app.",
+          "title": "It shouldn’t be this easy to launch an online smear campaign",
+          "summary": "The weird beef between Bitcoiners and Cloudflare on X has had some real-world consequences. It really should not be so easy to fabricate a panic like this.",
           "links": [
             {
               "source": "TechCrunch",
-              "link": "https://techcrunch.com/2026/12/10/uber-launches-ev-charging-feature-to-get-more-drivers-to-go-electric/"
+              "link": "https://techcrunch.com/2026/12/10/it-shouldnt-be-this-easy-to-launch-an-online-smear-campaign/"
             }
           ]
         },
         {
-          "title": "Nothing plans to be more than a challenger in AI wearables, says Carl Pei",
-          "summary": "Pei said that Nothing is not an AI-native company yet in its processes and he wants it to move faster.",
+          "title": "StrictlyVC’s going to the Googleplex: Join Astro Teller and Gideon Yu February 4",
+          "summary": "On February 4, our StrictlyVC event series returns with Astro Teller and Gideon Yu at the Googleplex.",
           "links": [
             {
               "source": "TechCrunch",
-              "link": "https://techcrunch.com/2026/12/09/nothing-plans-to-be-more-than-a-challenger-in-ai-wearables-says-carl-pei/"
+              "link": "https://techcrunch.com/2026/12/10/strictlyvcs-going-to-the-googleplex-join-astro-teller-and-gideon-yu-february-4/"
             }
           ]
         },
         {
-          "title": "Nvidia just issued a slew of new warnings about problems with its business",
-          "summary": "Nvidia's official 10-Q was overflowing with warnings and admissions of its business issues, ranging from export compliance to China sales to neocloud troubles.",
+          "title": "Runlayer nabs $90M from Iconiq, Satya Nadella, and Mustafa Suleyman",
+          "summary": "This was a preemptive round that came together in under a week, according to Runlayer. It's the startup's third round in a year, bringing its total funding to $132 million.",
           "links": [
             {
               "source": "TechCrunch",
-              "link": "https://techcrunch.com/2026/12/09/nvidia-just-issued-a-slew-of-new-warnings-about-problems-with-its-business/"
+              "link": "https://techcrunch.com/2026/12/10/runlayer-nabs-90m-from-iconiq-satya-nadella-and-mustafa-suleyman/"
             }
           ]
         },
         {
-          "title": "Former product chief at X launches trust infrastructure startup called Foil",
-          "summary": "A new startup seeks to help companies tell the difference between good bots and bad bots, as agents increasingly become integrated into the flow of digital life.",
+          "title": "Rocket Money promised subscription savings — now it’s paying $27.5M to settle FTC claims",
+          "summary": "The app that helps consumers cancel unwanted subscriptions allegedly required users to navigate as many as 15 screens to cancel its own.",
           "links": [
             {
               "source": "TechCrunch",
-              "link": "https://techcrunch.com/2026/12/09/former-product-chief-at-x-launches-trust-infrastructure-startup-called-foil/"
+              "link": "https://techcrunch.com/2026/12/10/rocket-money-promised-subscription-savings-now-its-paying-27-5m-to-settle-ftc-claims/"
             }
           ]
         },
         {
-          "title": "AI drug discovery startup Valkai hits $1.5B valuation after checks from Sequoia, Index, a16z",
-          "summary": "Valkai, a startup run by 29-year-old Vignesh Rajendran, announced a Series B round of funding on Wednesday that values the nearly two-year-old company at $1.5 billion.",
+          "title": "Here is Jensen Huang’s plan to stop Nvidia chip diversion",
+          "summary": "The embattled Nvidia CEO testified in Congress for the third time this month.",
           "links": [
             {
               "source": "TechCrunch",
-              "link": "https://techcrunch.com/2026/12/09/ai-drug-discovery-startup-valkai-hits-1-5b-valuation-after-checks-from-sequoia-index-a16z/"
+              "link": "https://techcrunch.com/2026/12/10/here-is-jensen-huangs-plan-to-stop-nvidia-chip-diversion/"
             }
           ]
         }
@@ -176,197 +176,188 @@
       "name": "India",
       "stories": [
         {
-          "title": "Ultrahuman Gets Breakthrough In Oura Dispute As US Rejects Latter’s Patent Claims",
-          "summary": "Smart ring maker Ultrahuman has received a breather in its ongoing legal battle with Finnish smart ring maker Oura, after…",
+          "title": "[Update] InCred IPO Closes With 4.41X Oversubscription",
+          "summary": "Update | December 11, 2026, 20:10 IST Subscription for InCred Holdings’ IPO ended the third day of bidding with an…",
           "links": [
             {
               "source": "Inc42",
-              "link": "https://inc42.com/buzz/ultrahuman-gets-breakthrough-in-oura-dispute-as-us-rejects-latters-patent-claims/"
+              "link": "https://inc42.com/buzz/incred-ipo-subscribed-1-12x-on-final-day-so-far-qibs-lead-demand/"
             }
           ]
         },
         {
-          "title": "Fireflies.ai Eyes Cheaper India Subscriptions, Recorder Preorders To Open In Jan",
-          "summary": "AI-powered meeting assistant startup Fireflies.ai will open preorders for its hardware recorder, Fly, next month, cofounder and CEO Krish Ramineni…",
+          "title": "December’s New-Age Tech IPO Rush Tests Investor Appetite",
+          "summary": "“There is a tide in the affairs of men, which, taken at the flood, leads on to fortune,” says Brutus…",
           "links": [
             {
               "source": "Inc42",
-              "link": "https://inc42.com/buzz/fireflies-ai-eyes-cheaper-india-subscriptions-recorder-preorders-to-open-in-jan/"
+              "link": "https://inc42.com/features/decembers-new-age-tech-ipo-rush-tests-investor-appetite/"
             }
           ]
         },
         {
-          "title": "Travelstack IPO: Accel Rakes In ₹96 Cr, Anupam Mittal Mints 44.1X Return",
-          "summary": "FabHotels’ parent Travelstack Tech’s IPO has delivered significant returns to some of its early investors, with Shaadi.com founder Anupam Mittal…",
+          "title": "[Update] Fibe IPO Subscribed 38% On Day 2, Receives Muted Retail Demand",
+          "summary": "Update| December 11, 2026, 19:20 IST Lendingtech company Fibe’s IPO was subscribed 38% at the end of the second day…",
           "links": [
             {
               "source": "Inc42",
-              "link": "https://inc42.com/buzz/travelstack-ipo-accel-rakes-in-%e2%82%b996-cr-anupam-mittal-mints-44-1x-return/"
+              "link": "https://inc42.com/buzz/fibe-ipo-subscribed-33-on-day-2-so-far-qib-quota-fully-booked/"
             }
           ]
         },
         {
-          "title": "[Update] InCred IPO Subscribed 69% On Day 2, QIBs Lead Demand",
-          "summary": "Update | December 10, 2026, 17:35 IST Subscription for InCred Holdings’ IPO remained slow by the end of the second…",
+          "title": "[Update] Travelstack Tech Shares End Debut Session 3.9% Below IPO Price On BSE",
+          "summary": "Update| December 11, 2026, 18:50 IST Shares of Travelstack Tech, the parent company of FabHotels, ended their debut trading session…",
           "links": [
             {
               "source": "Inc42",
-              "link": "https://inc42.com/buzz/incred-ipo-subscribed-67-on-day-2-till-now-qibs-lead-demand/"
+              "link": "https://inc42.com/buzz/fabhotels-parent-travelstack-lists-flat-at-%e2%82%b9175-on-bse/"
             }
           ]
         },
         {
-          "title": "Months After Centre’s FDI Easing, Amazon Launches Inventory-Based Exports From India",
-          "summary": "Months after the government notified inventory-based cross border ecommerce export, ecommerce giant Amazon unveiled its inventory-led model for ecommerce exports…",
+          "title": "[Update] PRISM IPO: Issue Subscribed 40% On Day 1",
+          "summary": "Update | December 11, 19:00 IST OYO parent PRISM’s IPO was subscribed 40% on day one of bidding. The issue…",
           "links": [
             {
               "source": "Inc42",
-              "link": "https://inc42.com/buzz/amazon-takes-inventory-based-route-to-exports-months-after-centre-clears-the-way/"
+              "link": "https://inc42.com/buzz/prism-ipo-issue-subscribed-20-on-day-1-so-far/"
             }
           ]
         },
         {
-          "title": "Quick Commerce In 2026: A Tale Of Two Balance Sheets",
-          "summary": "A rising tide is said to lift all boats. In business, however, this is not always true. India’s quick commerce…",
+          "title": "Navi Swings Into The Black In H1 FY27, Reports ₹131 Cr Profit",
+          "summary": "Fintech major Navi swung to the black in the first half of the ongoing fiscal year (H1 FY27), the company’s…",
           "links": [
             {
               "source": "Inc42",
-              "link": "https://inc42.com/features/quick-commerce-in-2026-a-tale-of-two-balance-sheets/"
+              "link": "https://inc42.com/buzz/navi-swings-to-the-black-in-h1-fy27-reports-%e2%82%b9131-cr-profit/"
             }
           ]
         },
         {
-          "title": "[Update] Fibe IPO: Issue Subscribed 31% On Day 1, QIB Quota Oversubscribed",
-          "summary": "Update | December 10, 17:30 IST Fibe’s IPO ended day one with a 31% subscription, with investors bidding for 1.78…",
+          "title": "Sachin Bansal Challenges Fresh ED Notice Over Flipkart’s Myntra Acquisition",
+          "summary": "Flipkart cofounder and Navi founder Sachin Bansal has challenged a fresh show-cause notice from the ED over alleged foreign exchange…",
           "links": [
             {
               "source": "Inc42",
-              "link": "https://inc42.com/buzz/fibe-ipo-issue-subscribed-13-on-day-1-so-far/"
+              "link": "https://inc42.com/buzz/sachin-bansal-challenges-fresh-ed-notice-over-flipkarts-myntra-acquisition/"
             }
           ]
         },
         {
-          "title": "Kwality Wall’s To Acquire Majority Stake In Go Zero",
-          "summary": "Ice cream maker Kwality Wall’s (India) is in advanced talks to acquire a majority stake in homegrown ice cream brand…",
+          "title": "[Update] Atomberg’s IPO Oversubscribed 2X On Day 1",
+          "summary": "Update | December 11, 17:28 IST Atomberg’s IPO closed the first day of bidding oversubscribed by 2X. The issue received…",
           "links": [
             {
               "source": "Inc42",
-              "link": "https://inc42.com/buzz/kwality-walls-to-acquire-majority-stake-in-go-zero/"
+              "link": "https://inc42.com/buzz/atombergs-ipo-oversubscribed-1-51x-within-hours-on-day-1/"
             }
           ]
         }
       ]
     }
   ],
-  "date": "2026-12-10",
-  "generated_at": "2026-12-10T14:40:29.264896+00:00",
+  "date": "2026-12-11",
+  "generated_at": "2026-12-11T15:30:03.609944+00:00",
   "mode": "simple",
-  "story_count": 94,
+  "story_count": 82,
   "jobs": [
     {
-      "title": "AI Research Engineer (Multi-Modal Agents)",
-      "company": "Tether Operations Limited",
+      "title": "Senior Design Engineer",
+      "company": "Coder Technologies Inc.",
+      "location": "US Only",
+      "tags": [
+        "design"
+      ],
+      "link": "https://remoteOK.com/remote-jobs/remote-senior-design-engineer-coder-technologies-inc-1138851"
+    },
+    {
+      "title": "Manager Study Start Up and Regulatory Affairs",
+      "company": "Ergomed",
       "location": "UK Only",
       "tags": [
         "programming"
       ],
-      "link": "https://remoteOK.com/remote-jobs/remote-ai-research-engineer-multi-modal-agents-tether-operations-limited-1138810"
+      "link": "https://remoteOK.com/remote-jobs/remote-manager-study-start-up-and-regulatory-affairs-ergomed-1138849"
     },
     {
-      "title": "ðï¸Affiliate Manager Sales Manager Job Code 179582160868857",
-      "company": "Coconut",
-      "location": "Remote",
-      "tags": [
-        "dev",
-        "exec",
-        "technical",
-        "customer support"
-      ],
-      "link": "https://remoteOK.com/remote-jobs/remote-affiliate-manager-sales-manager-job-code-179582160868857-coconut-1138807"
-    },
-    {
-      "title": "Core Systems Automation Engineer",
-      "company": "Intermedia",
+      "title": "Senior Security AI Solutions Engineer",
+      "company": "The Nielsen Company",
       "location": "US Only",
       "tags": [
         "devops"
       ],
-      "link": "https://remoteOK.com/remote-jobs/remote-core-systems-automation-engineer-intermedia-1138803"
+      "link": "https://remoteOK.com/remote-jobs/remote-senior-security-ai-solutions-engineer-the-nielsen-company-1138844"
     },
     {
-      "title": "Staff Customer Engineer",
-      "company": "Collibra",
-      "location": "Asia",
+      "title": "Staff Software Engineer - Data Platform & Entity Resolution",
+      "company": "6sense",
+      "location": "US Only",
       "tags": [
         "programming"
       ],
-      "link": "https://remoteOK.com/remote-jobs/remote-staff-customer-engineer-collibra-1138799"
+      "link": "https://remoteOK.com/remote-jobs/remote-staff-software-engineer-data-platform-entity-resolution-6sense-1138839"
     },
     {
-      "title": "System Engineering Manager, Strategics - FSI - UK",
-      "company": "Everpure",
+      "title": "Enterprise Sales Engineer",
+      "company": "Rubrik Job Board",
       "location": "UK Only",
       "tags": [
         "sales"
       ],
-      "link": "https://remoteOK.com/remote-jobs/remote-system-engineering-manager-strategics-fsi-uk-everpure-1138797"
+      "link": "https://remoteOK.com/remote-jobs/remote-enterprise-sales-engineer-rubrik-job-board-1138838"
     },
     {
-      "title": "Senior Pre-Sales Systems Engineer, Commercial - Richmond",
-      "company": "Everpure",
+      "title": "Sales Development Representative | NYC or Boston | Remote",
+      "company": "Grafana Labs",
       "location": "US Only",
       "tags": [
         "sales"
       ],
-      "link": "https://remoteOK.com/remote-jobs/remote-senior-pre-sales-systems-engineer-commercial-richmond-everpure-1138796"
+      "link": "https://remoteOK.com/remote-jobs/remote-sales-development-representative-nyc-or-boston-remote-grafana-labs-1138836"
     },
     {
-      "title": "Head of Design Growth",
-      "company": "Owner.com",
-      "location": "San Francisco",
+      "title": "Enterprise Architect - Cloud Solutions",
+      "company": "Coalfire",
+      "location": "US Only",
       "tags": [
-        "design",
-        "marketing",
-        "ios",
+        "devops"
+      ],
+      "link": "https://remoteOK.com/remote-jobs/remote-enterprise-architect-cloud-solutions-coalfire-1138834"
+    },
+    {
+      "title": "Technical Support Engineer Contract",
+      "company": "CertifyOS",
+      "location": "Bengaluru",
+      "tags": [
+        "customer support",
+        "jira",
+        "saas",
         "sys admin"
       ],
-      "link": "https://remoteOK.com/remote-jobs/remote-head-of-design-growth-owner-com-1138785"
+      "link": "https://remoteOK.com/remote-jobs/remote-technical-support-engineer-contract-certifyos-1138829"
     },
     {
-      "title": "Paid Media Specialist",
-      "company": "Noventra Group Europe",
+      "title": "Forward Deployed Product Manager New Verticals",
+      "company": "Midstream Health",
       "location": "Remote",
       "tags": [
-        "marketing",
-        "ads",
-        "facebook ads",
-        "google ads"
-      ],
-      "link": "https://remoteOK.com/remote-jobs/remote-paid-media-specialist-noventra-group-europe-1138780"
-    },
-    {
-      "title": "Associate Director of Clinical Product Strategy",
-      "company": "Ro",
-      "location": "New York, NY or Remote",
-      "tags": [
+        "product manager",
         "exec",
-        "design",
-        "education",
-        "technical"
+        "sys admin",
+        "dev"
       ],
-      "link": "https://remoteOK.com/remote-jobs/remote-associate-director-of-clinical-product-strategy-ro-1138772"
+      "link": "https://remoteOK.com/remote-jobs/remote-forward-deployed-product-manager-new-verticals-midstream-health-1138826"
     },
     {
-      "title": "Entry Level Market Specialist ( Full Training Provide",
-      "company": "HILLSIDE ASSETS LIMITED",
-      "location": "Remote",
+      "title": "Product Solutions Engineer",
+      "company": "Oscilar",
+      "location": "Latin America",
       "tags": [
-        "other",
-        "crypto",
-        "finance",
-        "remote"
+        "programming"
       ],
-      "link": "https://remoteOK.com/remote-jobs/remote-entry-level-market-specialist-full-training-provide-hillside-assets-limited-1138770"
+      "link": "https://remoteOK.com/remote-jobs/remote-product-solutions-engineer-oscilar-1138825"
     }
   ]
 }

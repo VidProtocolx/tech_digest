@@ -1,0 +1,363 @@
+{
+  "overview": "",
+  "top_stories": [],
+  "sections": [
+    {
+      "name": "AI",
+      "stories": [
+        {
+          "title": "The Download: AI’s IVF gamble and Nvidia’s anti-smuggling plan",
+          "summary": "This is today’s edition of The Download, our weekday newsletter that provides a daily dose of what’s going on in the world of technology. AI is infiltrating IVF. We don’t know if it’s actually helping. Artificial intelli",
+          "links": [
+            {
+              "source": "MIT Technology Review",
+              "link": "https://www.technologyreview.com/2026/12/11/1152456/the-download-ai-ivf-biocreep-nvidia-chip-smuggling/"
+            }
+          ]
+        },
+        {
+          "title": "Four not-quite-breakthroughs that will shape 2027",
+          "summary": "Every year, our newsroom produces a list of 10 Breakthrough Technologies. It’s one of our favorite projects, and one we put a lot of thought into. We hope it helps our audience know which advances are really worth your a",
+          "links": [
+            {
+              "source": "MIT Technology Review",
+              "link": "https://www.technologyreview.com/2026/12/11/1152143/2027-breakthroughs-organ-preservation-tech/"
+            }
+          ]
+        },
+        {
+          "title": "AI is infiltrating IVF. We don’t know if it’s actually helping.",
+          "summary": "Artificial intelligence is rapidly infiltrating medicine. AI tools are being used to transcribe doctor appointments, triage patients, and analyze scans. And they might even be able to help people have babies. That’s the ",
+          "links": [
+            {
+              "source": "MIT Technology Review",
+              "link": "https://www.technologyreview.com/2026/12/11/1152260/ai-is-infiltrating-ivf-we-dont-know-if-its-actually-helping/"
+            }
+          ]
+        },
+        {
+          "title": "The Download: An AI doomsday forecast and the end of gas stations",
+          "summary": "This is today’s edition of The Download, our weekday newsletter that provides a daily dose of what’s going on in the world of technology. A landmark report forecast AI doom by 2030. We checked if it’s on track In April 2",
+          "links": [
+            {
+              "source": "MIT Technology Review",
+              "link": "https://www.technologyreview.com/2026/12/10/1152196/the-download-ai-2027-doomsday-forecast-gas-stations-evs/"
+            }
+          ]
+        },
+        {
+          "title": "The EV transition is coming. What happens to gas stations?",
+          "summary": "Imagine a future where most drivers have switched to EVs and there are just a handful of gas-powered stragglers driving around your city. Those holdouts will still need to fuel up, but they certainly won’t need all the g",
+          "links": [
+            {
+              "source": "MIT Technology Review",
+              "link": "https://www.technologyreview.com/2026/12/10/1152063/gas-stations-closing/"
+            }
+          ]
+        },
+        {
+          "title": "Roundtables: What’s Working, What’s Changing, What’s Next in 2027",
+          "summary": "Listen to the session or watch below As 2026 comes to a close, what were the biggest storylines that unfolded across AI and climate tech? And what’s coming in 2027? Join MIT Technology Review executive editor Niall Firth",
+          "links": [
+            {
+              "source": "MIT Technology Review",
+              "link": "https://www.technologyreview.com/2026/12/10/1150376/roundtables-whats-working-whats-changing-whats-next-in-2027/"
+            }
+          ]
+        },
+        {
+          "title": "Investing in San Francisco",
+          "summary": "OpenAI is committing up to $100 million in loans to the Housing Accelerator Fund. The goal is to help stalled housing projects in San Francisco break ground.",
+          "links": [
+            {
+              "source": "OpenAI",
+              "link": "https://openai.com/index/investing-in-san-francisco-housing"
+            }
+          ]
+        },
+        {
+          "title": "Honoring human rights defenders",
+          "summary": "On Human Rights Day, OpenAI shares resources for human rights defenders who use AI. Learn how to secure your account, manage data, and report concerns.",
+          "links": [
+            {
+              "source": "OpenAI",
+              "link": "https://openai.com/index/honoring-human-rights-defenders"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Tech & Startups",
+      "stories": [
+        {
+          "title": "AI agent Instinct rolls out its own app ahead of WhatsApp removal",
+          "summary": "Instinct isn't the only AI agent being pushed off WhatsApp; startups such as Twin are, too.",
+          "links": [
+            {
+              "source": "TechCrunch",
+              "link": "https://techcrunch.com/2026/12/10/ai-agent-instinct-rolls-out-its-own-app-ahead-of-whatsapp-removal/"
+            }
+          ]
+        },
+        {
+          "title": "Ex-special forces founders raise $24.5M to bring military tactics to disasters",
+          "summary": "Prime Minute, a startup run partly by military veterans, wants to knock out wildfires while they're still small by dropping self-steering canisters of water or foam from high up.",
+          "links": [
+            {
+              "source": "TechCrunch",
+              "link": "https://techcrunch.com/2026/12/10/ex-special-forces-founders-raise-24-5m-to-bring-military-tactics-to-disasters/"
+            }
+          ]
+        },
+        {
+          "title": "Nvidia’s stock gives back its Huang bump entirely",
+          "summary": "Jensen Huang received a hero's welcome on Nov. 23. Less than three weeks later, Nvidia's stock has given back virtually all of the gains that came with it.",
+          "links": [
+            {
+              "source": "TechCrunch",
+              "link": "https://techcrunch.com/2026/12/10/nvidias-stock-gives-back-its-huang-bump-entirely/"
+            }
+          ]
+        },
+        {
+          "title": "It shouldn’t be this easy to launch an online smear campaign",
+          "summary": "The weird beef between Bitcoiners and Cloudflare on X has had some real-world consequences. It really should not be so easy to fabricate a panic like this.",
+          "links": [
+            {
+              "source": "TechCrunch",
+              "link": "https://techcrunch.com/2026/12/10/it-shouldnt-be-this-easy-to-launch-an-online-smear-campaign/"
+            }
+          ]
+        },
+        {
+          "title": "StrictlyVC’s going to the Googleplex: Join Astro Teller and Gideon Yu February 4",
+          "summary": "On February 4, our StrictlyVC event series returns with Astro Teller and Gideon Yu at the Googleplex.",
+          "links": [
+            {
+              "source": "TechCrunch",
+              "link": "https://techcrunch.com/2026/12/10/strictlyvcs-going-to-the-googleplex-join-astro-teller-and-gideon-yu-february-4/"
+            }
+          ]
+        },
+        {
+          "title": "Runlayer nabs $90M from Iconiq, Satya Nadella, and Mustafa Suleyman",
+          "summary": "This was a preemptive round that came together in under a week, according to Runlayer. It's the startup's third round in a year, bringing its total funding to $132 million.",
+          "links": [
+            {
+              "source": "TechCrunch",
+              "link": "https://techcrunch.com/2026/12/10/runlayer-nabs-90m-from-iconiq-satya-nadella-and-mustafa-suleyman/"
+            }
+          ]
+        },
+        {
+          "title": "Rocket Money promised subscription savings — now it’s paying $27.5M to settle FTC claims",
+          "summary": "The app that helps consumers cancel unwanted subscriptions allegedly required users to navigate as many as 15 screens to cancel its own.",
+          "links": [
+            {
+              "source": "TechCrunch",
+              "link": "https://techcrunch.com/2026/12/10/rocket-money-promised-subscription-savings-now-its-paying-27-5m-to-settle-ftc-claims/"
+            }
+          ]
+        },
+        {
+          "title": "Here is Jensen Huang’s plan to stop Nvidia chip diversion",
+          "summary": "The embattled Nvidia CEO testified in Congress for the third time this month.",
+          "links": [
+            {
+              "source": "TechCrunch",
+              "link": "https://techcrunch.com/2026/12/10/here-is-jensen-huangs-plan-to-stop-nvidia-chip-diversion/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "India",
+      "stories": [
+        {
+          "title": "[Update] InCred IPO Closes With 4.41X Oversubscription",
+          "summary": "Update | December 11, 2026, 20:10 IST Subscription for InCred Holdings’ IPO ended the third day of bidding with an…",
+          "links": [
+            {
+              "source": "Inc42",
+              "link": "https://inc42.com/buzz/incred-ipo-subscribed-1-12x-on-final-day-so-far-qibs-lead-demand/"
+            }
+          ]
+        },
+        {
+          "title": "December’s New-Age Tech IPO Rush Tests Investor Appetite",
+          "summary": "“There is a tide in the affairs of men, which, taken at the flood, leads on to fortune,” says Brutus…",
+          "links": [
+            {
+              "source": "Inc42",
+              "link": "https://inc42.com/features/decembers-new-age-tech-ipo-rush-tests-investor-appetite/"
+            }
+          ]
+        },
+        {
+          "title": "[Update] Fibe IPO Subscribed 38% On Day 2, Receives Muted Retail Demand",
+          "summary": "Update| December 11, 2026, 19:20 IST Lendingtech company Fibe’s IPO was subscribed 38% at the end of the second day…",
+          "links": [
+            {
+              "source": "Inc42",
+              "link": "https://inc42.com/buzz/fibe-ipo-subscribed-33-on-day-2-so-far-qib-quota-fully-booked/"
+            }
+          ]
+        },
+        {
+          "title": "[Update] Travelstack Tech Shares End Debut Session 3.9% Below IPO Price On BSE",
+          "summary": "Update| December 11, 2026, 18:50 IST Shares of Travelstack Tech, the parent company of FabHotels, ended their debut trading session…",
+          "links": [
+            {
+              "source": "Inc42",
+              "link": "https://inc42.com/buzz/fabhotels-parent-travelstack-lists-flat-at-%e2%82%b9175-on-bse/"
+            }
+          ]
+        },
+        {
+          "title": "[Update] PRISM IPO: Issue Subscribed 40% On Day 1",
+          "summary": "Update | December 11, 19:00 IST OYO parent PRISM’s IPO was subscribed 40% on day one of bidding. The issue…",
+          "links": [
+            {
+              "source": "Inc42",
+              "link": "https://inc42.com/buzz/prism-ipo-issue-subscribed-20-on-day-1-so-far/"
+            }
+          ]
+        },
+        {
+          "title": "Navi Swings Into The Black In H1 FY27, Reports ₹131 Cr Profit",
+          "summary": "Fintech major Navi swung to the black in the first half of the ongoing fiscal year (H1 FY27), the company’s…",
+          "links": [
+            {
+              "source": "Inc42",
+              "link": "https://inc42.com/buzz/navi-swings-to-the-black-in-h1-fy27-reports-%e2%82%b9131-cr-profit/"
+            }
+          ]
+        },
+        {
+          "title": "Sachin Bansal Challenges Fresh ED Notice Over Flipkart’s Myntra Acquisition",
+          "summary": "Flipkart cofounder and Navi founder Sachin Bansal has challenged a fresh show-cause notice from the ED over alleged foreign exchange…",
+          "links": [
+            {
+              "source": "Inc42",
+              "link": "https://inc42.com/buzz/sachin-bansal-challenges-fresh-ed-notice-over-flipkarts-myntra-acquisition/"
+            }
+          ]
+        },
+        {
+          "title": "[Update] Atomberg’s IPO Oversubscribed 2X On Day 1",
+          "summary": "Update | December 11, 17:28 IST Atomberg’s IPO closed the first day of bidding oversubscribed by 2X. The issue received…",
+          "links": [
+            {
+              "source": "Inc42",
+              "link": "https://inc42.com/buzz/atombergs-ipo-oversubscribed-1-51x-within-hours-on-day-1/"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "date": "2026-12-11",
+  "generated_at": "2026-12-11T15:30:03.609944+00:00",
+  "mode": "simple",
+  "story_count": 82,
+  "jobs": [
+    {
+      "title": "Senior Design Engineer",
+      "company": "Coder Technologies Inc.",
+      "location": "US Only",
+      "tags": [
+        "design"
+      ],
+      "link": "https://remoteOK.com/remote-jobs/remote-senior-design-engineer-coder-technologies-inc-1138851"
+    },
+    {
+      "title": "Manager Study Start Up and Regulatory Affairs",
+      "company": "Ergomed",
+      "location": "UK Only",
+      "tags": [
+        "programming"
+      ],
+      "link": "https://remoteOK.com/remote-jobs/remote-manager-study-start-up-and-regulatory-affairs-ergomed-1138849"
+    },
+    {
+      "title": "Senior Security AI Solutions Engineer",
+      "company": "The Nielsen Company",
+      "location": "US Only",
+      "tags": [
+        "devops"
+      ],
+      "link": "https://remoteOK.com/remote-jobs/remote-senior-security-ai-solutions-engineer-the-nielsen-company-1138844"
+    },
+    {
+      "title": "Staff Software Engineer - Data Platform & Entity Resolution",
+      "company": "6sense",
+      "location": "US Only",
+      "tags": [
+        "programming"
+      ],
+      "link": "https://remoteOK.com/remote-jobs/remote-staff-software-engineer-data-platform-entity-resolution-6sense-1138839"
+    },
+    {
+      "title": "Enterprise Sales Engineer",
+      "company": "Rubrik Job Board",
+      "location": "UK Only",
+      "tags": [
+        "sales"
+      ],
+      "link": "https://remoteOK.com/remote-jobs/remote-enterprise-sales-engineer-rubrik-job-board-1138838"
+    },
+    {
+      "title": "Sales Development Representative | NYC or Boston | Remote",
+      "company": "Grafana Labs",
+      "location": "US Only",
+      "tags": [
+        "sales"
+      ],
+      "link": "https://remoteOK.com/remote-jobs/remote-sales-development-representative-nyc-or-boston-remote-grafana-labs-1138836"
+    },
+    {
+      "title": "Enterprise Architect - Cloud Solutions",
+      "company": "Coalfire",
+      "location": "US Only",
+      "tags": [
+        "devops"
+      ],
+      "link": "https://remoteOK.com/remote-jobs/remote-enterprise-architect-cloud-solutions-coalfire-1138834"
+    },
+    {
+      "title": "Technical Support Engineer Contract",
+      "company": "CertifyOS",
+      "location": "Bengaluru",
+      "tags": [
+        "customer support",
+        "jira",
+        "saas",
+        "sys admin"
+      ],
+      "link": "https://remoteOK.com/remote-jobs/remote-technical-support-engineer-contract-certifyos-1138829"
+    },
+    {
+      "title": "Forward Deployed Product Manager New Verticals",
+      "company": "Midstream Health",
+      "location": "Remote",
+      "tags": [
+        "product manager",
+        "exec",
+        "sys admin",
+        "dev"
+      ],
+      "link": "https://remoteOK.com/remote-jobs/remote-forward-deployed-product-manager-new-verticals-midstream-health-1138826"
+    },
+    {
+      "title": "Product Solutions Engineer",
+      "company": "Oscilar",
+      "location": "Latin America",
+      "tags": [
+        "programming"
+      ],
+      "link": "https://remoteOK.com/remote-jobs/remote-product-solutions-engineer-oscilar-1138825"
+    }
+  ]
+}

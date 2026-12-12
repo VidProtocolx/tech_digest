@@ -6,6 +6,16 @@
       "name": "AI",
       "stories": [
         {
+          "title": "Why dim software factories are the way forward",
+          "summary": "In the 1980s, most automobiles were not built as well as they are today. Often, the parts didn’t quite fit together, and they came off the assembly line still needing work. Manufacturers were building for volume, with a ",
+          "links": [
+            {
+              "source": "MIT Technology Review",
+              "link": "https://www.technologyreview.com/2026/12/11/1152208/why-dim-software-factories-are-the-way-forward/"
+            }
+          ]
+        },
+        {
           "title": "The Download: AI’s IVF gamble and Nvidia’s anti-smuggling plan",
           "summary": "This is today’s edition of The Download, our weekday newsletter that provides a daily dose of what’s going on in the world of technology. AI is infiltrating IVF. We don’t know if it’s actually helping. Artificial intelli",
           "links": [
@@ -36,52 +46,22 @@
           ]
         },
         {
-          "title": "The Download: An AI doomsday forecast and the end of gas stations",
-          "summary": "This is today’s edition of The Download, our weekday newsletter that provides a daily dose of what’s going on in the world of technology. A landmark report forecast AI doom by 2030. We checked if it’s on track In April 2",
-          "links": [
-            {
-              "source": "MIT Technology Review",
-              "link": "https://www.technologyreview.com/2026/12/10/1152196/the-download-ai-2027-doomsday-forecast-gas-stations-evs/"
-            }
-          ]
-        },
-        {
-          "title": "The EV transition is coming. What happens to gas stations?",
-          "summary": "Imagine a future where most drivers have switched to EVs and there are just a handful of gas-powered stragglers driving around your city. Those holdouts will still need to fuel up, but they certainly won’t need all the g",
-          "links": [
-            {
-              "source": "MIT Technology Review",
-              "link": "https://www.technologyreview.com/2026/12/10/1152063/gas-stations-closing/"
-            }
-          ]
-        },
-        {
-          "title": "Roundtables: What’s Working, What’s Changing, What’s Next in 2027",
-          "summary": "Listen to the session or watch below As 2026 comes to a close, what were the biggest storylines that unfolded across AI and climate tech? And what’s coming in 2027? Join MIT Technology Review executive editor Niall Firth",
-          "links": [
-            {
-              "source": "MIT Technology Review",
-              "link": "https://www.technologyreview.com/2026/12/10/1150376/roundtables-whats-working-whats-changing-whats-next-in-2027/"
-            }
-          ]
-        },
-        {
-          "title": "Investing in San Francisco",
-          "summary": "OpenAI is committing up to $100 million in loans to the Housing Accelerator Fund. The goal is to help stalled housing projects in San Francisco break ground.",
+          "title": "Introducing GPT‑6.3 Astra",
+          "summary": "We’re introducing GPT‑6.3 Astra, our new flagship model for your hardest work.",
           "links": [
             {
               "source": "OpenAI",
-              "link": "https://openai.com/index/investing-in-san-francisco-housing"
+              "link": "https://openai.com/index/introducing-gpt-6-3-astra"
             }
           ]
         },
         {
-          "title": "Honoring human rights defenders",
-          "summary": "On Human Rights Day, OpenAI shares resources for human rights defenders who use AI. Learn how to secure your account, manage data, and report concerns.",
+          "title": "Easing power grid congestion",
+          "summary": "CANOS-PST and CANOS-Switch help grid operators relieve power grid congestion in milliseconds.",
           "links": [
             {
-              "source": "OpenAI",
-              "link": "https://openai.com/index/honoring-human-rights-defenders"
+              "source": "Google DeepMind",
+              "link": "https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion/"
             }
           ]
         }
@@ -91,82 +71,82 @@
       "name": "Tech & Startups",
       "stories": [
         {
-          "title": "AI agent Instinct rolls out its own app ahead of WhatsApp removal",
-          "summary": "Instinct isn't the only AI agent being pushed off WhatsApp; startups such as Twin are, too.",
+          "title": "Zoox co-founder’s newest project is a shape-shifting delivery robot",
+          "summary": "Hyprlabs, the company co-founded by Tim Kentley-Klay, says it's committed to a business model that eliminates delivery fees for customers.",
           "links": [
             {
               "source": "TechCrunch",
-              "link": "https://techcrunch.com/2026/12/10/ai-agent-instinct-rolls-out-its-own-app-ahead-of-whatsapp-removal/"
+              "link": "https://techcrunch.com/2026/12/11/zoox-co-founders-newest-project-is-a-shape-shifting-delivery-robot/"
             }
           ]
         },
         {
-          "title": "Ex-special forces founders raise $24.5M to bring military tactics to disasters",
-          "summary": "Prime Minute, a startup run partly by military veterans, wants to knock out wildfires while they're still small by dropping self-steering canisters of water or foam from high up.",
+          "title": "SpaceX is building a 64-foot wall around its data center. Will it stop complaints?",
+          "summary": "SpaceX's Colossus data centers have been the target of lawsuits claiming they're noise nuisances. Maybe a wall will fix things?",
           "links": [
             {
               "source": "TechCrunch",
-              "link": "https://techcrunch.com/2026/12/10/ex-special-forces-founders-raise-24-5m-to-bring-military-tactics-to-disasters/"
+              "link": "https://techcrunch.com/2026/12/11/spacex-is-building-a-64-foot-wall-around-its-data-centers-will-it-stop-complaints/"
             }
           ]
         },
         {
-          "title": "Nvidia’s stock gives back its Huang bump entirely",
-          "summary": "Jensen Huang received a hero's welcome on Nov. 23. Less than three weeks later, Nvidia's stock has given back virtually all of the gains that came with it.",
+          "title": "Anthropic co-founder Tom Brown is giving kids a piece of the AI boom",
+          "summary": "Every American kid born from 2022 through 2026 is about to get a share of Anthropic, courtesy of one of its founders.",
           "links": [
             {
               "source": "TechCrunch",
-              "link": "https://techcrunch.com/2026/12/10/nvidias-stock-gives-back-its-huang-bump-entirely/"
+              "link": "https://techcrunch.com/2026/12/11/anthropic-co-founder-tom-brown-is-giving-kids-a-piece-of-the-ai-boom/"
             }
           ]
         },
         {
-          "title": "It shouldn’t be this easy to launch an online smear campaign",
-          "summary": "The weird beef between Bitcoiners and Cloudflare on X has had some real-world consequences. It really should not be so easy to fabricate a panic like this.",
+          "title": "Threads gets its own version of Instagram’s ‘Close Friends’",
+          "summary": "Threads' new feature lets users share more personal or unfiltered posts with a select group of up to 50 people.",
           "links": [
             {
               "source": "TechCrunch",
-              "link": "https://techcrunch.com/2026/12/10/it-shouldnt-be-this-easy-to-launch-an-online-smear-campaign/"
+              "link": "https://techcrunch.com/2026/12/11/threads-gets-its-own-version-of-instagrams-close-friends/"
             }
           ]
         },
         {
-          "title": "StrictlyVC’s going to the Googleplex: Join Astro Teller and Gideon Yu February 4",
-          "summary": "On February 4, our StrictlyVC event series returns with Astro Teller and Gideon Yu at the Googleplex.",
+          "title": "SpaceX-inspired heat pump startup raises $320M to cool data centers",
+          "summary": "Karman claims that its HPU, which can move 10 megawatts of heat, can replace five conventional chillers while using 10% less power.",
           "links": [
             {
               "source": "TechCrunch",
-              "link": "https://techcrunch.com/2026/12/10/strictlyvcs-going-to-the-googleplex-join-astro-teller-and-gideon-yu-february-4/"
+              "link": "https://techcrunch.com/2026/12/11/spacex-inspired-heat-pump-startup-raises-320m-to-cool-data-centers/"
             }
           ]
         },
         {
-          "title": "Runlayer nabs $90M from Iconiq, Satya Nadella, and Mustafa Suleyman",
-          "summary": "This was a preemptive round that came together in under a week, according to Runlayer. It's the startup's third round in a year, bringing its total funding to $132 million.",
+          "title": "Sex, drugs, and security clearances: The trouble with nationalizing AI",
+          "summary": "U.S. officials are exploring “soft nationalization” of AI, but foreign citizenship, drug use, and unconventional lifestyles could complicate security clearances for some of Silicon Valley’s most sought-after frontier AI ",
           "links": [
             {
               "source": "TechCrunch",
-              "link": "https://techcrunch.com/2026/12/10/runlayer-nabs-90m-from-iconiq-satya-nadella-and-mustafa-suleyman/"
+              "link": "https://techcrunch.com/2026/12/11/sex-drugs-and-security-clearances-the-trouble-with-nationalizing-ai/"
             }
           ]
         },
         {
-          "title": "Rocket Money promised subscription savings — now it’s paying $27.5M to settle FTC claims",
-          "summary": "The app that helps consumers cancel unwanted subscriptions allegedly required users to navigate as many as 15 screens to cancel its own.",
+          "title": "Jensen Huang had another bad day in Congress",
+          "summary": "\"I don't know if it's criminal activity or just incredible negligence,\" Rep. Pat Fallon told reporters. \"It's just nothing good.\"",
           "links": [
             {
               "source": "TechCrunch",
-              "link": "https://techcrunch.com/2026/12/10/rocket-money-promised-subscription-savings-now-its-paying-27-5m-to-settle-ftc-claims/"
+              "link": "https://techcrunch.com/2026/12/11/jensen-huang-had-another-bad-day-in-congress/"
             }
           ]
         },
         {
-          "title": "Here is Jensen Huang’s plan to stop Nvidia chip diversion",
-          "summary": "The embattled Nvidia CEO testified in Congress for the third time this month.",
+          "title": "Teenage Engineering’s KO-Amp is almost a knockout",
+          "summary": "The KO-Amp 35 is your typical Teenage Engineering product. In some ways it's much better than it has any right to be. And in others, it's a head-scratcher the way only a Teenage Engineering product can be. And, of course",
           "links": [
             {
-              "source": "TechCrunch",
-              "link": "https://techcrunch.com/2026/12/10/here-is-jensen-huangs-plan-to-stop-nvidia-chip-diversion/"
+              "source": "The Verge",
+              "link": "https://www.theverge.com/tech/1054701/teenage-engineering-ko-amp-35-review"
             }
           ]
         }
@@ -176,93 +156,132 @@
       "name": "India",
       "stories": [
         {
-          "title": "[Update] InCred IPO Closes With 4.41X Oversubscription",
-          "summary": "Update | December 11, 2026, 20:10 IST Subscription for InCred Holdings’ IPO ended the third day of bidding with an…",
+          "title": "Marriott Invests ₹50 Cr In OYO Parent PRISM’s IPO",
+          "summary": "US-based hospitality giant Marriott International has invested about ₹50 Cr in the ₹3,350 Cr IPO of OYO parent PRISM, sources…",
           "links": [
             {
               "source": "Inc42",
-              "link": "https://inc42.com/buzz/incred-ipo-subscribed-1-12x-on-final-day-so-far-qibs-lead-demand/"
+              "link": "https://inc42.com/buzz/marriott-invests-%e2%82%b950-cr-in-oyo-parent-prisms-ipo/"
             }
           ]
         },
         {
-          "title": "December’s New-Age Tech IPO Rush Tests Investor Appetite",
-          "summary": "“There is a tide in the affairs of men, which, taken at the flood, leads on to fortune,” says Brutus…",
+          "title": "Indian Listed New-Age Tech Company Tracker: Market Cap, Revenue & More",
+          "summary": "For years, we at Inc42 have tracked the Indian tech startup ecosystem and seen it grow from a kid to…",
           "links": [
             {
               "source": "Inc42",
-              "link": "https://inc42.com/features/decembers-new-age-tech-ipo-rush-tests-investor-appetite/"
+              "link": "https://inc42.com/features/indian-listed-new-age-tech-company-tracker-market-cap-revenue-more/"
             }
           ]
         },
         {
-          "title": "[Update] Fibe IPO Subscribed 38% On Day 2, Receives Muted Retail Demand",
-          "summary": "Update| December 11, 2026, 19:20 IST Lendingtech company Fibe’s IPO was subscribed 38% at the end of the second day…",
+          "title": "Indian Unicorn Tracker: Funding, Investors, Revenue And More",
+          "summary": "India’s unicorn club has its first defence tech entrant. Noida-based Raphe mPhibr raised ₹200 Cr at a $2.25 Bn valuation,…",
           "links": [
             {
               "source": "Inc42",
-              "link": "https://inc42.com/buzz/fibe-ipo-subscribed-33-on-day-2-so-far-qib-quota-fully-booked/"
+              "link": "https://inc42.com/features/indian-unicorn-tracker-funding-investors-revenue-and-more/"
             }
           ]
         },
         {
-          "title": "[Update] Travelstack Tech Shares End Debut Session 3.9% Below IPO Price On BSE",
-          "summary": "Update| December 11, 2026, 18:50 IST Shares of Travelstack Tech, the parent company of FabHotels, ended their debut trading session…",
+          "title": "Inside IPO-Bound Navi’s Cap Table: Sachin Bansal Holds 81% Stake Ahead Of Listing",
+          "summary": "Fintech company Navi has filed its DRHP for an IPO, comprising solely a fresh issue of shares worth ₹3,000 Cr.…",
           "links": [
             {
               "source": "Inc42",
-              "link": "https://inc42.com/buzz/fabhotels-parent-travelstack-lists-flat-at-%e2%82%b9175-on-bse/"
+              "link": "https://inc42.com/buzz/inside-ipo-bound-navis-cap-table-sachin-bansal-holds-81-stake-ahead-of-listings/"
             }
           ]
         },
         {
-          "title": "[Update] PRISM IPO: Issue Subscribed 40% On Day 1",
-          "summary": "Update | December 11, 19:00 IST OYO parent PRISM’s IPO was subscribed 40% on day one of bidding. The issue…",
+          "title": "Now, Cybersecurity Breach Hits Nazara Owned Learning App Kiddopia; User Data Exposed",
+          "summary": "Gaming company Nazara Technologies has disclosed a cybersecurity incident involving its subsidiary and Kiddopia parent Paper Boat Apps. The cyber…",
           "links": [
             {
               "source": "Inc42",
-              "link": "https://inc42.com/buzz/prism-ipo-issue-subscribed-20-on-day-1-so-far/"
+              "link": "https://inc42.com/buzz/now-cybersecurity-breach-hits-nazara-owned-learning-app-kiddopia-user-data-exposed/"
             }
           ]
         },
         {
-          "title": "Navi Swings Into The Black In H1 FY27, Reports ₹131 Cr Profit",
-          "summary": "Fintech major Navi swung to the black in the first half of the ongoing fiscal year (H1 FY27), the company’s…",
+          "title": "InsuranceDekho Invokes Arbitration Against Go Digit, Seeks ₹204 Cr In Dues",
+          "summary": "Go Digit General Insurance has received an arbitration notice from InsuranceDekho parent Girnar Insurance Brokers over alleged unpaid brokerage dues…",
           "links": [
             {
               "source": "Inc42",
-              "link": "https://inc42.com/buzz/navi-swings-to-the-black-in-h1-fy27-reports-%e2%82%b9131-cr-profit/"
+              "link": "https://inc42.com/buzz/insurancedekho-invokes-arbitration-against-go-digit-seeks-%e2%82%b9204-cr-in-dues/"
             }
           ]
         },
         {
-          "title": "Sachin Bansal Challenges Fresh ED Notice Over Flipkart’s Myntra Acquisition",
-          "summary": "Flipkart cofounder and Navi founder Sachin Bansal has challenged a fresh show-cause notice from the ED over alleged foreign exchange…",
+          "title": "Founders, Feuds And Fallout: Startup Controversies That Defined 2026",
+          "summary": "An American CEO falls for the charms of an alleged Chinese “spy”. When the affair comes to light, the whole…",
           "links": [
             {
               "source": "Inc42",
-              "link": "https://inc42.com/buzz/sachin-bansal-challenges-fresh-ed-notice-over-flipkarts-myntra-acquisition/"
+              "link": "https://inc42.com/buzz/founders-feuds-and-fallout-startup-controversies-that-defined-2026/"
             }
           ]
         },
         {
-          "title": "[Update] Atomberg’s IPO Oversubscribed 2X On Day 1",
-          "summary": "Update | December 11, 17:28 IST Atomberg’s IPO closed the first day of bidding oversubscribed by 2X. The issue received…",
+          "title": "FY26 Financial Tracker: Tracking The Financial Performance Of Indian Startups",
+          "summary": "The Indian startup ecosystem continued to mature in FY26, with 22 new-age tech companies making their public market debut as…",
           "links": [
             {
               "source": "Inc42",
-              "link": "https://inc42.com/buzz/atombergs-ipo-oversubscribed-1-51x-within-hours-on-day-1/"
+              "link": "https://inc42.com/features/fy26-financial-tracker-tracking-the-financial-performance-of-indian-startups/"
             }
           ]
         }
       ]
     }
   ],
-  "date": "2026-12-11",
-  "generated_at": "2026-12-11T15:30:03.609944+00:00",
+  "date": "2026-12-12",
+  "generated_at": "2026-12-12T14:57:22.411478+00:00",
   "mode": "simple",
-  "story_count": 82,
+  "story_count": 79,
   "jobs": [
+    {
+      "title": "Content Marketer",
+      "company": "Pave Bank",
+      "location": "Kuala Lumpur",
+      "tags": [
+        "design",
+        "technical",
+        "marketing",
+        "web dev"
+      ],
+      "link": "https://remoteOK.com/remote-jobs/remote-content-marketer-pave-bank-1138869"
+    },
+    {
+      "title": "Account Executive, Retail",
+      "company": "SentiLink",
+      "location": "US Only",
+      "tags": [
+        "sales"
+      ],
+      "link": "https://remoteOK.com/remote-jobs/remote-account-executive-retail-sentilink-1138866"
+    },
+    {
+      "title": "Director, Production Engineering",
+      "company": "Tailscale",
+      "location": "Canada Only",
+      "tags": [
+        "programming"
+      ],
+      "link": "https://remoteOK.com/remote-jobs/remote-director-production-engineering-tailscale-1138861"
+    },
+    {
+      "title": "Study Start Up and Regulatory Affairs Specialist/Senior SSU & RA Specialist role- Europe",
+      "company": "Ergomed",
+      "location": "UK Only",
+      "tags": [
+        "other"
+      ],
+      "link": "https://remoteOK.com/remote-jobs/remote-study-start-up-and-regulatory-affairs-specialist-senior-ssu-ra-specialist-role-europe-ergomed-1138855"
+    },
     {
       "title": "Senior Design Engineer",
       "company": "Coder Technologies Inc.",
@@ -316,48 +335,6 @@
         "sales"
       ],
       "link": "https://remoteOK.com/remote-jobs/remote-sales-development-representative-nyc-or-boston-remote-grafana-labs-1138836"
-    },
-    {
-      "title": "Enterprise Architect - Cloud Solutions",
-      "company": "Coalfire",
-      "location": "US Only",
-      "tags": [
-        "devops"
-      ],
-      "link": "https://remoteOK.com/remote-jobs/remote-enterprise-architect-cloud-solutions-coalfire-1138834"
-    },
-    {
-      "title": "Technical Support Engineer Contract",
-      "company": "CertifyOS",
-      "location": "Bengaluru",
-      "tags": [
-        "customer support",
-        "jira",
-        "saas",
-        "sys admin"
-      ],
-      "link": "https://remoteOK.com/remote-jobs/remote-technical-support-engineer-contract-certifyos-1138829"
-    },
-    {
-      "title": "Forward Deployed Product Manager New Verticals",
-      "company": "Midstream Health",
-      "location": "Remote",
-      "tags": [
-        "product manager",
-        "exec",
-        "sys admin",
-        "dev"
-      ],
-      "link": "https://remoteOK.com/remote-jobs/remote-forward-deployed-product-manager-new-verticals-midstream-health-1138826"
-    },
-    {
-      "title": "Product Solutions Engineer",
-      "company": "Oscilar",
-      "location": "Latin America",
-      "tags": [
-        "programming"
-      ],
-      "link": "https://remoteOK.com/remote-jobs/remote-product-solutions-engineer-oscilar-1138825"
     }
   ]
 }

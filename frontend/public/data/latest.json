@@ -4,149 +4,88 @@
   "sections": [
     {
       "name": "AI",
-      "stories": [
-        {
-          "title": "Why dim software factories are the way forward",
-          "summary": "In the 1980s, most automobiles were not built as well as they are today. Often, the parts didn’t quite fit together, and they came off the assembly line still needing work. Manufacturers were building for volume, with a ",
-          "links": [
-            {
-              "source": "MIT Technology Review",
-              "link": "https://www.technologyreview.com/2026/12/11/1152208/why-dim-software-factories-are-the-way-forward/"
-            }
-          ]
-        },
-        {
-          "title": "The Download: AI’s IVF gamble and Nvidia’s anti-smuggling plan",
-          "summary": "This is today’s edition of The Download, our weekday newsletter that provides a daily dose of what’s going on in the world of technology. AI is infiltrating IVF. We don’t know if it’s actually helping. Artificial intelli",
-          "links": [
-            {
-              "source": "MIT Technology Review",
-              "link": "https://www.technologyreview.com/2026/12/11/1152456/the-download-ai-ivf-biocreep-nvidia-chip-smuggling/"
-            }
-          ]
-        },
-        {
-          "title": "Four not-quite-breakthroughs that will shape 2027",
-          "summary": "Every year, our newsroom produces a list of 10 Breakthrough Technologies. It’s one of our favorite projects, and one we put a lot of thought into. We hope it helps our audience know which advances are really worth your a",
-          "links": [
-            {
-              "source": "MIT Technology Review",
-              "link": "https://www.technologyreview.com/2026/12/11/1152143/2027-breakthroughs-organ-preservation-tech/"
-            }
-          ]
-        },
-        {
-          "title": "AI is infiltrating IVF. We don’t know if it’s actually helping.",
-          "summary": "Artificial intelligence is rapidly infiltrating medicine. AI tools are being used to transcribe doctor appointments, triage patients, and analyze scans. And they might even be able to help people have babies. That’s the ",
-          "links": [
-            {
-              "source": "MIT Technology Review",
-              "link": "https://www.technologyreview.com/2026/12/11/1152260/ai-is-infiltrating-ivf-we-dont-know-if-its-actually-helping/"
-            }
-          ]
-        },
-        {
-          "title": "Introducing GPT‑6.3 Astra",
-          "summary": "We’re introducing GPT‑6.3 Astra, our new flagship model for your hardest work.",
-          "links": [
-            {
-              "source": "OpenAI",
-              "link": "https://openai.com/index/introducing-gpt-6-3-astra"
-            }
-          ]
-        },
-        {
-          "title": "Easing power grid congestion",
-          "summary": "CANOS-PST and CANOS-Switch help grid operators relieve power grid congestion in milliseconds.",
-          "links": [
-            {
-              "source": "Google DeepMind",
-              "link": "https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion/"
-            }
-          ]
-        }
-      ]
+      "stories": []
     },
     {
       "name": "Tech & Startups",
       "stories": [
         {
-          "title": "Zoox co-founder’s newest project is a shape-shifting delivery robot",
-          "summary": "Hyprlabs, the company co-founded by Tim Kentley-Klay, says it's committed to a business model that eliminates delivery fees for customers.",
+          "title": "Brooklyn’s Pioneer Works says it’s ‘deeply sorry’ for hosting Palantir party",
+          "summary": "Pioneer Works continues to deal with the fallout from hosting a holiday party for Palantir.",
           "links": [
             {
               "source": "TechCrunch",
-              "link": "https://techcrunch.com/2026/12/11/zoox-co-founders-newest-project-is-a-shape-shifting-delivery-robot/"
+              "link": "https://techcrunch.com/2026/12/12/brooklyns-pioneer-works-says-its-deeply-sorry-for-hosting-palantir-party/"
             }
           ]
         },
         {
-          "title": "SpaceX is building a 64-foot wall around its data center. Will it stop complaints?",
-          "summary": "SpaceX's Colossus data centers have been the target of lawsuits claiming they're noise nuisances. Maybe a wall will fix things?",
+          "title": "Google may have paused its work with data labeling startup Mercor",
+          "summary": "The news is ostensibly unrelated to accusations about Mercor's business in China.",
           "links": [
             {
               "source": "TechCrunch",
-              "link": "https://techcrunch.com/2026/12/11/spacex-is-building-a-64-foot-wall-around-its-data-centers-will-it-stop-complaints/"
+              "link": "https://techcrunch.com/2026/12/12/google-may-have-paused-its-work-with-data-labeling-startup-mercor/"
             }
           ]
         },
         {
-          "title": "Anthropic co-founder Tom Brown is giving kids a piece of the AI boom",
-          "summary": "Every American kid born from 2022 through 2026 is about to get a share of Anthropic, courtesy of one of its founders.",
+          "title": "Done obsessing over Spotify Wrapped? Meet the copycats",
+          "summary": "Once you're done obsessing over Spotify Wrapped 2026, and that mysterious audio twin of yours, here are other copycats to check out.",
           "links": [
             {
               "source": "TechCrunch",
-              "link": "https://techcrunch.com/2026/12/11/anthropic-co-founder-tom-brown-is-giving-kids-a-piece-of-the-ai-boom/"
+              "link": "https://techcrunch.com/2026/12/12/done-obsessing-over-spotify-wrapped-meet-the-copycats/"
             }
           ]
         },
         {
-          "title": "Threads gets its own version of Instagram’s ‘Close Friends’",
-          "summary": "Threads' new feature lets users share more personal or unfiltered posts with a select group of up to 50 people.",
+          "title": "Can Rivian’s adventurous spirit survive the robotaxi era?",
+          "summary": "Rivian's outdoorsy brand is the antithesis of it's new autonomous Uber, the D2. Here’s how it could evolve.",
           "links": [
             {
               "source": "TechCrunch",
-              "link": "https://techcrunch.com/2026/12/11/threads-gets-its-own-version-of-instagrams-close-friends/"
+              "link": "https://techcrunch.com/2026/12/12/can-rivians-adventurous-spirit-survive-the-robotaxi-era/"
             }
           ]
         },
         {
-          "title": "SpaceX-inspired heat pump startup raises $320M to cool data centers",
-          "summary": "Karman claims that its HPU, which can move 10 megawatts of heat, can replace five conventional chillers while using 10% less power.",
+          "title": "Ex-OpenAI and Anthropic safety insiders turn to lawmakers to rein in former employers",
+          "summary": "Former OpenAI and Anthropic safety employees are pushing for legislation to slow frontier AI development, citing concerns that competitive pressures inside the labs have undermined efforts to ensure AI safety.",
           "links": [
             {
               "source": "TechCrunch",
-              "link": "https://techcrunch.com/2026/12/11/spacex-inspired-heat-pump-startup-raises-320m-to-cool-data-centers/"
+              "link": "https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers/"
             }
           ]
         },
         {
-          "title": "Sex, drugs, and security clearances: The trouble with nationalizing AI",
-          "summary": "U.S. officials are exploring “soft nationalization” of AI, but foreign citizenship, drug use, and unconventional lifestyles could complicate security clearances for some of Silicon Valley’s most sought-after frontier AI ",
+          "title": "OpenAI reportedly sees major revenue slowdown",
+          "summary": "OpenAI reportedly missed most of its revenue targets in November.",
           "links": [
             {
               "source": "TechCrunch",
-              "link": "https://techcrunch.com/2026/12/11/sex-drugs-and-security-clearances-the-trouble-with-nationalizing-ai/"
+              "link": "https://techcrunch.com/2026/12/12/openai-reportedly-sees-major-revenue-slowdown/"
             }
           ]
         },
         {
-          "title": "Jensen Huang had another bad day in Congress",
-          "summary": "\"I don't know if it's criminal activity or just incredible negligence,\" Rep. Pat Fallon told reporters. \"It's just nothing good.\"",
+          "title": "The best apps for tracking your reading and discovering new books",
+          "summary": "There are numerous apps on the market that promise to do just that, so we’ve compiled a list of some of the best ones to help you pick the right one for you.",
           "links": [
             {
               "source": "TechCrunch",
-              "link": "https://techcrunch.com/2026/12/11/jensen-huang-had-another-bad-day-in-congress/"
+              "link": "https://techcrunch.com/2026/12/12/5-best-apps-track-reading-discover-new-books/"
             }
           ]
         },
         {
-          "title": "Teenage Engineering’s KO-Amp is almost a knockout",
-          "summary": "The KO-Amp 35 is your typical Teenage Engineering product. In some ways it's much better than it has any right to be. And in others, it's a head-scratcher the way only a Teenage Engineering product can be. And, of course",
+          "title": "Skylight Buddy is a kid-friendly gadget that turns chores and routines into a game",
+          "summary": "Skylight Buddy is a new device that acts like a routine coach for kids, reminding them to brush their teeth and make the bed.",
           "links": [
             {
-              "source": "The Verge",
-              "link": "https://www.theverge.com/tech/1054701/teenage-engineering-ko-amp-35-review"
+              "source": "TechCrunch",
+              "link": "https://techcrunch.com/2026/12/12/skylight-buddy-is-a-kid-friendly-gadget-that-turns-chores-and-routines-into-a-game/"
             }
           ]
         }
@@ -155,6 +94,56 @@
     {
       "name": "India",
       "stories": [
+        {
+          "title": "Can FirstClub Beat The Quick Commerce Money Trap?",
+          "summary": "Bigger isn’t always better. The adage fits the current state of India’s quick commerce industry, which has spent years chasing…",
+          "links": [
+            {
+              "source": "Inc42",
+              "link": "https://inc42.com/features/can-firstclub-beat-the-quick-commerce-money-trap/"
+            }
+          ]
+        },
+        {
+          "title": "Indian Startup IPO Tracker 2026",
+          "summary": "Dalal Street emerged as a founder’s paradise in 2025, with 18 Indian startups listing on the bourses and collectively mopping…",
+          "links": [
+            {
+              "source": "Inc42",
+              "link": "https://inc42.com/features/indian-startup-ipo-tracker-2026/"
+            }
+          ]
+        },
+        {
+          "title": "CBI Nabs Three Over ₹26 Cr Hack At A Fintech Platform",
+          "summary": "The Central Bureau of Investigation (CBI) has arrested three people in connection with a case involving an “AI-enabled cyberattack on…",
+          "links": [
+            {
+              "source": "Inc42",
+              "link": "https://inc42.com/buzz/cbi-nabs-three-over-%e2%82%b926-cr-hack-at-a-fintech-platform/"
+            }
+          ]
+        },
+        {
+          "title": "Enforce SIM Binding For New Accounts By Jan 1: Govt To Messaging Apps",
+          "summary": "After reports surfaced that the Centre was looking to drop the SIM binding mandate, the government has now clarified that…",
+          "links": [
+            {
+              "source": "Inc42",
+              "link": "https://inc42.com/buzz/enforce-sim-binding-for-new-accounts-by-jan-1-govt-to-messaging-apps/"
+            }
+          ]
+        },
+        {
+          "title": "New-Age Tech Stocks Add $6.5 Bn In M-Cap This Week, Swiggy Zooms 21%",
+          "summary": "Swiggy staged a sharp recovery this week, gaining 21.1% even as the performance of new-age tech stocks remained mixed. Of…",
+          "links": [
+            {
+              "source": "Inc42",
+              "link": "https://inc42.com/buzz/new-age-tech-stocks-add-6-5-bn-in-m-cap-this-week-swiggy-zooms-21/"
+            }
+          ]
+        },
         {
           "title": "Marriott Invests ₹50 Cr In OYO Parent PRISM’s IPO",
           "summary": "US-based hospitality giant Marriott International has invested about ₹50 Cr in the ₹3,350 Cr IPO of OYO parent PRISM, sources…",
@@ -184,65 +173,99 @@
               "link": "https://inc42.com/features/indian-unicorn-tracker-funding-investors-revenue-and-more/"
             }
           ]
-        },
-        {
-          "title": "Inside IPO-Bound Navi’s Cap Table: Sachin Bansal Holds 81% Stake Ahead Of Listing",
-          "summary": "Fintech company Navi has filed its DRHP for an IPO, comprising solely a fresh issue of shares worth ₹3,000 Cr.…",
-          "links": [
-            {
-              "source": "Inc42",
-              "link": "https://inc42.com/buzz/inside-ipo-bound-navis-cap-table-sachin-bansal-holds-81-stake-ahead-of-listings/"
-            }
-          ]
-        },
-        {
-          "title": "Now, Cybersecurity Breach Hits Nazara Owned Learning App Kiddopia; User Data Exposed",
-          "summary": "Gaming company Nazara Technologies has disclosed a cybersecurity incident involving its subsidiary and Kiddopia parent Paper Boat Apps. The cyber…",
-          "links": [
-            {
-              "source": "Inc42",
-              "link": "https://inc42.com/buzz/now-cybersecurity-breach-hits-nazara-owned-learning-app-kiddopia-user-data-exposed/"
-            }
-          ]
-        },
-        {
-          "title": "InsuranceDekho Invokes Arbitration Against Go Digit, Seeks ₹204 Cr In Dues",
-          "summary": "Go Digit General Insurance has received an arbitration notice from InsuranceDekho parent Girnar Insurance Brokers over alleged unpaid brokerage dues…",
-          "links": [
-            {
-              "source": "Inc42",
-              "link": "https://inc42.com/buzz/insurancedekho-invokes-arbitration-against-go-digit-seeks-%e2%82%b9204-cr-in-dues/"
-            }
-          ]
-        },
-        {
-          "title": "Founders, Feuds And Fallout: Startup Controversies That Defined 2026",
-          "summary": "An American CEO falls for the charms of an alleged Chinese “spy”. When the affair comes to light, the whole…",
-          "links": [
-            {
-              "source": "Inc42",
-              "link": "https://inc42.com/buzz/founders-feuds-and-fallout-startup-controversies-that-defined-2026/"
-            }
-          ]
-        },
-        {
-          "title": "FY26 Financial Tracker: Tracking The Financial Performance Of Indian Startups",
-          "summary": "The Indian startup ecosystem continued to mature in FY26, with 22 new-age tech companies making their public market debut as…",
-          "links": [
-            {
-              "source": "Inc42",
-              "link": "https://inc42.com/features/fy26-financial-tracker-tracking-the-financial-performance-of-indian-startups/"
-            }
-          ]
         }
       ]
     }
   ],
-  "date": "2026-12-12",
-  "generated_at": "2026-12-12T14:57:22.411478+00:00",
+  "date": "2026-12-13",
+  "generated_at": "2026-12-13T13:40:05.088674+00:00",
   "mode": "simple",
-  "story_count": 79,
+  "story_count": 51,
   "jobs": [
+    {
+      "title": "Fraud Intelligence Analyst, AML",
+      "company": "SentiLink",
+      "location": "US Only",
+      "tags": [
+        "other"
+      ],
+      "link": "https://remoteOK.com/remote-jobs/remote-fraud-intelligence-analyst-aml-sentilink-1138898"
+    },
+    {
+      "title": "Staff Software Engineer, Blockchain",
+      "company": "Paxos",
+      "location": "US Only",
+      "tags": [
+        "programming"
+      ],
+      "link": "https://remoteOK.com/remote-jobs/remote-staff-software-engineer-blockchain-paxos-1138896"
+    },
+    {
+      "title": "Senior Product Marketing Manager, Retail",
+      "company": "Qualtrics",
+      "location": "US Only",
+      "tags": [
+        "marketing"
+      ],
+      "link": "https://remoteOK.com/remote-jobs/remote-senior-product-marketing-manager-retail-qualtrics-1138891"
+    },
+    {
+      "title": "Senior Product Marketing Manager, Sports, Media & Entertainment",
+      "company": "Qualtrics",
+      "location": "US Only",
+      "tags": [
+        "marketing"
+      ],
+      "link": "https://remoteOK.com/remote-jobs/remote-senior-product-marketing-manager-sports-media-entertainment-qualtrics-1138890"
+    },
+    {
+      "title": "Senior Mechanical Engineer - US Remote",
+      "company": "AECOM",
+      "location": "US Only",
+      "tags": [
+        "programming"
+      ],
+      "link": "https://remoteOK.com/remote-jobs/remote-senior-mechanical-engineer-us-remote-aecom-1138885"
+    },
+    {
+      "title": "Staff Engineer - Contact Center Call Routing Engineer",
+      "company": "BETSOL",
+      "location": "US Only",
+      "tags": [
+        "programming"
+      ],
+      "link": "https://remoteOK.com/remote-jobs/remote-staff-engineer-contact-center-call-routing-engineer-betsol-1138881"
+    },
+    {
+      "title": "Senior Software Engineer (Backend, C#/.NET)",
+      "company": "Climavision",
+      "location": "US Only",
+      "tags": [
+        "programming"
+      ],
+      "link": "https://remoteOK.com/remote-jobs/remote-senior-software-engineer-backend-c-net-climavision-1138880"
+    },
+    {
+      "title": "Client Success Engineer",
+      "company": "Lucidworks",
+      "location": "US Only",
+      "tags": [
+        "programming"
+      ],
+      "link": "https://remoteOK.com/remote-jobs/remote-client-success-engineer-lucidworks-1138876"
+    },
+    {
+      "title": "Shipping Receiving and Inventory Clerks",
+      "company": "Turing Enterprise Inc.",
+      "location": "Remote",
+      "tags": [
+        "design",
+        "education",
+        "coordinator",
+        "testing"
+      ],
+      "link": "https://remoteOK.com/remote-jobs/remote-shipping-receiving-and-inventory-clerks-turing-enterprise-inc-1138875"
+    },
     {
       "title": "Content Marketer",
       "company": "Pave Bank",
@@ -254,87 +277,6 @@
         "web dev"
       ],
       "link": "https://remoteOK.com/remote-jobs/remote-content-marketer-pave-bank-1138869"
-    },
-    {
-      "title": "Account Executive, Retail",
-      "company": "SentiLink",
-      "location": "US Only",
-      "tags": [
-        "sales"
-      ],
-      "link": "https://remoteOK.com/remote-jobs/remote-account-executive-retail-sentilink-1138866"
-    },
-    {
-      "title": "Director, Production Engineering",
-      "company": "Tailscale",
-      "location": "Canada Only",
-      "tags": [
-        "programming"
-      ],
-      "link": "https://remoteOK.com/remote-jobs/remote-director-production-engineering-tailscale-1138861"
-    },
-    {
-      "title": "Study Start Up and Regulatory Affairs Specialist/Senior SSU & RA Specialist role- Europe",
-      "company": "Ergomed",
-      "location": "UK Only",
-      "tags": [
-        "other"
-      ],
-      "link": "https://remoteOK.com/remote-jobs/remote-study-start-up-and-regulatory-affairs-specialist-senior-ssu-ra-specialist-role-europe-ergomed-1138855"
-    },
-    {
-      "title": "Senior Design Engineer",
-      "company": "Coder Technologies Inc.",
-      "location": "US Only",
-      "tags": [
-        "design"
-      ],
-      "link": "https://remoteOK.com/remote-jobs/remote-senior-design-engineer-coder-technologies-inc-1138851"
-    },
-    {
-      "title": "Manager Study Start Up and Regulatory Affairs",
-      "company": "Ergomed",
-      "location": "UK Only",
-      "tags": [
-        "programming"
-      ],
-      "link": "https://remoteOK.com/remote-jobs/remote-manager-study-start-up-and-regulatory-affairs-ergomed-1138849"
-    },
-    {
-      "title": "Senior Security AI Solutions Engineer",
-      "company": "The Nielsen Company",
-      "location": "US Only",
-      "tags": [
-        "devops"
-      ],
-      "link": "https://remoteOK.com/remote-jobs/remote-senior-security-ai-solutions-engineer-the-nielsen-company-1138844"
-    },
-    {
-      "title": "Staff Software Engineer - Data Platform & Entity Resolution",
-      "company": "6sense",
-      "location": "US Only",
-      "tags": [
-        "programming"
-      ],
-      "link": "https://remoteOK.com/remote-jobs/remote-staff-software-engineer-data-platform-entity-resolution-6sense-1138839"
-    },
-    {
-      "title": "Enterprise Sales Engineer",
-      "company": "Rubrik Job Board",
-      "location": "UK Only",
-      "tags": [
-        "sales"
-      ],
-      "link": "https://remoteOK.com/remote-jobs/remote-enterprise-sales-engineer-rubrik-job-board-1138838"
-    },
-    {
-      "title": "Sales Development Representative | NYC or Boston | Remote",
-      "company": "Grafana Labs",
-      "location": "US Only",
-      "tags": [
-        "sales"
-      ],
-      "link": "https://remoteOK.com/remote-jobs/remote-sales-development-representative-nyc-or-boston-remote-grafana-labs-1138836"
     }
   ]
 }

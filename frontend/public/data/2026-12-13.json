@@ -1,0 +1,282 @@
+{
+  "overview": "",
+  "top_stories": [],
+  "sections": [
+    {
+      "name": "AI",
+      "stories": []
+    },
+    {
+      "name": "Tech & Startups",
+      "stories": [
+        {
+          "title": "Brooklyn’s Pioneer Works says it’s ‘deeply sorry’ for hosting Palantir party",
+          "summary": "Pioneer Works continues to deal with the fallout from hosting a holiday party for Palantir.",
+          "links": [
+            {
+              "source": "TechCrunch",
+              "link": "https://techcrunch.com/2026/12/12/brooklyns-pioneer-works-says-its-deeply-sorry-for-hosting-palantir-party/"
+            }
+          ]
+        },
+        {
+          "title": "Google may have paused its work with data labeling startup Mercor",
+          "summary": "The news is ostensibly unrelated to accusations about Mercor's business in China.",
+          "links": [
+            {
+              "source": "TechCrunch",
+              "link": "https://techcrunch.com/2026/12/12/google-may-have-paused-its-work-with-data-labeling-startup-mercor/"
+            }
+          ]
+        },
+        {
+          "title": "Done obsessing over Spotify Wrapped? Meet the copycats",
+          "summary": "Once you're done obsessing over Spotify Wrapped 2026, and that mysterious audio twin of yours, here are other copycats to check out.",
+          "links": [
+            {
+              "source": "TechCrunch",
+              "link": "https://techcrunch.com/2026/12/12/done-obsessing-over-spotify-wrapped-meet-the-copycats/"
+            }
+          ]
+        },
+        {
+          "title": "Can Rivian’s adventurous spirit survive the robotaxi era?",
+          "summary": "Rivian's outdoorsy brand is the antithesis of it's new autonomous Uber, the D2. Here’s how it could evolve.",
+          "links": [
+            {
+              "source": "TechCrunch",
+              "link": "https://techcrunch.com/2026/12/12/can-rivians-adventurous-spirit-survive-the-robotaxi-era/"
+            }
+          ]
+        },
+        {
+          "title": "Ex-OpenAI and Anthropic safety insiders turn to lawmakers to rein in former employers",
+          "summary": "Former OpenAI and Anthropic safety employees are pushing for legislation to slow frontier AI development, citing concerns that competitive pressures inside the labs have undermined efforts to ensure AI safety.",
+          "links": [
+            {
+              "source": "TechCrunch",
+              "link": "https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers/"
+            }
+          ]
+        },
+        {
+          "title": "OpenAI reportedly sees major revenue slowdown",
+          "summary": "OpenAI reportedly missed most of its revenue targets in November.",
+          "links": [
+            {
+              "source": "TechCrunch",
+              "link": "https://techcrunch.com/2026/12/12/openai-reportedly-sees-major-revenue-slowdown/"
+            }
+          ]
+        },
+        {
+          "title": "The best apps for tracking your reading and discovering new books",
+          "summary": "There are numerous apps on the market that promise to do just that, so we’ve compiled a list of some of the best ones to help you pick the right one for you.",
+          "links": [
+            {
+              "source": "TechCrunch",
+              "link": "https://techcrunch.com/2026/12/12/5-best-apps-track-reading-discover-new-books/"
+            }
+          ]
+        },
+        {
+          "title": "Skylight Buddy is a kid-friendly gadget that turns chores and routines into a game",
+          "summary": "Skylight Buddy is a new device that acts like a routine coach for kids, reminding them to brush their teeth and make the bed.",
+          "links": [
+            {
+              "source": "TechCrunch",
+              "link": "https://techcrunch.com/2026/12/12/skylight-buddy-is-a-kid-friendly-gadget-that-turns-chores-and-routines-into-a-game/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "India",
+      "stories": [
+        {
+          "title": "Can FirstClub Beat The Quick Commerce Money Trap?",
+          "summary": "Bigger isn’t always better. The adage fits the current state of India’s quick commerce industry, which has spent years chasing…",
+          "links": [
+            {
+              "source": "Inc42",
+              "link": "https://inc42.com/features/can-firstclub-beat-the-quick-commerce-money-trap/"
+            }
+          ]
+        },
+        {
+          "title": "Indian Startup IPO Tracker 2026",
+          "summary": "Dalal Street emerged as a founder’s paradise in 2025, with 18 Indian startups listing on the bourses and collectively mopping…",
+          "links": [
+            {
+              "source": "Inc42",
+              "link": "https://inc42.com/features/indian-startup-ipo-tracker-2026/"
+            }
+          ]
+        },
+        {
+          "title": "CBI Nabs Three Over ₹26 Cr Hack At A Fintech Platform",
+          "summary": "The Central Bureau of Investigation (CBI) has arrested three people in connection with a case involving an “AI-enabled cyberattack on…",
+          "links": [
+            {
+              "source": "Inc42",
+              "link": "https://inc42.com/buzz/cbi-nabs-three-over-%e2%82%b926-cr-hack-at-a-fintech-platform/"
+            }
+          ]
+        },
+        {
+          "title": "Enforce SIM Binding For New Accounts By Jan 1: Govt To Messaging Apps",
+          "summary": "After reports surfaced that the Centre was looking to drop the SIM binding mandate, the government has now clarified that…",
+          "links": [
+            {
+              "source": "Inc42",
+              "link": "https://inc42.com/buzz/enforce-sim-binding-for-new-accounts-by-jan-1-govt-to-messaging-apps/"
+            }
+          ]
+        },
+        {
+          "title": "New-Age Tech Stocks Add $6.5 Bn In M-Cap This Week, Swiggy Zooms 21%",
+          "summary": "Swiggy staged a sharp recovery this week, gaining 21.1% even as the performance of new-age tech stocks remained mixed. Of…",
+          "links": [
+            {
+              "source": "Inc42",
+              "link": "https://inc42.com/buzz/new-age-tech-stocks-add-6-5-bn-in-m-cap-this-week-swiggy-zooms-21/"
+            }
+          ]
+        },
+        {
+          "title": "Marriott Invests ₹50 Cr In OYO Parent PRISM’s IPO",
+          "summary": "US-based hospitality giant Marriott International has invested about ₹50 Cr in the ₹3,350 Cr IPO of OYO parent PRISM, sources…",
+          "links": [
+            {
+              "source": "Inc42",
+              "link": "https://inc42.com/buzz/marriott-invests-%e2%82%b950-cr-in-oyo-parent-prisms-ipo/"
+            }
+          ]
+        },
+        {
+          "title": "Indian Listed New-Age Tech Company Tracker: Market Cap, Revenue & More",
+          "summary": "For years, we at Inc42 have tracked the Indian tech startup ecosystem and seen it grow from a kid to…",
+          "links": [
+            {
+              "source": "Inc42",
+              "link": "https://inc42.com/features/indian-listed-new-age-tech-company-tracker-market-cap-revenue-more/"
+            }
+          ]
+        },
+        {
+          "title": "Indian Unicorn Tracker: Funding, Investors, Revenue And More",
+          "summary": "India’s unicorn club has its first defence tech entrant. Noida-based Raphe mPhibr raised ₹200 Cr at a $2.25 Bn valuation,…",
+          "links": [
+            {
+              "source": "Inc42",
+              "link": "https://inc42.com/features/indian-unicorn-tracker-funding-investors-revenue-and-more/"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "date": "2026-12-13",
+  "generated_at": "2026-12-13T13:40:05.088674+00:00",
+  "mode": "simple",
+  "story_count": 51,
+  "jobs": [
+    {
+      "title": "Fraud Intelligence Analyst, AML",
+      "company": "SentiLink",
+      "location": "US Only",
+      "tags": [
+        "other"
+      ],
+      "link": "https://remoteOK.com/remote-jobs/remote-fraud-intelligence-analyst-aml-sentilink-1138898"
+    },
+    {
+      "title": "Staff Software Engineer, Blockchain",
+      "company": "Paxos",
+      "location": "US Only",
+      "tags": [
+        "programming"
+      ],
+      "link": "https://remoteOK.com/remote-jobs/remote-staff-software-engineer-blockchain-paxos-1138896"
+    },
+    {
+      "title": "Senior Product Marketing Manager, Retail",
+      "company": "Qualtrics",
+      "location": "US Only",
+      "tags": [
+        "marketing"
+      ],
+      "link": "https://remoteOK.com/remote-jobs/remote-senior-product-marketing-manager-retail-qualtrics-1138891"
+    },
+    {
+      "title": "Senior Product Marketing Manager, Sports, Media & Entertainment",
+      "company": "Qualtrics",
+      "location": "US Only",
+      "tags": [
+        "marketing"
+      ],
+      "link": "https://remoteOK.com/remote-jobs/remote-senior-product-marketing-manager-sports-media-entertainment-qualtrics-1138890"
+    },
+    {
+      "title": "Senior Mechanical Engineer - US Remote",
+      "company": "AECOM",
+      "location": "US Only",
+      "tags": [
+        "programming"
+      ],
+      "link": "https://remoteOK.com/remote-jobs/remote-senior-mechanical-engineer-us-remote-aecom-1138885"
+    },
+    {
+      "title": "Staff Engineer - Contact Center Call Routing Engineer",
+      "company": "BETSOL",
+      "location": "US Only",
+      "tags": [
+        "programming"
+      ],
+      "link": "https://remoteOK.com/remote-jobs/remote-staff-engineer-contact-center-call-routing-engineer-betsol-1138881"
+    },
+    {
+      "title": "Senior Software Engineer (Backend, C#/.NET)",
+      "company": "Climavision",
+      "location": "US Only",
+      "tags": [
+        "programming"
+      ],
+      "link": "https://remoteOK.com/remote-jobs/remote-senior-software-engineer-backend-c-net-climavision-1138880"
+    },
+    {
+      "title": "Client Success Engineer",
+      "company": "Lucidworks",
+      "location": "US Only",
+      "tags": [
+        "programming"
+      ],
+      "link": "https://remoteOK.com/remote-jobs/remote-client-success-engineer-lucidworks-1138876"
+    },
+    {
+      "title": "Shipping Receiving and Inventory Clerks",
+      "company": "Turing Enterprise Inc.",
+      "location": "Remote",
+      "tags": [
+        "design",
+        "education",
+        "coordinator",
+        "testing"
+      ],
+      "link": "https://remoteOK.com/remote-jobs/remote-shipping-receiving-and-inventory-clerks-turing-enterprise-inc-1138875"
+    },
+    {
+      "title": "Content Marketer",
+      "company": "Pave Bank",
+      "location": "Kuala Lumpur",
+      "tags": [
+        "design",
+        "technical",
+        "marketing",
+        "web dev"
+      ],
+      "link": "https://remoteOK.com/remote-jobs/remote-content-marketer-pave-bank-1138869"
+    }
+  ]
+}

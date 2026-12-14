@@ -4,88 +4,109 @@
   "sections": [
     {
       "name": "AI",
-      "stories": []
+      "stories": [
+        {
+          "title": "The Download: AI clones of doctors and not-quite-breakthroughs",
+          "summary": "This is today’s edition of The Download, our weekday newsletter that provides a daily dose of what’s going on in the world of technology. Doctors are getting paid $500 an hour to create AI clones of themselves Drug compa",
+          "links": [
+            {
+              "source": "MIT Technology Review",
+              "link": "https://www.technologyreview.com/2026/12/14/1152778/the-download-the-download-ai-doctor-clones-not-quite-breakthroughs/"
+            }
+          ]
+        },
+        {
+          "title": "Doctors are getting paid $500 an hour to create AI clones of themselves",
+          "summary": "Drug companies pay billions of dollars to doctors each year for market research, trying to understand why they prescribe the way they do, but a wave of startups is betting that they’ll try a cheaper and faster approach: ",
+          "links": [
+            {
+              "source": "MIT Technology Review",
+              "link": "https://www.technologyreview.com/2026/12/14/1152751/doctors-are-getting-paid-500-an-hour-to-create-ai-clones-of-themselves/"
+            }
+          ]
+        }
+      ]
     },
     {
       "name": "Tech & Startups",
       "stories": [
         {
-          "title": "Brooklyn’s Pioneer Works says it’s ‘deeply sorry’ for hosting Palantir party",
-          "summary": "Pioneer Works continues to deal with the fallout from hosting a holiday party for Palantir.",
+          "title": "In 2027, Apple could launch smart glasses and so many iPhones",
+          "summary": "Apple will mark the 20-year anniversary of the iPhone with a barrage of new products.",
           "links": [
             {
               "source": "TechCrunch",
-              "link": "https://techcrunch.com/2026/12/12/brooklyns-pioneer-works-says-its-deeply-sorry-for-hosting-palantir-party/"
+              "link": "https://techcrunch.com/2026/12/13/next-year-apple-could-launch-smart-glasses-and-so-many-iphones/"
             }
           ]
         },
         {
-          "title": "Google may have paused its work with data labeling startup Mercor",
-          "summary": "The news is ostensibly unrelated to accusations about Mercor's business in China.",
+          "title": "The best apps to make new friends right now",
+          "summary": "We've compiled a list of friendship apps, from friend discovery platforms like BFF to event-focused ones like Timeleft.",
           "links": [
             {
               "source": "TechCrunch",
-              "link": "https://techcrunch.com/2026/12/12/google-may-have-paused-its-work-with-data-labeling-startup-mercor/"
+              "link": "https://techcrunch.com/2026/12/13/as-people-look-for-ways-to-make-new-friends-here-are-the-apps-promising-to-help/"
             }
           ]
         },
         {
-          "title": "Done obsessing over Spotify Wrapped? Meet the copycats",
-          "summary": "Once you're done obsessing over Spotify Wrapped 2026, and that mysterious audio twin of yours, here are other copycats to check out.",
+          "title": "Claude users’ biggest request is AI safety",
+          "summary": "Anthropic asked 490,074 Claude and Claude Code users about how AI has affected their lives and what they want from the company.",
           "links": [
             {
               "source": "TechCrunch",
-              "link": "https://techcrunch.com/2026/12/12/done-obsessing-over-spotify-wrapped-meet-the-copycats/"
+              "link": "https://techcrunch.com/2026/12/13/claude-users-biggest-request-is-ai-safety/"
             }
           ]
         },
         {
-          "title": "Can Rivian’s adventurous spirit survive the robotaxi era?",
-          "summary": "Rivian's outdoorsy brand is the antithesis of it's new autonomous Uber, the D2. Here’s how it could evolve.",
+          "title": "The quiet DC outfit that helped crack open Megaspeed says it’s ‘just the tip of the iceberg’",
+          "summary": "A 60-person DC group helped crack open Megaspeed, and its leader, who runs it like a startup, says the chip-smuggling problem is much bigger than people appreciate.",
           "links": [
             {
               "source": "TechCrunch",
-              "link": "https://techcrunch.com/2026/12/12/can-rivians-adventurous-spirit-survive-the-robotaxi-era/"
+              "link": "https://techcrunch.com/2026/12/13/the-quiet-dc-outfit-that-helped-crack-open-megaspeed-says-its-just-the-tip-of-the-iceberg/"
             }
           ]
         },
         {
-          "title": "Ex-OpenAI and Anthropic safety insiders turn to lawmakers to rein in former employers",
-          "summary": "Former OpenAI and Anthropic safety employees are pushing for legislation to slow frontier AI development, citing concerns that competitive pressures inside the labs have undermined efforts to ensure AI safety.",
+          "title": "TechCrunch Mobility: Rivian’s big autonomy bet is starting to pay off",
+          "summary": "Welcome back to TechCrunch Mobility, your hub for the future of transportation and, now more than ever, the role AI is playing in it.",
           "links": [
             {
               "source": "TechCrunch",
-              "link": "https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers/"
+              "link": "https://techcrunch.com/2026/12/13/techcrunch-mobility-rivians-big-autonomy-bet-is-starting-to-pay-off/"
             }
           ]
         },
         {
-          "title": "OpenAI reportedly sees major revenue slowdown",
-          "summary": "OpenAI reportedly missed most of its revenue targets in November.",
+          "title": "There’s more to the AI viking slop that’s circulating the internet",
+          "summary": "These videos echo Viking-inspired imagery that lingers around far-right political movements.",
           "links": [
             {
               "source": "TechCrunch",
-              "link": "https://techcrunch.com/2026/12/12/openai-reportedly-sees-major-revenue-slowdown/"
+              "link": "https://techcrunch.com/2026/12/13/theres-more-to-the-ai-viking-slop-thats-circulating-the-internet/"
             }
           ]
         },
         {
-          "title": "The best apps for tracking your reading and discovering new books",
-          "summary": "There are numerous apps on the market that promise to do just that, so we’ve compiled a list of some of the best ones to help you pick the right one for you.",
+          "title": "Researchers found that video games like Tetris can hinder AI cyberattacks",
+          "summary": "Researchers identified an unusual tool that could help combat the growing threat of AI-powered cyberattacks.",
           "links": [
             {
               "source": "TechCrunch",
-              "link": "https://techcrunch.com/2026/12/12/5-best-apps-track-reading-discover-new-books/"
+              "link": "https://techcrunch.com/2026/12/13/researchers-found-that-video-games-like-tetris-can-hinder-ai-cyberattacks/"
             }
           ]
         },
         {
-          "title": "Skylight Buddy is a kid-friendly gadget that turns chores and routines into a game",
-          "summary": "Skylight Buddy is a new device that acts like a routine coach for kids, reminding them to brush their teeth and make the bed.",
+          "title": "The best games of 2026",
+          "summary": "Any discussion of video games in the year 2026 changed completely on November 19th, when a Grand Theft Auto VI-shaped shadow descended over the industry and much of pop culture. Since then, it's been nearly impossible to",
           "links": [
             {
-              "source": "TechCrunch",
-              "link": "https://techcrunch.com/2026/12/12/skylight-buddy-is-a-kid-friendly-gadget-that-turns-chores-and-routines-into-a-game/"
+              "source": "The Verge",
+              "link": "https://www.theverge.com/entertainment/1048609/best-games-2026"
             }
           ]
         }
@@ -95,101 +116,128 @@
       "name": "India",
       "stories": [
         {
-          "title": "Can FirstClub Beat The Quick Commerce Money Trap?",
-          "summary": "Bigger isn’t always better. The adage fits the current state of India’s quick commerce industry, which has spent years chasing…",
+          "title": "How AnduraX Is Building A Logistics Network Between Earth And Space",
+          "summary": "Space has long been a testing ground for scientific experiments. Now, companies are eyeing it as the next frontier of…",
           "links": [
             {
               "source": "Inc42",
-              "link": "https://inc42.com/features/can-firstclub-beat-the-quick-commerce-money-trap/"
+              "link": "https://inc42.com/startups/how-andurax-is-building-a-logistics-network-between-earth-and-space/"
             }
           ]
         },
         {
-          "title": "Indian Startup IPO Tracker 2026",
-          "summary": "Dalal Street emerged as a founder’s paradise in 2025, with 18 Indian startups listing on the bourses and collectively mopping…",
+          "title": "[Update] Kotak Mahindra Bank Restores Services After Suspicious Cloud Activity",
+          "summary": "Update | December 14, 2026, 19:44 IST Kotak Mahindra Bank said it has restored all affected banking services, including UPI,…",
           "links": [
             {
               "source": "Inc42",
-              "link": "https://inc42.com/features/indian-startup-ipo-tracker-2026/"
+              "link": "https://inc42.com/buzz/kotak-mahindra-bank-outage-hits-upi-payments-digital-banking/"
             }
           ]
         },
         {
-          "title": "CBI Nabs Three Over ₹26 Cr Hack At A Fintech Platform",
-          "summary": "The Central Bureau of Investigation (CBI) has arrested three people in connection with a case involving an “AI-enabled cyberattack on…",
+          "title": "PRISM IPO: Issue Subscribed 80% On Day 2, Retail Quota Oversubscribed",
+          "summary": "Update| December 14, 18:35 IST OYO parent PRISM’s IPO has been subscribed 80% on the second day of bidding, with…",
           "links": [
             {
               "source": "Inc42",
-              "link": "https://inc42.com/buzz/cbi-nabs-three-over-%e2%82%b926-cr-hack-at-a-fintech-platform/"
+              "link": "https://inc42.com/buzz/prism-ipo-issue-subscribed-61-on-day-2-so-far-retail-quota-oversubscribed/"
             }
           ]
         },
         {
-          "title": "Enforce SIM Binding For New Accounts By Jan 1: Govt To Messaging Apps",
-          "summary": "After reports surfaced that the Centre was looking to drop the SIM binding mandate, the government has now clarified that…",
+          "title": "A Faster Route To Scale: Antler-Backed OneCap’s Founder On Selling To Melento",
+          "summary": "Building an AI product is one part of selling to enterprises. Getting inside these businesses, earning their trust, and becoming…",
           "links": [
             {
               "source": "Inc42",
-              "link": "https://inc42.com/buzz/enforce-sim-binding-for-new-accounts-by-jan-1-govt-to-messaging-apps/"
+              "link": "https://inc42.com/buzz/a-faster-route-to-scale-antler-backed-onecaps-founder-on-selling-to-melento/"
             }
           ]
         },
         {
-          "title": "New-Age Tech Stocks Add $6.5 Bn In M-Cap This Week, Swiggy Zooms 21%",
-          "summary": "Swiggy staged a sharp recovery this week, gaining 21.1% even as the performance of new-age tech stocks remained mixed. Of…",
+          "title": "OpenAI’s APAC MD Kiran Mani Quits Within Six Months Of Joining",
+          "summary": "OpenAI’s managing director for Asia Pacific & Japan Kiran Mani has quit the company within six months of joining. The…",
           "links": [
             {
               "source": "Inc42",
-              "link": "https://inc42.com/buzz/new-age-tech-stocks-add-6-5-bn-in-m-cap-this-week-swiggy-zooms-21/"
+              "link": "https://inc42.com/buzz/openai-apac-md-kiran-mani-quits-within-six-months-of-joining/"
             }
           ]
         },
         {
-          "title": "Marriott Invests ₹50 Cr In OYO Parent PRISM’s IPO",
-          "summary": "US-based hospitality giant Marriott International has invested about ₹50 Cr in the ₹3,350 Cr IPO of OYO parent PRISM, sources…",
+          "title": "[Update] Atomberg IPO: Issue Subscribed 16.79X On Day 2, NIIs Lead Demand",
+          "summary": "Update | December 14, 2026, 18:45 IST Atomberg’s IPO ended the second day of bidding with an oversubscription of 16.79X,…",
           "links": [
             {
               "source": "Inc42",
-              "link": "https://inc42.com/buzz/marriott-invests-%e2%82%b950-cr-in-oyo-parent-prisms-ipo/"
+              "link": "https://inc42.com/buzz/atomberg-ipo-issue-oversubscribed-9x-on-day-2-so-far/"
             }
           ]
         },
         {
-          "title": "Indian Listed New-Age Tech Company Tracker: Market Cap, Revenue & More",
-          "summary": "For years, we at Inc42 have tracked the Indian tech startup ecosystem and seen it grow from a kid to…",
+          "title": "ElevenLabs Opens First India Office In Bengaluru",
+          "summary": "London-based voice AI major ElevenLabs has opened its first India office in Bengaluru and signed a MoU with the Karnataka…",
           "links": [
             {
               "source": "Inc42",
-              "link": "https://inc42.com/features/indian-listed-new-age-tech-company-tracker-market-cap-revenue-more/"
+              "link": "https://inc42.com/buzz/elevenlabs-opens-first-india-office-in-bengaluru/"
             }
           ]
         },
         {
-          "title": "Indian Unicorn Tracker: Funding, Investors, Revenue And More",
-          "summary": "India’s unicorn club has its first defence tech entrant. Noida-based Raphe mPhibr raised ₹200 Cr at a $2.25 Bn valuation,…",
+          "title": "D2CX Converge Chandigarh Unpacks The Decisions Behind Building A ₹100 Cr Consumer Brand",
+          "summary": "For India’s emerging consumer brands, reaching ₹100 Cr in revenue means making crucial choices about where to sell, what to…",
           "links": [
             {
               "source": "Inc42",
-              "link": "https://inc42.com/features/indian-unicorn-tracker-funding-investors-revenue-and-more/"
+              "link": "https://inc42.com/startups/d2cx-converge-chandigarh-unpacks-the-decisions-behind-building-a-%e2%82%b9100-cr-consumer-brand/"
             }
           ]
         }
       ]
     }
   ],
-  "date": "2026-12-13",
-  "generated_at": "2026-12-13T13:40:05.088674+00:00",
+  "date": "2026-12-14",
+  "generated_at": "2026-12-14T14:38:31.433614+00:00",
   "mode": "simple",
-  "story_count": 51,
+  "story_count": 60,
   "jobs": [
     {
-      "title": "Fraud Intelligence Analyst, AML",
-      "company": "SentiLink",
+      "title": "Staff Backend Engineer, Unified Search and Query API",
+      "company": "GitLab",
       "location": "US Only",
       "tags": [
-        "other"
+        "programming"
       ],
-      "link": "https://remoteOK.com/remote-jobs/remote-fraud-intelligence-analyst-aml-sentilink-1138898"
+      "link": "https://remoteOK.com/remote-jobs/remote-staff-backend-engineer-unified-search-and-query-api-gitlab-1138907"
+    },
+    {
+      "title": "Associate Mainframe Systems Programmer - Network",
+      "company": "Ensono",
+      "location": "US Only",
+      "tags": [
+        "programming"
+      ],
+      "link": "https://remoteOK.com/remote-jobs/remote-associate-mainframe-systems-programmer-network-ensono-1138906"
+    },
+    {
+      "title": "Senior Backend Engineer, GitLab Orbit",
+      "company": "GitLab",
+      "location": "UK Only",
+      "tags": [
+        "programming"
+      ],
+      "link": "https://remoteOK.com/remote-jobs/remote-senior-backend-engineer-gitlab-orbit-gitlab-1138905"
+    },
+    {
+      "title": "Senior IT Systems Engineer",
+      "company": "Pantheon Systems, Inc",
+      "location": "Canada Only",
+      "tags": [
+        "programming"
+      ],
+      "link": "https://remoteOK.com/remote-jobs/remote-senior-it-systems-engineer-pantheon-systems-inc-1138904"
     },
     {
       "title": "Staff Software Engineer, Blockchain",
@@ -208,15 +256,6 @@
         "marketing"
       ],
       "link": "https://remoteOK.com/remote-jobs/remote-senior-product-marketing-manager-retail-qualtrics-1138891"
-    },
-    {
-      "title": "Senior Product Marketing Manager, Sports, Media & Entertainment",
-      "company": "Qualtrics",
-      "location": "US Only",
-      "tags": [
-        "marketing"
-      ],
-      "link": "https://remoteOK.com/remote-jobs/remote-senior-product-marketing-manager-sports-media-entertainment-qualtrics-1138890"
     },
     {
       "title": "Senior Mechanical Engineer - US Remote",
@@ -253,30 +292,6 @@
         "programming"
       ],
       "link": "https://remoteOK.com/remote-jobs/remote-client-success-engineer-lucidworks-1138876"
-    },
-    {
-      "title": "Shipping Receiving and Inventory Clerks",
-      "company": "Turing Enterprise Inc.",
-      "location": "Remote",
-      "tags": [
-        "design",
-        "education",
-        "coordinator",
-        "testing"
-      ],
-      "link": "https://remoteOK.com/remote-jobs/remote-shipping-receiving-and-inventory-clerks-turing-enterprise-inc-1138875"
-    },
-    {
-      "title": "Content Marketer",
-      "company": "Pave Bank",
-      "location": "Kuala Lumpur",
-      "tags": [
-        "design",
-        "technical",
-        "marketing",
-        "web dev"
-      ],
-      "link": "https://remoteOK.com/remote-jobs/remote-content-marketer-pave-bank-1138869"
     }
   ]
 }

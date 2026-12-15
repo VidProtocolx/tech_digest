@@ -6,22 +6,82 @@
       "name": "AI",
       "stories": [
         {
-          "title": "The Download: AI clones of doctors and not-quite-breakthroughs",
-          "summary": "This is today’s edition of The Download, our weekday newsletter that provides a daily dose of what’s going on in the world of technology. Doctors are getting paid $500 an hour to create AI clones of themselves Drug compa",
+          "title": "The Download: Teaching robots to move and the AI clone economy",
+          "summary": "This is today’s edition of The Download, our weekday newsletter that provides a daily dose of what’s going on in the world of technology. AI taught robots to think. Now they need to learn to move. —Pulkit Agrawal, direct",
           "links": [
             {
               "source": "MIT Technology Review",
-              "link": "https://www.technologyreview.com/2026/12/14/1152778/the-download-the-download-ai-doctor-clones-not-quite-breakthroughs/"
+              "link": "https://www.technologyreview.com/2026/12/15/1152991/the-download-robots-learn-to-move-ai-clones/"
             }
           ]
         },
         {
-          "title": "Doctors are getting paid $500 an hour to create AI clones of themselves",
-          "summary": "Drug companies pay billions of dollars to doctors each year for market research, trying to understand why they prescribe the way they do, but a wave of startups is betting that they’ll try a cheaper and faster approach: ",
+          "title": "AI taught robots to think. Now they need to learn to move.",
+          "summary": "Today’s robots are great at planning, but they fail to execute these plans reliably or fast enough. No amount of semantic understanding, internet data, or videos of people doing tasks will solve that, and neither will wa",
           "links": [
             {
               "source": "MIT Technology Review",
-              "link": "https://www.technologyreview.com/2026/12/14/1152751/doctors-are-getting-paid-500-an-hour-to-create-ai-clones-of-themselves/"
+              "link": "https://www.technologyreview.com/2026/12/15/1152972/robots-learn-to-move/"
+            }
+          ]
+        },
+        {
+          "title": "We might be easier to clone than we think",
+          "summary": "This story originally appeared in The Algorithm, our weekly newsletter on AI. To get stories like this in your inbox first, sign up here. In October, I had a lovely yet unsettling phone call with Brian Michel, a semi-ret",
+          "links": [
+            {
+              "source": "MIT Technology Review",
+              "link": "https://www.technologyreview.com/2026/12/14/1152838/the-ai-clone-economy/"
+            }
+          ]
+        },
+        {
+          "title": "The judgement bubble",
+          "summary": "Hemanth Asirvatham and Elliott Mokski explore why the cost of taking advice leaves room for human judgement, even with superintelligent AI.",
+          "links": [
+            {
+              "source": "OpenAI",
+              "link": "https://openai.com/index/the-judgement-bubble"
+            }
+          ]
+        },
+        {
+          "title": "Dynamic Weird Machine Programming",
+          "summary": "OpenAI used GPT-6 Cyber and dynamic weird machine programming to assess an NGINX HTTP/2 vulnerability. Some flaws may be more reliably exploitable than previously thought.",
+          "links": [
+            {
+              "source": "OpenAI",
+              "link": "https://openai.com/index/dynamic-weird-machine-programming"
+            }
+          ]
+        },
+        {
+          "title": "AI use is accelerating. So is the gap between companies.",
+          "summary": "Enterprise AI use more than doubled in 2026, and agents spread across industries. See how frontier firms work with AI and how to prepare for agentic enterprises in 2027.",
+          "links": [
+            {
+              "source": "OpenAI",
+              "link": "https://openai.com/index/enterprise-ai-in-2027"
+            }
+          ]
+        },
+        {
+          "title": "How Meesho lets AI clear low-risk pull requests",
+          "summary": "Built with GPT‑6.1 Sol and the Codex SDK, Meesho’s code review system checks for proven bugs and flags higher-risk changes for human review.",
+          "links": [
+            {
+              "source": "OpenAI",
+              "link": "https://openai.com/business/customer-stories/meesho-code-review-codex"
+            }
+          ]
+        },
+        {
+          "title": "OpenAI and NORAD bring more holiday magic to “NORAD Tracks Santa”",
+          "summary": "Explore three holiday activities from OpenAI and NORAD in the Holiday Workshop. Dress up an elf, design your own toy, or put your own spin on a classic holiday story.",
+          "links": [
+            {
+              "source": "OpenAI",
+              "link": "https://openai.com/index/norad-tracks-santa-2026"
             }
           ]
         }
@@ -31,82 +91,82 @@
       "name": "Tech & Startups",
       "stories": [
         {
-          "title": "In 2027, Apple could launch smart glasses and so many iPhones",
-          "summary": "Apple will mark the 20-year anniversary of the iPhone with a barrage of new products.",
+          "title": "Spotify expands audiobook offerings with 30-hour add-on and unlimited listening catalog",
+          "summary": "The streaming service is also introducing new audiobook subscriptions for families and students as it ramps up its competition with Audible.",
           "links": [
             {
               "source": "TechCrunch",
-              "link": "https://techcrunch.com/2026/12/13/next-year-apple-could-launch-smart-glasses-and-so-many-iphones/"
+              "link": "https://techcrunch.com/2026/12/15/spotify-expands-audiobook-offerings-with-30-hour-add-on-and-unlimited-listening-catalog/"
             }
           ]
         },
         {
-          "title": "The best apps to make new friends right now",
-          "summary": "We've compiled a list of friendship apps, from friend discovery platforms like BFF to event-focused ones like Timeleft.",
+          "title": "As Stripe shows no signs of an IPO, Sequoia raises massive new Stripe-only fund",
+          "summary": "The fund will value Stripe at $159 billion.",
           "links": [
             {
               "source": "TechCrunch",
-              "link": "https://techcrunch.com/2026/12/13/as-people-look-for-ways-to-make-new-friends-here-are-the-apps-promising-to-help/"
+              "link": "https://techcrunch.com/2026/12/15/as-stripe-shows-no-signs-of-an-ipo-sequoia-raises-massive-new-stripe-only-fund/"
             }
           ]
         },
         {
-          "title": "Claude users’ biggest request is AI safety",
-          "summary": "Anthropic asked 490,074 Claude and Claude Code users about how AI has affected their lives and what they want from the company.",
+          "title": "Tesla gets green light to sell its assisted driving software across the EU",
+          "summary": "The 27-member European Union voted to approve Tesla's advanced driving system, helping Elon Musk possibly achieve one of the goals he needs for his $1 trillion pay package.",
           "links": [
             {
               "source": "TechCrunch",
-              "link": "https://techcrunch.com/2026/12/13/claude-users-biggest-request-is-ai-safety/"
+              "link": "https://techcrunch.com/2026/12/15/tesla-gets-green-light-to-sell-its-assisted-driving-software-across-the-eu/"
             }
           ]
         },
         {
-          "title": "The quiet DC outfit that helped crack open Megaspeed says it’s ‘just the tip of the iceberg’",
-          "summary": "A 60-person DC group helped crack open Megaspeed, and its leader, who runs it like a startup, says the chip-smuggling problem is much bigger than people appreciate.",
+          "title": "GM’s CEO succession plans are being shaped by AI, autonomy, and robotics",
+          "summary": "Sterling Anderson, a pioneer of the autonomous vehicle industry, has been promoted to president and will report directly to Chair and CEO Mary Barra.",
           "links": [
             {
               "source": "TechCrunch",
-              "link": "https://techcrunch.com/2026/12/13/the-quiet-dc-outfit-that-helped-crack-open-megaspeed-says-its-just-the-tip-of-the-iceberg/"
+              "link": "https://techcrunch.com/2026/12/15/gms-ceo-succession-plans-are-being-shaped-by-ai-autonomy-and-robotics/"
             }
           ]
         },
         {
-          "title": "TechCrunch Mobility: Rivian’s big autonomy bet is starting to pay off",
-          "summary": "Welcome back to TechCrunch Mobility, your hub for the future of transportation and, now more than ever, the role AI is playing in it.",
+          "title": "Apple expands the App Store’s business model by letting devs offer group subscriptions",
+          "summary": "Apple's new Group Purchases could help the company accelerate App Store revenue growth by expanding its reach beyond individual consumers.",
           "links": [
             {
               "source": "TechCrunch",
-              "link": "https://techcrunch.com/2026/12/13/techcrunch-mobility-rivians-big-autonomy-bet-is-starting-to-pay-off/"
+              "link": "https://techcrunch.com/2026/12/15/apple-expands-the-app-stores-business-model-by-letting-devs-offer-group-subscriptions/"
             }
           ]
         },
         {
-          "title": "There’s more to the AI viking slop that’s circulating the internet",
-          "summary": "These videos echo Viking-inspired imagery that lingers around far-right political movements.",
+          "title": "Nvidia reportedly pauses AI chip shipments to China",
+          "summary": "Nvidia is pausing shipments of several AI chips to China, even though it is technically permitted to sell these chips under current U.S. export-control laws.",
           "links": [
             {
               "source": "TechCrunch",
-              "link": "https://techcrunch.com/2026/12/13/theres-more-to-the-ai-viking-slop-thats-circulating-the-internet/"
+              "link": "https://techcrunch.com/2026/12/15/nvidia-reportedly-pauses-ai-chip-shipments-to-china/"
             }
           ]
         },
         {
-          "title": "Researchers found that video games like Tetris can hinder AI cyberattacks",
-          "summary": "Researchers identified an unusual tool that could help combat the growing threat of AI-powered cyberattacks.",
+          "title": "Amazon expands 30-minute delivery to 300+ cities and towns ahead of the holidays",
+          "summary": "The discount for the new convenience option could help Amazon push people to buy or renew their Prime subscriptions, the retailer hopes.",
           "links": [
             {
               "source": "TechCrunch",
-              "link": "https://techcrunch.com/2026/12/13/researchers-found-that-video-games-like-tetris-can-hinder-ai-cyberattacks/"
+              "link": "https://techcrunch.com/2026/12/15/amazon-expands-30-minute-delivery-to-300-cities-and-towns-ahead-of-the-holidays/"
             }
           ]
         },
         {
-          "title": "The best games of 2026",
-          "summary": "Any discussion of video games in the year 2026 changed completely on November 19th, when a Grand Theft Auto VI-shaped shadow descended over the industry and much of pop culture. Since then, it's been nearly impossible to",
+          "title": "MetLife confirms data breach after November cyberattack",
+          "summary": "The benefits giant, which has over 100 million customers worldwide, is the latest financial services company to be hacked.",
           "links": [
             {
-              "source": "The Verge",
-              "link": "https://www.theverge.com/entertainment/1048609/best-games-2026"
+              "source": "TechCrunch",
+              "link": "https://techcrunch.com/2026/12/15/metlife-confirms-data-breach-after-november-cyberattack/"
             }
           ]
         }
@@ -116,93 +176,153 @@
       "name": "India",
       "stories": [
         {
-          "title": "How AnduraX Is Building A Logistics Network Between Earth And Space",
-          "summary": "Space has long been a testing ground for scientific experiments. Now, companies are eyeing it as the next frontier of…",
+          "title": "Yatra To Delist From Nasdaq After ixigo Acquisition",
+          "summary": "Online travel aggregator (OTA) Yatra Online Inc’s board has approved a plan to delist the company from the Nasdaq and…",
           "links": [
             {
               "source": "Inc42",
-              "link": "https://inc42.com/startups/how-andurax-is-building-a-logistics-network-between-earth-and-space/"
+              "link": "https://inc42.com/buzz/yatra-to-delist-from-nasdaq-after-ixigo-acquisition/"
             }
           ]
         },
         {
-          "title": "[Update] Kotak Mahindra Bank Restores Services After Suspicious Cloud Activity",
-          "summary": "Update | December 14, 2026, 19:44 IST Kotak Mahindra Bank said it has restored all affected banking services, including UPI,…",
+          "title": "Flipkart Weighs Shopsy Shutdown Amid Profitability Push",
+          "summary": "Walmart-owned Flipkart is weighing a shutdown of its value-commerce platform Shopsy amid a broader review of its businesses and spending…",
           "links": [
             {
               "source": "Inc42",
-              "link": "https://inc42.com/buzz/kotak-mahindra-bank-outage-hits-upi-payments-digital-banking/"
+              "link": "https://inc42.com/buzz/flipkart-weighs-shopsy-shutdown-amid-profitability-push/"
             }
           ]
         },
         {
-          "title": "PRISM IPO: Issue Subscribed 80% On Day 2, Retail Quota Oversubscribed",
-          "summary": "Update| December 14, 18:35 IST OYO parent PRISM’s IPO has been subscribed 80% on the second day of bidding, with…",
+          "title": "ixigo To Exit FreshBus With ₹14 Cr Stake Sale",
+          "summary": "Online travel aggregator (OTA) ixigo is set to exit intercity electric bus operator Freshbus completely. The company has entered an…",
           "links": [
             {
               "source": "Inc42",
-              "link": "https://inc42.com/buzz/prism-ipo-issue-subscribed-61-on-day-2-so-far-retail-quota-oversubscribed/"
+              "link": "https://inc42.com/buzz/ixigo-to-exit-freshbus-with-%e2%82%b914-cr-stake-sale/"
             }
           ]
         },
         {
-          "title": "A Faster Route To Scale: Antler-Backed OneCap’s Founder On Selling To Melento",
-          "summary": "Building an AI product is one part of selling to enterprises. Getting inside these businesses, earning their trust, and becoming…",
+          "title": "PhonePe’s New Tune: How Lending Stole The Spotlight From UPI",
+          "summary": "A year ago towards the end of 2025 PhonePe’s problem seemed to be its over reliance on the core payments…",
           "links": [
             {
               "source": "Inc42",
-              "link": "https://inc42.com/buzz/a-faster-route-to-scale-antler-backed-onecaps-founder-on-selling-to-melento/"
+              "link": "https://inc42.com/features/phonepes-new-tune-how-lending-stole-the-spotlight-from-upi/"
             }
           ]
         },
         {
-          "title": "OpenAI’s APAC MD Kiran Mani Quits Within Six Months Of Joining",
-          "summary": "OpenAI’s managing director for Asia Pacific & Japan Kiran Mani has quit the company within six months of joining. The…",
+          "title": "[Update] OYO Parent PRISM’s IPO Closes With 1.74X Subscription",
+          "summary": "Update | December 15, 2026, 20:17 IST OYO parent PRISM’s ₹3,350 Cr IPO closed with a subscription of 1.74X, with…",
           "links": [
             {
               "source": "Inc42",
-              "link": "https://inc42.com/buzz/openai-apac-md-kiran-mani-quits-within-six-months-of-joining/"
+              "link": "https://inc42.com/buzz/oyo-parent-prisms-ipo-crosses-full-subscription-on-final-day/"
             }
           ]
         },
         {
-          "title": "[Update] Atomberg IPO: Issue Subscribed 16.79X On Day 2, NIIs Lead Demand",
-          "summary": "Update | December 14, 2026, 18:45 IST Atomberg’s IPO ended the second day of bidding with an oversubscription of 16.79X,…",
+          "title": "ED Searches PayNearby Office In ₹49 Lakh Digital Arrest Fraud Case",
+          "summary": "The Enforcement Directorate (ED) has searched the Mumbai premises of Nearby Technologies Pvt Ltd, which operates fintech platform PayNearby, in…",
           "links": [
             {
               "source": "Inc42",
-              "link": "https://inc42.com/buzz/atomberg-ipo-issue-oversubscribed-9x-on-day-2-so-far/"
+              "link": "https://inc42.com/buzz/ed-searches-paynearby-office-in-%e2%82%b949-lakh-digital-arrest-fraud-case/"
             }
           ]
         },
         {
-          "title": "ElevenLabs Opens First India Office In Bengaluru",
-          "summary": "London-based voice AI major ElevenLabs has opened its first India office in Bengaluru and signed a MoU with the Karnataka…",
+          "title": "Karnataka HC Stays ED Notice To Myntra, Sachin Bansal Over Alleged FDI Violations",
+          "summary": "The Karnataka High Court has reportedly stayed the show-cause notice (SCN) issued by the ED to fashion ecommerce platform Myntra…",
           "links": [
             {
               "source": "Inc42",
-              "link": "https://inc42.com/buzz/elevenlabs-opens-first-india-office-in-bengaluru/"
+              "link": "https://inc42.com/buzz/karnataka-hc-stays-ed-notice-to-myntra-sachin-bansal-over-alleged-fdi-violations/"
             }
           ]
         },
         {
-          "title": "D2CX Converge Chandigarh Unpacks The Decisions Behind Building A ₹100 Cr Consumer Brand",
-          "summary": "For India’s emerging consumer brands, reaching ₹100 Cr in revenue means making crucial choices about where to sell, what to…",
+          "title": "[Update] Atomberg IPO Closes With 132.55X Subscription, NIIs Lead Demand",
+          "summary": "Update | December 15, 2026, 19:20 IST Consumer appliances maker Atomberg Technologies’ IPO closed with 132.55X subscription today, the final…",
           "links": [
             {
               "source": "Inc42",
-              "link": "https://inc42.com/startups/d2cx-converge-chandigarh-unpacks-the-decisions-behind-building-a-%e2%82%b9100-cr-consumer-brand/"
+              "link": "https://inc42.com/buzz/atomberg-ipo-subscribed-126-80x-on-day-3-niis-lead-demand/"
             }
           ]
         }
       ]
     }
   ],
-  "date": "2026-12-14",
-  "generated_at": "2026-12-14T14:38:31.433614+00:00",
+  "date": "2026-12-16",
+  "generated_at": "2026-12-15T19:43:02.168880+00:00",
   "mode": "simple",
-  "story_count": 60,
+  "story_count": 89,
   "jobs": [
+    {
+      "title": "Business Development - Alliances",
+      "company": "Kyndryl",
+      "location": "North America",
+      "tags": [
+        "sales"
+      ],
+      "link": "https://remoteOK.com/remote-jobs/remote-business-development-alliances-kyndryl-1138945"
+    },
+    {
+      "title": "Platform Engineer",
+      "company": "Kagi",
+      "location": "Remote",
+      "tags": [
+        "dev",
+        "engineer",
+        "programming",
+        "api"
+      ],
+      "link": "https://remoteOK.com/remote-jobs/remote-platform-engineer-kagi-1138937"
+    },
+    {
+      "title": "Enrollment Outreach Coordinator",
+      "company": "Medsien",
+      "location": "United States",
+      "tags": [
+        "coordinator",
+        "exec",
+        "ops",
+        "sales"
+      ],
+      "link": "https://remoteOK.com/remote-jobs/remote-enrollment-outreach-coordinator-medsien-1138917"
+    },
+    {
+      "title": "Senior/Staff Engineer - Agent Shield",
+      "company": "Twilio",
+      "location": "US Only",
+      "tags": [
+        "programming"
+      ],
+      "link": "https://remoteOK.com/remote-jobs/remote-senior-staff-engineer-agent-shield-twilio-1138915"
+    },
+    {
+      "title": "AI Software Engineer",
+      "company": "Ensono",
+      "location": "Europe",
+      "tags": [
+        "programming"
+      ],
+      "link": "https://remoteOK.com/remote-jobs/remote-ai-software-engineer-ensono-1138911"
+    },
+    {
+      "title": "Staff Backend Engineer, SF Extensibility and Ecosystem",
+      "company": "GitLab",
+      "location": "UK Only",
+      "tags": [
+        "programming"
+      ],
+      "link": "https://remoteOK.com/remote-jobs/remote-staff-backend-engineer-sf-extensibility-and-ecosystem-gitlab-1138909"
+    },
     {
       "title": "Staff Backend Engineer, Unified Search and Query API",
       "company": "GitLab",
@@ -211,15 +331,6 @@
         "programming"
       ],
       "link": "https://remoteOK.com/remote-jobs/remote-staff-backend-engineer-unified-search-and-query-api-gitlab-1138907"
-    },
-    {
-      "title": "Associate Mainframe Systems Programmer - Network",
-      "company": "Ensono",
-      "location": "US Only",
-      "tags": [
-        "programming"
-      ],
-      "link": "https://remoteOK.com/remote-jobs/remote-associate-mainframe-systems-programmer-network-ensono-1138906"
     },
     {
       "title": "Senior Backend Engineer, GitLab Orbit",
@@ -247,51 +358,6 @@
         "programming"
       ],
       "link": "https://remoteOK.com/remote-jobs/remote-staff-software-engineer-blockchain-paxos-1138896"
-    },
-    {
-      "title": "Senior Product Marketing Manager, Retail",
-      "company": "Qualtrics",
-      "location": "US Only",
-      "tags": [
-        "marketing"
-      ],
-      "link": "https://remoteOK.com/remote-jobs/remote-senior-product-marketing-manager-retail-qualtrics-1138891"
-    },
-    {
-      "title": "Senior Mechanical Engineer - US Remote",
-      "company": "AECOM",
-      "location": "US Only",
-      "tags": [
-        "programming"
-      ],
-      "link": "https://remoteOK.com/remote-jobs/remote-senior-mechanical-engineer-us-remote-aecom-1138885"
-    },
-    {
-      "title": "Staff Engineer - Contact Center Call Routing Engineer",
-      "company": "BETSOL",
-      "location": "US Only",
-      "tags": [
-        "programming"
-      ],
-      "link": "https://remoteOK.com/remote-jobs/remote-staff-engineer-contact-center-call-routing-engineer-betsol-1138881"
-    },
-    {
-      "title": "Senior Software Engineer (Backend, C#/.NET)",
-      "company": "Climavision",
-      "location": "US Only",
-      "tags": [
-        "programming"
-      ],
-      "link": "https://remoteOK.com/remote-jobs/remote-senior-software-engineer-backend-c-net-climavision-1138880"
-    },
-    {
-      "title": "Client Success Engineer",
-      "company": "Lucidworks",
-      "location": "US Only",
-      "tags": [
-        "programming"
-      ],
-      "link": "https://remoteOK.com/remote-jobs/remote-client-success-engineer-lucidworks-1138876"
     }
   ]
 }

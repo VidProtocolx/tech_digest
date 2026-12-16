@@ -6,6 +6,16 @@
       "name": "AI",
       "stories": [
         {
+          "title": "Introducing AI @ Work",
+          "summary": "For more than 125 years, we’ve been writing about the ways technology is changing the world. In recent years that has meant we have concentrated much of our attention on AI. Our journalism has dug into how the technology",
+          "links": [
+            {
+              "source": "MIT Technology Review",
+              "link": "https://www.technologyreview.com/2026/12/16/1153290/introducing-ai-work/"
+            }
+          ]
+        },
+        {
           "title": "The Download: Teaching robots to move and the AI clone economy",
           "summary": "This is today’s edition of The Download, our weekday newsletter that provides a daily dose of what’s going on in the world of technology. AI taught robots to think. Now they need to learn to move. —Pulkit Agrawal, direct",
           "links": [
@@ -26,22 +36,12 @@
           ]
         },
         {
-          "title": "We might be easier to clone than we think",
-          "summary": "This story originally appeared in The Algorithm, our weekly newsletter on AI. To get stories like this in your inbox first, sign up here. In October, I had a lovely yet unsettling phone call with Brian Michel, a semi-ret",
-          "links": [
-            {
-              "source": "MIT Technology Review",
-              "link": "https://www.technologyreview.com/2026/12/14/1152838/the-ai-clone-economy/"
-            }
-          ]
-        },
-        {
-          "title": "The judgement bubble",
-          "summary": "Hemanth Asirvatham and Elliott Mokski explore why the cost of taking advice leaves room for human judgement, even with superintelligent AI.",
+          "title": "How Deutsche Telekom turns conversation into connection",
+          "summary": "Discover how Deutsche Telekom uses OpenAI models and Codex to build real-time AI translation into phone calls, breaking language barriers and accelerating innovation.",
           "links": [
             {
               "source": "OpenAI",
-              "link": "https://openai.com/index/the-judgement-bubble"
+              "link": "https://openai.com/business/customer-stories/deutsche-telekom-iaw"
             }
           ]
         },
@@ -52,6 +52,16 @@
             {
               "source": "OpenAI",
               "link": "https://openai.com/index/dynamic-weird-machine-programming"
+            }
+          ]
+        },
+        {
+          "title": "The judgement bubble",
+          "summary": "Hemanth Asirvatham and Elliott Mokski explore why the cost of taking advice leaves room for human judgement, even with superintelligent AI.",
+          "links": [
+            {
+              "source": "OpenAI",
+              "link": "https://openai.com/index/the-judgement-bubble"
             }
           ]
         },
@@ -74,16 +84,6 @@
               "link": "https://openai.com/business/customer-stories/meesho-code-review-codex"
             }
           ]
-        },
-        {
-          "title": "OpenAI and NORAD bring more holiday magic to “NORAD Tracks Santa”",
-          "summary": "Explore three holiday activities from OpenAI and NORAD in the Holiday Workshop. Dress up an elf, design your own toy, or put your own spin on a classic holiday story.",
-          "links": [
-            {
-              "source": "OpenAI",
-              "link": "https://openai.com/index/norad-tracks-santa-2026"
-            }
-          ]
         }
       ]
     },
@@ -91,82 +91,82 @@
       "name": "Tech & Startups",
       "stories": [
         {
-          "title": "Spotify expands audiobook offerings with 30-hour add-on and unlimited listening catalog",
-          "summary": "The streaming service is also introducing new audiobook subscriptions for families and students as it ramps up its competition with Audible.",
+          "title": "Vanta lays off 16% of staff, CEO says company got more sluggish as it grew",
+          "summary": "Vanta said that as the company doubled headcount, it didn't see the revenue growth it expected.",
           "links": [
             {
               "source": "TechCrunch",
-              "link": "https://techcrunch.com/2026/12/15/spotify-expands-audiobook-offerings-with-30-hour-add-on-and-unlimited-listening-catalog/"
+              "link": "https://techcrunch.com/2026/12/15/vanta-lays-off-%16-of-staff-ceo-says-company-got-more-sluggish-as-it-grew/"
             }
           ]
         },
         {
-          "title": "As Stripe shows no signs of an IPO, Sequoia raises massive new Stripe-only fund",
-          "summary": "The fund will value Stripe at $159 billion.",
+          "title": "Meta brings Muse to India after forcing Instinct off WhatsApp",
+          "summary": "Muse app will be available only on iOS in India at launch",
           "links": [
             {
               "source": "TechCrunch",
-              "link": "https://techcrunch.com/2026/12/15/as-stripe-shows-no-signs-of-an-ipo-sequoia-raises-massive-new-stripe-only-fund/"
+              "link": "https://techcrunch.com/2026/12/15/meta-brings-muse-to-india-after-forcing-instinct-off-whatsapp/"
             }
           ]
         },
         {
-          "title": "Tesla gets green light to sell its assisted driving software across the EU",
-          "summary": "The 27-member European Union voted to approve Tesla's advanced driving system, helping Elon Musk possibly achieve one of the goals he needs for his $1 trillion pay package.",
+          "title": "Three former Sequoia investors raise $335M to make 20 bets on Indian founders",
+          "summary": "The venture firm aims to back Indian founders with initial checks ranging from $5 million to $30 million.",
           "links": [
             {
               "source": "TechCrunch",
-              "link": "https://techcrunch.com/2026/12/15/tesla-gets-green-light-to-sell-its-assisted-driving-software-across-the-eu/"
+              "link": "https://techcrunch.com/2026/12/15/three-former-sequoia-investors-raise-335m-to-make-20-bets-on-indian-founders/"
             }
           ]
         },
         {
-          "title": "GM’s CEO succession plans are being shaped by AI, autonomy, and robotics",
-          "summary": "Sterling Anderson, a pioneer of the autonomous vehicle industry, has been promoted to president and will report directly to Chair and CEO Mary Barra.",
+          "title": "Cash cow? Halter’s smart collars now have it valued at $5.3B",
+          "summary": "Investors have fled agtech for years, but they're apparently still happy to bet on the cow.",
           "links": [
             {
               "source": "TechCrunch",
-              "link": "https://techcrunch.com/2026/12/15/gms-ceo-succession-plans-are-being-shaped-by-ai-autonomy-and-robotics/"
+              "link": "https://techcrunch.com/2026/12/15/cash-cow-halters-smart-collars-now-have-it-valued-at-5-3b/"
             }
           ]
         },
         {
-          "title": "Apple expands the App Store’s business model by letting devs offer group subscriptions",
-          "summary": "Apple's new Group Purchases could help the company accelerate App Store revenue growth by expanding its reach beyond individual consumers.",
+          "title": "Allstate finally admits massive tech outage was caused by AI-driven cyberattacks",
+          "summary": "The insurance giant says it's still investigating the scope and impact of the incident but insists that it doesn't expect a material financial impact.",
           "links": [
             {
               "source": "TechCrunch",
-              "link": "https://techcrunch.com/2026/12/15/apple-expands-the-app-stores-business-model-by-letting-devs-offer-group-subscriptions/"
+              "link": "https://techcrunch.com/2026/12/15/allstate-finally-admits-massive-tech-outage-was-caused-by-ai-driven-cyberattacks/"
             }
           ]
         },
         {
-          "title": "Nvidia reportedly pauses AI chip shipments to China",
-          "summary": "Nvidia is pausing shipments of several AI chips to China, even though it is technically permitted to sell these chips under current U.S. export-control laws.",
+          "title": "Goodfire, one of OpenAI’s safety auditors, raises $200M at $2.1B valuation",
+          "summary": "Goodfire, launched in 2024, was one of a handful just hired by OpenAI to help it better understand (and control) the powerful models that it creates.",
           "links": [
             {
               "source": "TechCrunch",
-              "link": "https://techcrunch.com/2026/12/15/nvidia-reportedly-pauses-ai-chip-shipments-to-china/"
+              "link": "https://techcrunch.com/2026/12/15/goodfire-one-of-openais-safety-auditors-raises-200m-at-2-1b-valuation/"
             }
           ]
         },
         {
-          "title": "Amazon expands 30-minute delivery to 300+ cities and towns ahead of the holidays",
-          "summary": "The discount for the new convenience option could help Amazon push people to buy or renew their Prime subscriptions, the retailer hopes.",
+          "title": "Nvidia is latest to challenge Jev with its first open weight decision model",
+          "summary": "While much of the world is still pondering the Nvidia CEO's fall from grace, its employees remain working away, shipping products, including its first decision model.",
           "links": [
             {
               "source": "TechCrunch",
-              "link": "https://techcrunch.com/2026/12/15/amazon-expands-30-minute-delivery-to-300-cities-and-towns-ahead-of-the-holidays/"
+              "link": "https://techcrunch.com/2026/12/15/nvidia-is-latest-to-challenge-jev-with-its-first-open-weight-decision-model/"
             }
           ]
         },
         {
-          "title": "MetLife confirms data breach after November cyberattack",
-          "summary": "The benefits giant, which has over 100 million customers worldwide, is the latest financial services company to be hacked.",
+          "title": "A new kind of cyberattack is targeting coding agents",
+          "summary": "The virus works by altering a target's configuration files, which are read every time an AI agent begins a session.",
           "links": [
             {
               "source": "TechCrunch",
-              "link": "https://techcrunch.com/2026/12/15/metlife-confirms-data-breach-after-november-cyberattack/"
+              "link": "https://techcrunch.com/2026/12/15/a-new-kind-of-cyberattack-is-targeting-coding-agents/"
             }
           ]
         }
@@ -176,82 +176,82 @@
       "name": "India",
       "stories": [
         {
-          "title": "Yatra To Delist From Nasdaq After ixigo Acquisition",
-          "summary": "Online travel aggregator (OTA) Yatra Online Inc’s board has approved a plan to delist the company from the Nasdaq and…",
+          "title": "GenWorks Health Nets ₹65 Cr To Scale Healthcare Solutions Platform",
+          "summary": "Bengaluru-based medtech distributor GenWorks Health has raised ₹65 Cr ($7.1 Mn) in a fresh equity funding round led by existing…",
           "links": [
             {
               "source": "Inc42",
-              "link": "https://inc42.com/buzz/yatra-to-delist-from-nasdaq-after-ixigo-acquisition/"
+              "link": "https://inc42.com/buzz/genworks-health-nets-%e2%82%b965-cr-to-scale-healthcare-solutions-platform/"
             }
           ]
         },
         {
-          "title": "Flipkart Weighs Shopsy Shutdown Amid Profitability Push",
-          "summary": "Walmart-owned Flipkart is weighing a shutdown of its value-commerce platform Shopsy amid a broader review of its businesses and spending…",
+          "title": "Bima Sugam Goes Live, Commences Motor Insurance Transactions In Beta",
+          "summary": "IRDAI-backed digital insurance marketplace Bima Sugam has officially commenced operations, over two years after the IRDAI cleared its establishment. The…",
           "links": [
             {
               "source": "Inc42",
-              "link": "https://inc42.com/buzz/flipkart-weighs-shopsy-shutdown-amid-profitability-push/"
+              "link": "https://inc42.com/buzz/bima-sugam-goes-live-commences-motor-insurance-transactions-in-beta/"
             }
           ]
         },
         {
-          "title": "ixigo To Exit FreshBus With ₹14 Cr Stake Sale",
-          "summary": "Online travel aggregator (OTA) ixigo is set to exit intercity electric bus operator Freshbus completely. The company has entered an…",
+          "title": "Aktoria Robotics Raises $6 Mn To Scale Robot Data Collection",
+          "summary": "Robotics startup Aktoria Robotics has raised $6 Mn (₹55.2 Cr) in a seed funding round led by Accel, with participation…",
           "links": [
             {
               "source": "Inc42",
-              "link": "https://inc42.com/buzz/ixigo-to-exit-freshbus-with-%e2%82%b914-cr-stake-sale/"
+              "link": "https://inc42.com/buzz/aktoria-robotics-raises-6-mn-to-scale-robot-data-collection/"
             }
           ]
         },
         {
-          "title": "PhonePe’s New Tune: How Lending Stole The Spotlight From UPI",
-          "summary": "A year ago towards the end of 2025 PhonePe’s problem seemed to be its over reliance on the core payments…",
+          "title": "Deeptech Startup Dynolt Raises $5 Mn To Scale EV Charger Manufacturing",
+          "summary": "Bengaluru-based power electronics startup Dynolt has raised $5 Mn (about ₹46 Cr) in a Pre-Series A funding round led by…",
           "links": [
             {
               "source": "Inc42",
-              "link": "https://inc42.com/features/phonepes-new-tune-how-lending-stole-the-spotlight-from-upi/"
+              "link": "https://inc42.com/buzz/deeptech-startup-dynolt-raises-5-mn-to-scale-ev-charger-manufacturing/"
             }
           ]
         },
         {
-          "title": "[Update] OYO Parent PRISM’s IPO Closes With 1.74X Subscription",
-          "summary": "Update | December 15, 2026, 20:17 IST OYO parent PRISM’s ₹3,350 Cr IPO closed with a subscription of 1.74X, with…",
+          "title": "Probus Raises ₹65 Cr To Expand Beyond Insurance",
+          "summary": "Mumbai based insurtech company Probus has raised ₹65 Cr (about $7 Mn) from Singapore-based Pentara Capital to strengthen its technology…",
           "links": [
             {
               "source": "Inc42",
-              "link": "https://inc42.com/buzz/oyo-parent-prisms-ipo-crosses-full-subscription-on-final-day/"
+              "link": "https://inc42.com/buzz/probus-raises-%e2%82%b965-cr-to-expand-beyond-insurance/"
             }
           ]
         },
         {
-          "title": "ED Searches PayNearby Office In ₹49 Lakh Digital Arrest Fraud Case",
-          "summary": "The Enforcement Directorate (ED) has searched the Mumbai premises of Nearby Technologies Pvt Ltd, which operates fintech platform PayNearby, in…",
+          "title": "How Leverage Edu Is Using AI To Overhaul The Talent Mobility Business",
+          "summary": "Imagine you’re 22, a commerce graduate from Jaipur, who wants to study data analytics abroad. You have a 7.8 CGPA,…",
           "links": [
             {
               "source": "Inc42",
-              "link": "https://inc42.com/buzz/ed-searches-paynearby-office-in-%e2%82%b949-lakh-digital-arrest-fraud-case/"
+              "link": "https://inc42.com/startups/how-leverage-edu-is-using-ai-to-overhaul-the-talent-mobility-business/"
             }
           ]
         },
         {
-          "title": "Karnataka HC Stays ED Notice To Myntra, Sachin Bansal Over Alleged FDI Violations",
-          "summary": "The Karnataka High Court has reportedly stayed the show-cause notice (SCN) issued by the ED to fashion ecommerce platform Myntra…",
+          "title": "Ex-Peak XV MDs’ Mettle Capital Launches $335 Mn Maiden Fund",
+          "summary": "Mettle Capital, founded by former Peak XV Partners MDs Ashish Agrawal, Ishaan Mittal, and Tejeshwi Sharma, has launched its maiden…",
           "links": [
             {
               "source": "Inc42",
-              "link": "https://inc42.com/buzz/karnataka-hc-stays-ed-notice-to-myntra-sachin-bansal-over-alleged-fdi-violations/"
+              "link": "https://inc42.com/buzz/ex-peak-xv-mds-mettle-capital-launches-335-mn-maiden-fund/"
             }
           ]
         },
         {
-          "title": "[Update] Atomberg IPO Closes With 132.55X Subscription, NIIs Lead Demand",
-          "summary": "Update | December 15, 2026, 19:20 IST Consumer appliances maker Atomberg Technologies’ IPO closed with 132.55X subscription today, the final…",
+          "title": "Meta Brings AI Agent Muse To India After Blocking Rivals On WhatsApp",
+          "summary": "More than three months after its US debut, Meta has launched its AI agent Muse in India, allowing users to…",
           "links": [
             {
               "source": "Inc42",
-              "link": "https://inc42.com/buzz/atomberg-ipo-subscribed-126-80x-on-day-3-niis-lead-demand/"
+              "link": "https://inc42.com/buzz/meta-brings-ai-agent-muse-to-india-after-blocking-rivals-on-whatsapp/"
             }
           ]
         }
@@ -259,105 +259,105 @@
     }
   ],
   "date": "2026-12-16",
-  "generated_at": "2026-12-15T19:43:02.168880+00:00",
+  "generated_at": "2026-12-16T11:50:01.371979+00:00",
   "mode": "simple",
-  "story_count": 89,
+  "story_count": 91,
   "jobs": [
     {
-      "title": "Business Development - Alliances",
-      "company": "Kyndryl",
-      "location": "North America",
+      "title": "Senior Reliability Engineer, DGX Cloud",
+      "company": "NVIDIA",
+      "location": "US Only",
       "tags": [
-        "sales"
+        "programming"
       ],
-      "link": "https://remoteOK.com/remote-jobs/remote-business-development-alliances-kyndryl-1138945"
+      "link": "https://remoteOK.com/remote-jobs/remote-senior-reliability-engineer-dgx-cloud-nvidia-1138991"
     },
     {
-      "title": "Platform Engineer",
-      "company": "Kagi",
-      "location": "Remote",
+      "title": "Senior Forward Deployed Engineer, Post-Training",
+      "company": "NVIDIA",
+      "location": "UK Only",
       "tags": [
+        "programming"
+      ],
+      "link": "https://remoteOK.com/remote-jobs/remote-senior-forward-deployed-engineer-post-training-nvidia-1138990"
+    },
+    {
+      "title": "Lead Engineer - Customer Engineering | Automation Testing - Selenium  | Pre-sales & Post-sales",
+      "company": "BrowserStack",
+      "location": "Asia",
+      "tags": [
+        "programming"
+      ],
+      "link": "https://remoteOK.com/remote-jobs/remote-lead-engineer-customer-engineering-automation-testing-selenium-pre-sales-post-sales-browserstack-1138989"
+    },
+    {
+      "title": "Leadership Development & Culture Lead",
+      "company": "NielsenIQ",
+      "location": "US Only",
+      "tags": [
+        "product"
+      ],
+      "link": "https://remoteOK.com/remote-jobs/remote-leadership-development-culture-lead-nielseniq-1138984"
+    },
+    {
+      "title": "Staff Product Designer, AI Agents",
+      "company": "Oscilar",
+      "location": "Latin America",
+      "tags": [
+        "product"
+      ],
+      "link": "https://remoteOK.com/remote-jobs/remote-staff-product-designer-ai-agents-oscilar-1138976"
+    },
+    {
+      "title": "Engineering - Internal AI Transformation",
+      "company": "ElevenLabs",
+      "location": "UK Only",
+      "tags": [
+        "programming"
+      ],
+      "link": "https://remoteOK.com/remote-jobs/remote-engineering-internal-ai-transformation-elevenlabs-1138974"
+    },
+    {
+      "title": "Safety Engineer (Backend Leaning)",
+      "company": "ElevenLabs",
+      "location": "UK Only",
+      "tags": [
+        "programming"
+      ],
+      "link": "https://remoteOK.com/remote-jobs/remote-safety-engineer-backend-leaning-elevenlabs-1138972"
+    },
+    {
+      "title": "Splunk SOAR Engineer II",
+      "company": "UV Cyber",
+      "location": "US Only",
+      "tags": [
+        "devops"
+      ],
+      "link": "https://remoteOK.com/remote-jobs/remote-splunk-soar-engineer-ii-uv-cyber-1138965"
+    },
+    {
+      "title": "Accounting Specialist Philippines",
+      "company": "Cloudbeds",
+      "location": "Philippines",
+      "tags": [
+        "accounting",
+        "technical",
+        "customer support",
+        "dev"
+      ],
+      "link": "https://remoteOK.com/remote-jobs/remote-accounting-specialist-philippines-cloudbeds-1138964"
+    },
+    {
+      "title": "SMB Onboarding Coach",
+      "company": "Cloudbeds",
+      "location": "Indonesia",
+      "tags": [
+        "sys admin",
+        "customer support",
         "dev",
-        "engineer",
-        "programming",
-        "api"
+        "exec"
       ],
-      "link": "https://remoteOK.com/remote-jobs/remote-platform-engineer-kagi-1138937"
-    },
-    {
-      "title": "Enrollment Outreach Coordinator",
-      "company": "Medsien",
-      "location": "United States",
-      "tags": [
-        "coordinator",
-        "exec",
-        "ops",
-        "sales"
-      ],
-      "link": "https://remoteOK.com/remote-jobs/remote-enrollment-outreach-coordinator-medsien-1138917"
-    },
-    {
-      "title": "Senior/Staff Engineer - Agent Shield",
-      "company": "Twilio",
-      "location": "US Only",
-      "tags": [
-        "programming"
-      ],
-      "link": "https://remoteOK.com/remote-jobs/remote-senior-staff-engineer-agent-shield-twilio-1138915"
-    },
-    {
-      "title": "AI Software Engineer",
-      "company": "Ensono",
-      "location": "Europe",
-      "tags": [
-        "programming"
-      ],
-      "link": "https://remoteOK.com/remote-jobs/remote-ai-software-engineer-ensono-1138911"
-    },
-    {
-      "title": "Staff Backend Engineer, SF Extensibility and Ecosystem",
-      "company": "GitLab",
-      "location": "UK Only",
-      "tags": [
-        "programming"
-      ],
-      "link": "https://remoteOK.com/remote-jobs/remote-staff-backend-engineer-sf-extensibility-and-ecosystem-gitlab-1138909"
-    },
-    {
-      "title": "Staff Backend Engineer, Unified Search and Query API",
-      "company": "GitLab",
-      "location": "US Only",
-      "tags": [
-        "programming"
-      ],
-      "link": "https://remoteOK.com/remote-jobs/remote-staff-backend-engineer-unified-search-and-query-api-gitlab-1138907"
-    },
-    {
-      "title": "Senior Backend Engineer, GitLab Orbit",
-      "company": "GitLab",
-      "location": "UK Only",
-      "tags": [
-        "programming"
-      ],
-      "link": "https://remoteOK.com/remote-jobs/remote-senior-backend-engineer-gitlab-orbit-gitlab-1138905"
-    },
-    {
-      "title": "Senior IT Systems Engineer",
-      "company": "Pantheon Systems, Inc",
-      "location": "Canada Only",
-      "tags": [
-        "programming"
-      ],
-      "link": "https://remoteOK.com/remote-jobs/remote-senior-it-systems-engineer-pantheon-systems-inc-1138904"
-    },
-    {
-      "title": "Staff Software Engineer, Blockchain",
-      "company": "Paxos",
-      "location": "US Only",
-      "tags": [
-        "programming"
-      ],
-      "link": "https://remoteOK.com/remote-jobs/remote-staff-software-engineer-blockchain-paxos-1138896"
+      "link": "https://remoteOK.com/remote-jobs/remote-smb-onboarding-coach-cloudbeds-1138962"
     }
   ]
 }

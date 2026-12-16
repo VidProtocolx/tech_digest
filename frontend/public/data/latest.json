@@ -6,6 +6,46 @@
       "name": "AI",
       "stories": [
         {
+          "title": "The Download: The internet’s bot takeover and introducing AI @ Work",
+          "summary": "This is today’s edition of The Download, our weekday newsletter that provides a daily dose of what’s going on in the world of technology. Bots have taken over the internet. The data confirms it. The internet has never be",
+          "links": [
+            {
+              "source": "MIT Technology Review",
+              "link": "https://www.technologyreview.com/2026/12/16/1148243/the-download-internet-bot-takeover-ai-at-work/"
+            }
+          ]
+        },
+        {
+          "title": "Bots have taken over the internet. The data confirms it",
+          "summary": "The internet has never been busier, but at the same time it feels awfully lonely out there. That might be because bots now outnumber humans for the first time. That’s the headline finding from the latest yearly review pu",
+          "links": [
+            {
+              "source": "MIT Technology Review",
+              "link": "https://www.technologyreview.com/2026/12/16/1153039/bots-have-taken-over-the-internet-the-data-confirms-it/"
+            }
+          ]
+        },
+        {
+          "title": "Modernizing enterprise infrastructure for AI",
+          "summary": "For 15 years, cloud-first was the prevailing approach for enterprise IT. The presumption was that new workloads belonged in the cloud, unless there was a compelling exception. But today, IT leaders are reassessing that s",
+          "links": [
+            {
+              "source": "MIT Technology Review",
+              "link": "https://www.technologyreview.com/2026/12/16/1148691/modernizing-enterprise-infrastructure-for-ai/"
+            }
+          ]
+        },
+        {
+          "title": "Making data security an advantage in the AI era",
+          "summary": "From accelerating analytics to training more capable models, artificial intelligence promises to help enterprises extract new value from their data. But as organizations look to expand their use of AI alongside looming p",
+          "links": [
+            {
+              "source": "MIT Technology Review",
+              "link": "https://www.technologyreview.com/2026/12/16/1148156/making-data-security-an-advantage-in-the-ai-era/"
+            }
+          ]
+        },
+        {
           "title": "Introducing AI @ Work",
           "summary": "For more than 125 years, we’ve been writing about the ways technology is changing the world. In recent years that has meant we have concentrated much of our attention on AI. Our journalism has dug into how the technology",
           "links": [
@@ -26,16 +66,6 @@
           ]
         },
         {
-          "title": "AI taught robots to think. Now they need to learn to move.",
-          "summary": "Today’s robots are great at planning, but they fail to execute these plans reliably or fast enough. No amount of semantic understanding, internet data, or videos of people doing tasks will solve that, and neither will wa",
-          "links": [
-            {
-              "source": "MIT Technology Review",
-              "link": "https://www.technologyreview.com/2026/12/15/1152972/robots-learn-to-move/"
-            }
-          ]
-        },
-        {
           "title": "How Deutsche Telekom turns conversation into connection",
           "summary": "Discover how Deutsche Telekom uses OpenAI models and Codex to build real-time AI translation into phone calls, breaking language barriers and accelerating innovation.",
           "links": [
@@ -46,42 +76,12 @@
           ]
         },
         {
-          "title": "Dynamic Weird Machine Programming",
-          "summary": "OpenAI used GPT-6 Cyber and dynamic weird machine programming to assess an NGINX HTTP/2 vulnerability. Some flaws may be more reliably exploitable than previously thought.",
+          "title": "How Brex is testing Daybreak to speed up security reviews",
+          "summary": "Brex is testing Daybreak in application security. Its Head of Trust shares what engineers learned about prioritizing alerts during early reviews.",
           "links": [
             {
               "source": "OpenAI",
-              "link": "https://openai.com/index/dynamic-weird-machine-programming"
-            }
-          ]
-        },
-        {
-          "title": "The judgement bubble",
-          "summary": "Hemanth Asirvatham and Elliott Mokski explore why the cost of taking advice leaves room for human judgement, even with superintelligent AI.",
-          "links": [
-            {
-              "source": "OpenAI",
-              "link": "https://openai.com/index/the-judgement-bubble"
-            }
-          ]
-        },
-        {
-          "title": "AI use is accelerating. So is the gap between companies.",
-          "summary": "Enterprise AI use more than doubled in 2026, and agents spread across industries. See how frontier firms work with AI and how to prepare for agentic enterprises in 2027.",
-          "links": [
-            {
-              "source": "OpenAI",
-              "link": "https://openai.com/index/enterprise-ai-in-2027"
-            }
-          ]
-        },
-        {
-          "title": "How Meesho lets AI clear low-risk pull requests",
-          "summary": "Built with GPT‑6.1 Sol and the Codex SDK, Meesho’s code review system checks for proven bugs and flags higher-risk changes for human review.",
-          "links": [
-            {
-              "source": "OpenAI",
-              "link": "https://openai.com/business/customer-stories/meesho-code-review-codex"
+              "link": "https://openai.com/business/customer-stories/brex-daybreak-security-reviews"
             }
           ]
         }
@@ -91,82 +91,82 @@
       "name": "Tech & Startups",
       "stories": [
         {
-          "title": "Vanta lays off 16% of staff, CEO says company got more sluggish as it grew",
-          "summary": "Vanta said that as the company doubled headcount, it didn't see the revenue growth it expected.",
+          "title": "Cognition acquires Zellic, its second cyber acquisition in as many months",
+          "summary": "The maker of the AI coding agent Devin has acquired another startup as it builds out its cybersecurity offerings.",
           "links": [
             {
               "source": "TechCrunch",
-              "link": "https://techcrunch.com/2026/12/15/vanta-lays-off-%16-of-staff-ceo-says-company-got-more-sluggish-as-it-grew/"
+              "link": "https://techcrunch.com/2026/12/16/cognition-acquires-zellic-its-second-cyber-acquisition-in-as-many-months/"
             }
           ]
         },
         {
-          "title": "Meta brings Muse to India after forcing Instinct off WhatsApp",
-          "summary": "Muse app will be available only on iOS in India at launch",
+          "title": "Google will let schools switch off AI in Search after $1B FTC settlement",
+          "summary": "Google previously claimed that AI and Search were too deeply integrated to allow schools to disable AI features without losing access to Search.",
           "links": [
             {
               "source": "TechCrunch",
-              "link": "https://techcrunch.com/2026/12/15/meta-brings-muse-to-india-after-forcing-instinct-off-whatsapp/"
+              "link": "https://techcrunch.com/2026/12/16/google-will-let-schools-switch-off-ai-in-search-after-1b-ftc-settlement/"
             }
           ]
         },
         {
-          "title": "Three former Sequoia investors raise $335M to make 20 bets on Indian founders",
-          "summary": "The venture firm aims to back Indian founders with initial checks ranging from $5 million to $30 million.",
+          "title": "Fervo Energy gets $4.8B DOE loan to expand its geothermal power plant for Google",
+          "summary": "Geothermal startup Fervo Energy will get a $4.3 billion loan to complete a massive power plant it's building for Google. It could eventually grow to 1 GW of capacity.",
           "links": [
             {
               "source": "TechCrunch",
-              "link": "https://techcrunch.com/2026/12/15/three-former-sequoia-investors-raise-335m-to-make-20-bets-on-indian-founders/"
+              "link": "https://techcrunch.com/2026/12/16/fervo-energy-gets-4-8b-doe-loan-to-expand-its-geothermal-power-plant-for-google/"
             }
           ]
         },
         {
-          "title": "Cash cow? Halter’s smart collars now have it valued at $5.3B",
-          "summary": "Investors have fled agtech for years, but they're apparently still happy to bet on the cow.",
+          "title": "North Korean hackers stole a record $7.4B in cryptocurrency in 2026",
+          "summary": "That can fund a lot of nuclear weapons.",
           "links": [
             {
               "source": "TechCrunch",
-              "link": "https://techcrunch.com/2026/12/15/cash-cow-halters-smart-collars-now-have-it-valued-at-5-3b/"
+              "link": "https://techcrunch.com/2026/12/16/north-korean-hackers-stole-a-record-7-4-billion-in-cryptocurrency-in-2026/"
             }
           ]
         },
         {
-          "title": "Allstate finally admits massive tech outage was caused by AI-driven cyberattacks",
-          "summary": "The insurance giant says it's still investigating the scope and impact of the incident but insists that it doesn't expect a material financial impact.",
+          "title": "Ramp’s valuation nearly doubles in 6 months with $3B raise",
+          "summary": "Ramp is raising $3 billion at a $78 billion valuation, its third fundraise this year, to expand its financial operations platform and growing suite of AI tools.",
           "links": [
             {
               "source": "TechCrunch",
-              "link": "https://techcrunch.com/2026/12/15/allstate-finally-admits-massive-tech-outage-was-caused-by-ai-driven-cyberattacks/"
+              "link": "https://techcrunch.com/2026/12/16/ramps-valuation-nearly-doubles-in-six-months-with-3b-raise/"
             }
           ]
         },
         {
-          "title": "Goodfire, one of OpenAI’s safety auditors, raises $200M at $2.1B valuation",
-          "summary": "Goodfire, launched in 2024, was one of a handful just hired by OpenAI to help it better understand (and control) the powerful models that it creates.",
+          "title": "Amazon’s Echo Show 16, shipping now, doubles as an AI-powered family organizer",
+          "summary": "The $499.99 smart display combines shared calendars and tasks with conversational AI, smart home controls, and streaming entertainment.",
           "links": [
             {
               "source": "TechCrunch",
-              "link": "https://techcrunch.com/2026/12/15/goodfire-one-of-openais-safety-auditors-raises-200m-at-2-1b-valuation/"
+              "link": "https://techcrunch.com/2026/12/16/amazons-echo-show-16-shipping-now-doubles-as-an-ai-powered-family-organizer/"
             }
           ]
         },
         {
-          "title": "Nvidia is latest to challenge Jev with its first open weight decision model",
-          "summary": "While much of the world is still pondering the Nvidia CEO's fall from grace, its employees remain working away, shipping products, including its first decision model.",
+          "title": "Meta adds teen safety features, including 15-minute break reminders, after $18B settlement",
+          "summary": "Meta will also limit teens to two hours of usage across Instagram and Facebook starting next year.",
           "links": [
             {
               "source": "TechCrunch",
-              "link": "https://techcrunch.com/2026/12/15/nvidia-is-latest-to-challenge-jev-with-its-first-open-weight-decision-model/"
+              "link": "https://techcrunch.com/2026/12/16/meta-adds-teen-safety-features-including-15-minute-break-reminders-after-18b-settlement/"
             }
           ]
         },
         {
-          "title": "A new kind of cyberattack is targeting coding agents",
-          "summary": "The virus works by altering a target's configuration files, which are read every time an AI agent begins a session.",
+          "title": "Orange Collective has a new playbook for AI-native venture capital",
+          "summary": "Focused on proactive diligence, continuous AI-powered research, and early investments, the firm has now raised a new $56 million fund.",
           "links": [
             {
               "source": "TechCrunch",
-              "link": "https://techcrunch.com/2026/12/15/a-new-kind-of-cyberattack-is-targeting-coding-agents/"
+              "link": "https://techcrunch.com/2026/12/16/orange-collective-has-a-new-playbook-for-ai-native-venture-capital/"
             }
           ]
         }
@@ -176,6 +176,76 @@
       "name": "India",
       "stories": [
         {
+          "title": "Rapido Expands Its Food Delivery App Ownly To 8 New Cities",
+          "summary": "Ride-hailing unicorn Rapido has expanded its commission-free food delivery service, Ownly, to seven new cities beyond Bengaluru. Rapido’s Ownly is…",
+          "links": [
+            {
+              "source": "Inc42",
+              "link": "https://inc42.com/buzz/rapido-expands-its-food-delivery-app-ownly-to-8-new-cities/"
+            }
+          ]
+        },
+        {
+          "title": "2026: When Rapido Declared War On Swiggy & Zomato",
+          "summary": "Rapido is no stranger to a David-versus-Goliath battle. Having challenged India’s ride-hailing incumbents with its commission-led business model, the mobility…",
+          "links": [
+            {
+              "source": "Inc42",
+              "link": "https://inc42.com/features/2026-when-rapido-declared-war-on-swiggy-zomato/"
+            }
+          ]
+        },
+        {
+          "title": "[Update] InCred Shares End Debut Session 8.53% Above IPO Price On NSE",
+          "summary": "Update | December 16, 18:45 IST Shares of InCred Holdings, the parent of lending tech unicorn InCred Financial Services, recovered…",
+          "links": [
+            {
+              "source": "Inc42",
+              "link": "https://inc42.com/buzz/incred-holdings-shares-list-at-0-77-discount-on-bse/"
+            }
+          ]
+        },
+        {
+          "title": "Fibe IPO: TPG Pockets ₹210 Cr, Chiratae Fetches 10.1X Returns",
+          "summary": "TPG’s The Rise Fund III SF pocketed ₹209.7 Cr through the IPO of Fibe’s parent, Social Worth Technologies, earning 2X…",
+          "links": [
+            {
+              "source": "Inc42",
+              "link": "https://inc42.com/buzz/fibe-ipo-tpg-pockets-%e2%82%b9210-cr-chiratae-fetches-10-1x-returns/"
+            }
+          ]
+        },
+        {
+          "title": "VyomIC Bags $11.5 Mn To Manufacture Satellites",
+          "summary": "Bengaluru-based spacetech startup VyomIC has raised $11.5 Mn (about ₹106.5 Cr) in a funding round led by Zerodha’s Rainmatter. Existing…",
+          "links": [
+            {
+              "source": "Inc42",
+              "link": "https://inc42.com/buzz/vyomic-bags-11-5-mn-to-manufacture-satellites/"
+            }
+          ]
+        },
+        {
+          "title": "Quick Commerce’s 2027 Mantra: Not Just Quick Delivery, Quick Profit Too",
+          "summary": "Come 2027, India’s quick commerce boom is poised to enter its next phase as the race for scale gives way…",
+          "links": [
+            {
+              "source": "Inc42",
+              "link": "https://inc42.com/features/quick-commerces-2027-mantra-not-just-quick-delivery-quick-profit-too/"
+            }
+          ]
+        },
+        {
+          "title": "CoinDCX Elevates COO Mridul Gupta To CEO, Sumit Gupta Retains Board Role",
+          "summary": "CoinDCX has elevated COO and founding partner Mridul Gupta to CEO, replacing cofounder Sumit Gupta, who will remain a shareholder…",
+          "links": [
+            {
+              "source": "Inc42",
+              "link": "https://inc42.com/buzz/coindcx-elevates-coo-mridul-gupta-as-ceo-cofounder-sumit-gupta-steps-down/"
+            }
+          ]
+        },
+        {
           "title": "GenWorks Health Nets ₹65 Cr To Scale Healthcare Solutions Platform",
           "summary": "Bengaluru-based medtech distributor GenWorks Health has raised ₹65 Cr ($7.1 Mn) in a fresh equity funding round led by existing…",
           "links": [
@@ -184,85 +254,45 @@
               "link": "https://inc42.com/buzz/genworks-health-nets-%e2%82%b965-cr-to-scale-healthcare-solutions-platform/"
             }
           ]
-        },
-        {
-          "title": "Bima Sugam Goes Live, Commences Motor Insurance Transactions In Beta",
-          "summary": "IRDAI-backed digital insurance marketplace Bima Sugam has officially commenced operations, over two years after the IRDAI cleared its establishment. The…",
-          "links": [
-            {
-              "source": "Inc42",
-              "link": "https://inc42.com/buzz/bima-sugam-goes-live-commences-motor-insurance-transactions-in-beta/"
-            }
-          ]
-        },
-        {
-          "title": "Aktoria Robotics Raises $6 Mn To Scale Robot Data Collection",
-          "summary": "Robotics startup Aktoria Robotics has raised $6 Mn (₹55.2 Cr) in a seed funding round led by Accel, with participation…",
-          "links": [
-            {
-              "source": "Inc42",
-              "link": "https://inc42.com/buzz/aktoria-robotics-raises-6-mn-to-scale-robot-data-collection/"
-            }
-          ]
-        },
-        {
-          "title": "Deeptech Startup Dynolt Raises $5 Mn To Scale EV Charger Manufacturing",
-          "summary": "Bengaluru-based power electronics startup Dynolt has raised $5 Mn (about ₹46 Cr) in a Pre-Series A funding round led by…",
-          "links": [
-            {
-              "source": "Inc42",
-              "link": "https://inc42.com/buzz/deeptech-startup-dynolt-raises-5-mn-to-scale-ev-charger-manufacturing/"
-            }
-          ]
-        },
-        {
-          "title": "Probus Raises ₹65 Cr To Expand Beyond Insurance",
-          "summary": "Mumbai based insurtech company Probus has raised ₹65 Cr (about $7 Mn) from Singapore-based Pentara Capital to strengthen its technology…",
-          "links": [
-            {
-              "source": "Inc42",
-              "link": "https://inc42.com/buzz/probus-raises-%e2%82%b965-cr-to-expand-beyond-insurance/"
-            }
-          ]
-        },
-        {
-          "title": "How Leverage Edu Is Using AI To Overhaul The Talent Mobility Business",
-          "summary": "Imagine you’re 22, a commerce graduate from Jaipur, who wants to study data analytics abroad. You have a 7.8 CGPA,…",
-          "links": [
-            {
-              "source": "Inc42",
-              "link": "https://inc42.com/startups/how-leverage-edu-is-using-ai-to-overhaul-the-talent-mobility-business/"
-            }
-          ]
-        },
-        {
-          "title": "Ex-Peak XV MDs’ Mettle Capital Launches $335 Mn Maiden Fund",
-          "summary": "Mettle Capital, founded by former Peak XV Partners MDs Ashish Agrawal, Ishaan Mittal, and Tejeshwi Sharma, has launched its maiden…",
-          "links": [
-            {
-              "source": "Inc42",
-              "link": "https://inc42.com/buzz/ex-peak-xv-mds-mettle-capital-launches-335-mn-maiden-fund/"
-            }
-          ]
-        },
-        {
-          "title": "Meta Brings AI Agent Muse To India After Blocking Rivals On WhatsApp",
-          "summary": "More than three months after its US debut, Meta has launched its AI agent Muse in India, allowing users to…",
-          "links": [
-            {
-              "source": "Inc42",
-              "link": "https://inc42.com/buzz/meta-brings-ai-agent-muse-to-india-after-blocking-rivals-on-whatsapp/"
-            }
-          ]
         }
       ]
     }
   ],
   "date": "2026-12-16",
-  "generated_at": "2026-12-16T11:50:01.371979+00:00",
+  "generated_at": "2026-12-16T18:24:39.862565+00:00",
   "mode": "simple",
-  "story_count": 91,
+  "story_count": 100,
   "jobs": [
+    {
+      "title": "Staff Engineer AI Native Commerce",
+      "company": "Reign",
+      "location": "U.S.",
+      "tags": [
+        "marketing",
+        "ops",
+        "engineer",
+        "ecommerce"
+      ],
+      "link": "https://remoteOK.com/remote-jobs/remote-staff-engineer-ai-native-commerce-reign-1139015"
+    },
+    {
+      "title": "Talent Development Internship (Master's or PHD)",
+      "company": "J.S. Held LLC",
+      "location": "US Only",
+      "tags": [
+        "exec"
+      ],
+      "link": "https://remoteOK.com/remote-jobs/remote-talent-development-internship-masters-or-phd-j-s-held-llc-1139009"
+    },
+    {
+      "title": "Senior SDE - Customer Engineering | Automation Testing - Selenium  | Pre-sales & Post-sales |",
+      "company": "BrowserStack",
+      "location": "Asia",
+      "tags": [
+        "programming"
+      ],
+      "link": "https://remoteOK.com/remote-jobs/remote-senior-sde-customer-engineering-automation-testing-selenium-pre-sales-post-sales-browserstack-1139002"
+    },
     {
       "title": "Senior Reliability Engineer, DGX Cloud",
       "company": "NVIDIA",
@@ -325,39 +355,6 @@
         "programming"
       ],
       "link": "https://remoteOK.com/remote-jobs/remote-safety-engineer-backend-leaning-elevenlabs-1138972"
-    },
-    {
-      "title": "Splunk SOAR Engineer II",
-      "company": "UV Cyber",
-      "location": "US Only",
-      "tags": [
-        "devops"
-      ],
-      "link": "https://remoteOK.com/remote-jobs/remote-splunk-soar-engineer-ii-uv-cyber-1138965"
-    },
-    {
-      "title": "Accounting Specialist Philippines",
-      "company": "Cloudbeds",
-      "location": "Philippines",
-      "tags": [
-        "accounting",
-        "technical",
-        "customer support",
-        "dev"
-      ],
-      "link": "https://remoteOK.com/remote-jobs/remote-accounting-specialist-philippines-cloudbeds-1138964"
-    },
-    {
-      "title": "SMB Onboarding Coach",
-      "company": "Cloudbeds",
-      "location": "Indonesia",
-      "tags": [
-        "sys admin",
-        "customer support",
-        "dev",
-        "exec"
-      ],
-      "link": "https://remoteOK.com/remote-jobs/remote-smb-onboarding-coach-cloudbeds-1138962"
     }
   ]
 }

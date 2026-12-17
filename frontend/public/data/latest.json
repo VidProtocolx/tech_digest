@@ -56,26 +56,6 @@
           ]
         },
         {
-          "title": "How Deutsche Telekom turns conversation into connection",
-          "summary": "Discover how Deutsche Telekom uses OpenAI models and Codex to build real-time AI translation into phone calls, breaking language barriers and accelerating innovation.",
-          "links": [
-            {
-              "source": "OpenAI",
-              "link": "https://openai.com/business/customer-stories/deutsche-telekom-iaw"
-            }
-          ]
-        },
-        {
-          "title": "How Brex is testing Daybreak to speed up security reviews",
-          "summary": "Brex is testing Daybreak in application security. Its Head of Trust shares what engineers learned about prioritizing alerts during early reviews.",
-          "links": [
-            {
-              "source": "OpenAI",
-              "link": "https://openai.com/business/customer-stories/brex-daybreak-security-reviews"
-            }
-          ]
-        },
-        {
           "title": "Advancing frontier cyber defense with Gemini Titanium",
           "summary": "Gemini Titanium logo on a metallic blue background",
           "links": [
@@ -86,6 +66,16 @@
             {
               "source": "Google DeepMind",
               "link": "https://deepmind.google/blog/advancing-frontier-cyber-defense-with-gemini-titanium/"
+            }
+          ]
+        },
+        {
+          "title": "Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1",
+          "summary": "",
+          "links": [
+            {
+              "source": "Google DeepMind",
+              "link": "https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1/"
             }
           ]
         }
@@ -180,6 +170,26 @@
       "name": "India",
       "stories": [
         {
+          "title": "D2C Jewellery Brand Jewelbox Raises $3.9 Mn To Scale Store Network",
+          "summary": "D2C lab-grown diamond jewellery brand Jewelbox has raised $3.9 Mn (about ₹35 Cr ) in a Series A funding round…",
+          "links": [
+            {
+              "source": "Inc42",
+              "link": "https://inc42.com/buzz/d2c-jewellery-brand-jewelbox-raises-3-9-mn-to-scale-store-network/"
+            }
+          ]
+        },
+        {
+          "title": "Fibe Parent Social Worth Technologies Lists At 2.18% Discount On BSE",
+          "summary": "Social Worth Technologies, the parent of lending tech company Fibe, made a muted stock market debut today, listing at ₹175.10…",
+          "links": [
+            {
+              "source": "Inc42",
+              "link": "https://inc42.com/buzz/fibe-parent-social-worth-technologies-lists-at-2-18-discount-on-bse/"
+            }
+          ]
+        },
+        {
           "title": "Rapido’s Foodtech War, EV Market’s Next Frontier & More",
           "summary": "Rapido’s 2026: Food, Fee & Fight Rapido spent most of 2026 challenging Swiggy and Zomato with its zero-commission food delivery…",
           "links": [
@@ -238,35 +248,33 @@
               "link": "https://inc42.com/features/2026-when-rapido-declared-war-on-swiggy-zomato/"
             }
           ]
-        },
-        {
-          "title": "[Update] InCred Shares End Debut Session 8.53% Above IPO Price On NSE",
-          "summary": "Update | December 16, 18:45 IST Shares of InCred Holdings, the parent of lending tech unicorn InCred Financial Services, recovered…",
-          "links": [
-            {
-              "source": "Inc42",
-              "link": "https://inc42.com/buzz/incred-holdings-shares-list-at-0-77-discount-on-bse/"
-            }
-          ]
-        },
-        {
-          "title": "Fibe IPO: TPG Pockets ₹210 Cr, Chiratae Fetches 10.1X Returns",
-          "summary": "TPG’s The Rise Fund III SF pocketed ₹209.7 Cr through the IPO of Fibe’s parent, Social Worth Technologies, earning 2X…",
-          "links": [
-            {
-              "source": "Inc42",
-              "link": "https://inc42.com/buzz/fibe-ipo-tpg-pockets-%e2%82%b9210-cr-chiratae-fetches-10-1x-returns/"
-            }
-          ]
         }
       ]
     }
   ],
   "date": "2026-12-17",
-  "generated_at": "2026-12-17T05:03:03.665547+00:00",
+  "generated_at": "2026-12-17T06:16:33.434142+00:00",
   "mode": "simple",
-  "story_count": 86,
+  "story_count": 83,
   "jobs": [
+    {
+      "title": "HealthShare Engineer (Remote Opportunity)",
+      "company": "VetsEZ",
+      "location": "US Only",
+      "tags": [
+        "devops"
+      ],
+      "link": "https://remoteOK.com/remote-jobs/remote-healthshare-engineer-remote-opportunity-vetsez-1139034"
+    },
+    {
+      "title": "Sr. Director, Sales - Retail Analytics",
+      "company": "NielsenIQ",
+      "location": "US Only",
+      "tags": [
+        "product"
+      ],
+      "link": "https://remoteOK.com/remote-jobs/remote-sr-director-sales-retail-analytics-nielseniq-1139033"
+    },
     {
       "title": "Senior Sales Engineer - Atlanta, GA",
       "company": "Saviynt",
@@ -341,24 +349,6 @@
         "programming"
       ],
       "link": "https://remoteOK.com/remote-jobs/remote-lead-engineer-customer-engineering-automation-testing-selenium-pre-sales-post-sales-browserstack-1138989"
-    },
-    {
-      "title": "Leadership Development & Culture Lead",
-      "company": "NielsenIQ",
-      "location": "US Only",
-      "tags": [
-        "product"
-      ],
-      "link": "https://remoteOK.com/remote-jobs/remote-leadership-development-culture-lead-nielseniq-1138984"
-    },
-    {
-      "title": "Staff Product Designer, AI Agents",
-      "company": "Oscilar",
-      "location": "Latin America",
-      "tags": [
-        "product"
-      ],
-      "link": "https://remoteOK.com/remote-jobs/remote-staff-product-designer-ai-agents-oscilar-1138976"
     }
   ]
 }

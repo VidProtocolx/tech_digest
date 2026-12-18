@@ -6,76 +6,82 @@
       "name": "AI",
       "stories": [
         {
-          "title": "The Download: The internet’s bot takeover and introducing AI @ Work",
-          "summary": "This is today’s edition of The Download, our weekday newsletter that provides a daily dose of what’s going on in the world of technology. Bots have taken over the internet. The data confirms it. The internet has never be",
+          "title": "Longevity seekers are usually the bad guys. One couple wants to flip the script.",
+          "summary": "Poor Demi Moore. Or, rather, her middle-aged character in The Substance, who went to desperate, gruesome lengths to recapture the beauty and vitality of her youth. The lead characters of Death Becomes Her met an equally ",
           "links": [
             {
               "source": "MIT Technology Review",
-              "link": "https://www.technologyreview.com/2026/12/16/1148243/the-download-internet-bot-takeover-ai-at-work/"
+              "link": "https://www.technologyreview.com/2026/12/17/1153912/longevity-seekers-bad-guys-flip-the-script/"
             }
           ]
         },
         {
-          "title": "Bots have taken over the internet. The data confirms it",
-          "summary": "The internet has never been busier, but at the same time it feels awfully lonely out there. That might be because bots now outnumber humans for the first time. That’s the headline finding from the latest yearly review pu",
+          "title": "The Download: AI’s year in 10 charts and China’s grip on rare earths",
+          "summary": "This is today’s edition of The Download, our weekday newsletter that provides a daily dose of what’s going on in the world of technology. These 10 charts show what changed in AI in 2026 It’s been a crazy year for AI. The",
           "links": [
             {
               "source": "MIT Technology Review",
-              "link": "https://www.technologyreview.com/2026/12/16/1153039/bots-have-taken-over-the-internet-the-data-confirms-it/"
+              "link": "https://www.technologyreview.com/2026/12/17/1153824/the-download-ai-2026-charts-china-rare-earths/"
             }
           ]
         },
         {
-          "title": "Modernizing enterprise infrastructure for AI",
-          "summary": "For 15 years, cloud-first was the prevailing approach for enterprise IT. The presumption was that new workloads belonged in the cloud, unless there was a compelling exception. But today, IT leaders are reassessing that s",
+          "title": "Why is the world so worried about China’s control of rare earths?",
+          "summary": "Leaders from the world’s largest economies met this week at the G20 summit, where they discussed huge topics like the war in Ukraine and how to govern artificial intelligence. Also on the agenda? Dysprosium. That’s right",
           "links": [
             {
               "source": "MIT Technology Review",
-              "link": "https://www.technologyreview.com/2026/12/16/1148691/modernizing-enterprise-infrastructure-for-ai/"
+              "link": "https://www.technologyreview.com/2026/12/17/1153529/rare-earth-metals-china/"
             }
           ]
         },
         {
-          "title": "Making data security an advantage in the AI era",
-          "summary": "From accelerating analytics to training more capable models, artificial intelligence promises to help enterprises extract new value from their data. But as organizations look to expand their use of AI alongside looming p",
+          "title": "These 10 charts show what changed in AI in 2026",
+          "summary": "It’s been a crazy year for AI. The technology is being used to launch massive cyberattacks around the world, solve some of the hardest problems in mathematics, and even improve itself. At the same time, the AI boom conti",
           "links": [
             {
               "source": "MIT Technology Review",
-              "link": "https://www.technologyreview.com/2026/12/16/1148156/making-data-security-an-advantage-in-the-ai-era/"
+              "link": "https://www.technologyreview.com/2026/12/17/1153367/charts-ai-2026/"
             }
           ]
         },
         {
-          "title": "Introducing AI @ Work",
-          "summary": "For more than 125 years, we’ve been writing about the ways technology is changing the world. In recent years that has meant we have concentrated much of our attention on AI. Our journalism has dug into how the technology",
+          "title": "Global post-election report",
+          "summary": "OpenAI reviews how ChatGPT helped voters find reliable information in 2026. The report covers efforts to curb AI misuse and protect election systems.",
           "links": [
             {
-              "source": "MIT Technology Review",
-              "link": "https://www.technologyreview.com/2026/12/16/1153290/introducing-ai-work/"
+              "source": "OpenAI",
+              "link": "https://openai.com/index/global-post-election-report"
             }
           ]
         },
         {
-          "title": "Advancing frontier cyber defense with Gemini Titanium",
-          "summary": "Gemini Titanium logo on a metallic blue background",
+          "title": "PerfectTed is making AI everyone’s advantage",
+          "summary": "Discover how PerfectTed uses ChatGPT, Codex and the OpenAI API to unlock creativity, automate workflows and empower its team to scale a global matcha brand.",
+          "links": [
+            {
+              "source": "OpenAI",
+              "link": "https://openai.com/business/customer-stories/perfectted"
+            }
+          ]
+        },
+        {
+          "title": "Introducing EmbeddingGemma for Biomedicine",
+          "summary": "EmbeddingGemma for Biomedicine",
           "links": [
             {
               "source": "Google AI",
-              "link": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/"
-            },
-            {
-              "source": "Google DeepMind",
-              "link": "https://deepmind.google/blog/advancing-frontier-cyber-defense-with-gemini-titanium/"
+              "link": "https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed/"
             }
           ]
         },
         {
-          "title": "Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1",
-          "summary": "",
+          "title": "Try the new Google Finance app on iOS for real-time market data and instant insights.",
+          "summary": "The new Google Finance app is now on iOS. Track portfolios with real-time data and get instant AI insights. Download the app today.",
           "links": [
             {
-              "source": "Google DeepMind",
-              "link": "https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1/"
+              "source": "Google AI",
+              "link": "https://blog.google/products-and-platforms/products/search/google-finance-ios-app/"
             }
           ]
         }
@@ -85,82 +91,82 @@
       "name": "Tech & Startups",
       "stories": [
         {
-          "title": "How Higgsfield built a fast-growing business around AI video",
-          "summary": "Higgsfield’s co-founder explains what’s fueling the AI video startup’s rapid growth and how it aims to stay ahead of competitors.",
+          "title": "Thinking Machines launches its real-time AI model in limited preview, about seven months after first showing it",
+          "summary": "After a bumpy year, Murati's Thinking Machines delivered a small but real win -- the real-time AI model it said was coming.",
           "links": [
             {
               "source": "TechCrunch",
-              "link": "https://techcrunch.com/2026/12/16/how-higgsfield-built-a-fast-growing-business-around-ai-video/"
+              "link": "https://techcrunch.com/2026/12/17/thinking-machines-launches-its-real-time-ai-model-in-limited-preview-about-seven-months-after-first-showing-it/"
             }
           ]
         },
         {
-          "title": "Apple’s Vision Pro “feels like a dead product” to its own retail staff",
-          "summary": "Only 3 of Apple's 269 stores still bother stocking the Vision Pro.",
+          "title": "India’s deep tech ambitions collide with its VCs’ risk appetite",
+          "summary": "Copperhead's fundraising struggles come as the number of Indian deep tech startups securing their first investment fell 53% in 2026.",
           "links": [
             {
               "source": "TechCrunch",
-              "link": "https://techcrunch.com/2026/12/16/apples-vision-pro-feels-like-a-dead-product-to-its-own-retail-staff/"
+              "link": "https://techcrunch.com/2026/12/17/indias-deep-tech-ambitions-collide-with-its-vcs-risk-appetite/"
             }
           ]
         },
         {
-          "title": "Meta’s Muse can now make images and videos, so brace for holiday AI slop",
-          "summary": "Users of Meta's Muse agent can now generate images and video and share them across the social media's giants various apps.",
+          "title": "Tesla Cybercab crash in Texas comes amid robotaxi expansion",
+          "summary": "The single-vehicle crash, which did not result in any injuries, occurred in a recently expanded service area.",
           "links": [
             {
               "source": "TechCrunch",
-              "link": "https://techcrunch.com/2026/12/16/metas-muse-can-now-make-images-and-videos-so-brace-for-holiday-ai-slop/"
+              "link": "https://techcrunch.com/2026/12/17/tesla-cybercab-crash-in-texas-comes-amid-robotaxi-expansion/"
             }
           ]
         },
         {
-          "title": "Former AI researchers allege OpenAI and Anthropic bent safety standards to stay competitive",
-          "summary": "Sworn statements from former OpenAI and Anthropic researchers raise questions about whether commercial pressures, employee financial incentives, and fierce competition undermine the companies’ ability to police their own",
+          "title": "Grok offered suicide advice to a man who gambled away his savings, lawsuit says",
+          "summary": "The chatbot allegedly encouraged a twenty-seven-year-old father of two to gamble every day and then let him easily bypass suicide discussion guardrails, claims a wrongful deal lawsuit.",
           "links": [
             {
               "source": "TechCrunch",
-              "link": "https://techcrunch.com/2026/12/16/former-ai-researchers-allege-openai-and-anthropic-bent-safety-standards-to-stay-competitive/"
+              "link": "https://techcrunch.com/2026/12/17/grok-offered-suicide-advice-to-a-man-who-gambled-away-his-savings-lawsuit-says/"
             }
           ]
         },
         {
-          "title": "Fintech VC Ribbit Capital eyes $1.5B across 3 new funds",
-          "summary": "Ribbit Capital has three new investment vehicles, each with a $500 million fundraising target.",
+          "title": "VW spinoff Scout Motors will build an off-road Audi for the US market",
+          "summary": "The announcement Thursday marks a new role for Scout Motors as a contract manufacturer.",
           "links": [
             {
               "source": "TechCrunch",
-              "link": "https://techcrunch.com/2026/12/16/fintech-vc-ribbit-capital-eyes-1-5b-across-three-new-funds/"
+              "link": "https://techcrunch.com/2026/12/17/vw-spinoff-scout-motors-will-build-an-off-road-audi-for-the-us-market/"
             }
           ]
         },
         {
-          "title": "Tesla kicks off regulatory push to bring robotaxi service to California",
-          "summary": "Tesla has applied for a driverless testing permit, the second step in a lengthy regulatory process to launch a commercial robotaxi service in the state.",
+          "title": "Mercor acknowledges customers paused projects after security incident",
+          "summary": "The Mercor CEO addressed allegations over the startup's China business after an anonymous account claiming to work for a competitor retracted its claims.",
           "links": [
             {
               "source": "TechCrunch",
-              "link": "https://techcrunch.com/2026/12/16/tesla-kicks-off-regulatory-push-to-bring-robotaxi-service-to-california/"
+              "link": "https://techcrunch.com/2026/12/17/mercor-acknowledges-customers-paused-projects-after-security-incident/"
             }
           ]
         },
         {
-          "title": "Google launches Titanium, its first dedicated frontier cyber model",
-          "summary": "Google's first dedicated frontier cyber model boasts significant powers and was used to help researchers uncover zero-day vulnerabilities in critical systems, the company says.",
+          "title": "Lutnick stands by embattled Nvidia CEO Jensen Huang",
+          "summary": "\"You realize how crazy this is,\" one Senator told Commerce Secretary Howard Lutnick, after Lutnick said that he knows of no way in which Nvidia Jensen Huang put national security at risk.",
           "links": [
             {
               "source": "TechCrunch",
-              "link": "https://techcrunch.com/2026/12/16/google-launches-titanium-its-first-dedicated-frontier-cyber-model/"
+              "link": "https://techcrunch.com/2026/12/17/lutnick-stands-by-embattled-nvidia-ceo-jensen-huang/"
             }
           ]
         },
         {
-          "title": "Moonshots, money, and the minds behind Silicon Valley’s biggest bets: StrictlyVC at Google X",
-          "summary": "Find out which two Silicon Valley stars will be headlining our StrictlyVC event in Mountain View on February 4, 2027.",
+          "title": "Lutnick says he will require tech to ‘brick’ chips and GPUs smuggled into China",
+          "summary": "Lutnick wants to require chip makers to add software to export-controlled chips that would make the chips unusable if they wound up in banned locations.",
           "links": [
             {
               "source": "TechCrunch",
-              "link": "https://techcrunch.com/2026/12/16/moonshots-money-and-the-minds-behind-silicon-valleys-biggest-bets-strictlyvc-at-google-x/"
+              "link": "https://techcrunch.com/2026/12/17/lutnick-says-he-will-require-tech-to-brick-chips-and-gpus-smuggled-into-china/"
             }
           ]
         }
@@ -170,93 +176,129 @@
       "name": "India",
       "stories": [
         {
-          "title": "D2C Jewellery Brand Jewelbox Raises $3.9 Mn To Scale Store Network",
-          "summary": "D2C lab-grown diamond jewellery brand Jewelbox has raised $3.9 Mn (about ₹35 Cr ) in a Series A funding round…",
+          "title": "Sugar.fit Raises $17 Mn From Bertelsmann To Expand Diabetes, Obesity Care",
+          "summary": "Bengaluru-based healthtech startup Sugar.fit has raised $17 Mn (about ₹156.8 Cr) in a Series B funding round led by Bertelsmann…",
           "links": [
             {
               "source": "Inc42",
-              "link": "https://inc42.com/buzz/d2c-jewellery-brand-jewelbox-raises-3-9-mn-to-scale-store-network/"
+              "link": "https://inc42.com/buzz/sugar-fit-raises-17-mn-from-bertelsmann-to-expand-diabetes-obesity-care/"
             }
           ]
         },
         {
-          "title": "Fibe Parent Social Worth Technologies Lists At 2.18% Discount On BSE",
-          "summary": "Social Worth Technologies, the parent of lending tech company Fibe, made a muted stock market debut today, listing at ₹175.10…",
+          "title": "Atomberg Lists At 31% Premium Over IPO Price on NSE",
+          "summary": "Consumer appliances maker Atomberg Technologies made a blockbuster stock market debut today, listing at ₹166.00 per share on the NSE,…",
           "links": [
             {
               "source": "Inc42",
-              "link": "https://inc42.com/buzz/fibe-parent-social-worth-technologies-lists-at-2-18-discount-on-bse/"
+              "link": "https://inc42.com/buzz/atomberg-lists-at-31-premium-over-ipo-price-on-nse/"
             }
           ]
         },
         {
-          "title": "Rapido’s Foodtech War, EV Market’s Next Frontier & More",
-          "summary": "Rapido’s 2026: Food, Fee & Fight Rapido spent most of 2026 challenging Swiggy and Zomato with its zero-commission food delivery…",
+          "title": "OYO Parent PRISM Makes Stock Market Debut At 3.85% Premium To IPO Price",
+          "summary": "OYO parent PRISM made a modest stock market debut today, with its shares listing at ₹13.50 apiece on the BSE…",
           "links": [
             {
               "source": "Inc42",
-              "link": "https://inc42.com/buzz/rapidos-foodtech-war-ev-markets-next-frontier-more/"
+              "link": "https://inc42.com/buzz/oyo-parent-prism-makes-stock-market-debut-at-3-85-premium-to-ipo-price/"
             }
           ]
         },
         {
-          "title": "Kwality Wall’s To Pick Up 63.7% Stake In Go Zero At ₹600 Cr Valuation",
-          "summary": "Ice cream maker Kwality Wall’s (India) Ltd (KWIL) has signed an agreement to acquire a 63.7% stake in homegrown dessert…",
+          "title": "Indian Gaming In 2027, ixigo Checks Into Yatra & More",
+          "summary": "The Great Indian Gaming Respawn It was a painful 2026 for the Indian gaming ecosystem. RMG died, funding tanked to…",
           "links": [
             {
               "source": "Inc42",
-              "link": "https://inc42.com/buzz/kwality-walls-to-pick-up-63-7-stake-in-go-zero-at-%e2%82%b9600-cr-valuation/"
+              "link": "https://inc42.com/buzz/indian-gaming-in-2027-ixigo-checks-into-yatra-more/"
             }
           ]
         },
         {
-          "title": "Starlink Seeks Spectrum To Test India-Made Equipment: Report",
-          "summary": "Elon Musk-led satcom operator Starlink has reportedly asked the telecom department (DoT) for a two-year allocation of experimental spectrum to…",
+          "title": "Apple Partners Servify To Bring Self-Service Repair Option To India",
+          "summary": "Apple has partnered with device management platform Servify to expand its repair and service options in India. As part of…",
           "links": [
             {
               "source": "Inc42",
-              "link": "https://inc42.com/buzz/starlink-seeks-spectrum-to-test-india-made-equipment-report/"
+              "link": "https://inc42.com/buzz/apple-partners-servify-to-bring-self-service-repair-option-to-india/"
             }
           ]
         },
         {
-          "title": "Fibe Takes Its Unsecured Lending Bet To Dalal Street",
-          "summary": "Fibe began in 2015 as EarlySalary, offering credit to young salaried professionals. Today, the company founded by Akshay Mehrotra and…",
+          "title": "Music Labels Challenge OpenAI’s Use Of Copyrighted Material For Training",
+          "summary": "Multiple Indian music labels, including T Series, Warner Music India, Universal Music India and Sony Music Entertainment India, have reportedly…",
           "links": [
             {
               "source": "Inc42",
-              "link": "https://inc42.com/buzz/fibe-takes-its-unsecured-lending-bet-to-dalal-street/"
+              "link": "https://inc42.com/resources/music-labels-challenge-openais-use-of-copyrighted-material-for-training/"
             }
           ]
         },
         {
-          "title": "Rapido Expands Its Food Delivery App Ownly To 8 New Cities",
-          "summary": "Ride-hailing unicorn Rapido has expanded its commission-free food delivery service, Ownly, to seven new cities beyond Bengaluru. Rapido’s Ownly is…",
+          "title": "Inside Groww’s AI Plan: CTO Neeraj Singh On Building Within SEBI’s Lines",
+          "summary": "India’s investment tech platforms spent the last decade onboarding crores of first-time investors to open demat accounts. The next decade…",
           "links": [
             {
               "source": "Inc42",
-              "link": "https://inc42.com/buzz/rapido-expands-its-food-delivery-app-ownly-to-8-new-cities/"
+              "link": "https://inc42.com/features/inside-growws-ai-plan-cto-neeraj-singh-on-building-within-sebis-lines/"
             }
           ]
         },
         {
-          "title": "2026: When Rapido Declared War On Swiggy & Zomato",
-          "summary": "Rapido is no stranger to a David-versus-Goliath battle. Having challenged India’s ride-hailing incumbents with its commission-led business model, the mobility…",
+          "title": "Can Yatra Take ixigo The Extra Mile?",
+          "summary": "ixigo has built its business around helping travellers book trains, buses, and flights. It now wants to sell more hotel…",
           "links": [
             {
               "source": "Inc42",
-              "link": "https://inc42.com/features/2026-when-rapido-declared-war-on-swiggy-zomato/"
+              "link": "https://inc42.com/buzz/can-yatra-take-ixigo-the-extra-mile/"
             }
           ]
         }
       ]
     }
   ],
-  "date": "2026-12-17",
-  "generated_at": "2026-12-17T06:16:33.434142+00:00",
+  "date": "2026-12-18",
+  "generated_at": "2026-12-18T05:41:14.216683+00:00",
   "mode": "simple",
-  "story_count": 83,
+  "story_count": 91,
   "jobs": [
+    {
+      "title": "Senior Software Engineer (UI/UX)",
+      "company": "FinStrat Management",
+      "location": "Asia",
+      "tags": [
+        "design"
+      ],
+      "link": "https://remoteOK.com/remote-jobs/remote-senior-software-engineer-ui-ux-finstrat-management-1139082"
+    },
+    {
+      "title": "Senior Frontend Engineer (React",
+      "company": "FinStrat Management",
+      "location": "Latin America",
+      "tags": [
+        "programming"
+      ],
+      "link": "https://remoteOK.com/remote-jobs/remote-senior-frontend-engineer-react-finstrat-management-1139081"
+    },
+    {
+      "title": "Principal Technical Support Engineer",
+      "company": "Red Hat",
+      "location": "Asia",
+      "tags": [
+        "customer support"
+      ],
+      "link": "https://remoteOK.com/remote-jobs/remote-principal-technical-support-engineer-red-hat-1139062"
+    },
+    {
+      "title": "Senior Business Development Manager - DSX",
+      "company": "NVIDIA",
+      "location": "US Only",
+      "tags": [
+        "sales"
+      ],
+      "link": "https://remoteOK.com/remote-jobs/remote-senior-business-development-manager-dsx-nvidia-1139061"
+    },
     {
       "title": "HealthShare Engineer (Remote Opportunity)",
       "company": "VetsEZ",
@@ -313,42 +355,6 @@
         "exec"
       ],
       "link": "https://remoteOK.com/remote-jobs/remote-talent-development-internship-masters-or-phd-j-s-held-llc-1139009"
-    },
-    {
-      "title": "Senior SDE - Customer Engineering | Automation Testing - Selenium  | Pre-sales & Post-sales |",
-      "company": "BrowserStack",
-      "location": "Asia",
-      "tags": [
-        "programming"
-      ],
-      "link": "https://remoteOK.com/remote-jobs/remote-senior-sde-customer-engineering-automation-testing-selenium-pre-sales-post-sales-browserstack-1139002"
-    },
-    {
-      "title": "Senior Reliability Engineer, DGX Cloud",
-      "company": "NVIDIA",
-      "location": "US Only",
-      "tags": [
-        "programming"
-      ],
-      "link": "https://remoteOK.com/remote-jobs/remote-senior-reliability-engineer-dgx-cloud-nvidia-1138991"
-    },
-    {
-      "title": "Senior Forward Deployed Engineer, Post-Training",
-      "company": "NVIDIA",
-      "location": "UK Only",
-      "tags": [
-        "programming"
-      ],
-      "link": "https://remoteOK.com/remote-jobs/remote-senior-forward-deployed-engineer-post-training-nvidia-1138990"
-    },
-    {
-      "title": "Lead Engineer - Customer Engineering | Automation Testing - Selenium  | Pre-sales & Post-sales",
-      "company": "BrowserStack",
-      "location": "Asia",
-      "tags": [
-        "programming"
-      ],
-      "link": "https://remoteOK.com/remote-jobs/remote-lead-engineer-customer-engineering-automation-testing-selenium-pre-sales-post-sales-browserstack-1138989"
     }
   ]
 }

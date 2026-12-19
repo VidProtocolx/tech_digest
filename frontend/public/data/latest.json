@@ -6,82 +6,82 @@
       "name": "AI",
       "stories": [
         {
-          "title": "Longevity seekers are usually the bad guys. One couple wants to flip the script.",
-          "summary": "Poor Demi Moore. Or, rather, her middle-aged character in The Substance, who went to desperate, gruesome lengths to recapture the beauty and vitality of her youth. The lead characters of Death Becomes Her met an equally ",
+          "title": "The Download: Changing Hollywood’s longevity narrative",
+          "summary": "This is today’s edition of The Download, our weekday newsletter that provides a daily dose of what’s going on in the world of technology. Longevity seekers are usually the bad guys. One couple wants to flip the script. P",
           "links": [
             {
               "source": "MIT Technology Review",
-              "link": "https://www.technologyreview.com/2026/12/17/1153912/longevity-seekers-bad-guys-flip-the-script/"
+              "link": "https://www.technologyreview.com/2026/12/18/1154095/the-download-longevity-image-anthropic-claude-biology/"
             }
           ]
         },
         {
-          "title": "The Download: AI’s year in 10 charts and China’s grip on rare earths",
-          "summary": "This is today’s edition of The Download, our weekday newsletter that provides a daily dose of what’s going on in the world of technology. These 10 charts show what changed in AI in 2026 It’s been a crazy year for AI. The",
+          "title": "Why people aren’t always on board with longevity research",
+          "summary": "Picture the scene: A woman becomes acutely aware of the toll that aging is taking on her body. She’s losing work because of it. She wants to find a way to slow or potentially reverse some of the physical effects. Can you",
           "links": [
             {
               "source": "MIT Technology Review",
-              "link": "https://www.technologyreview.com/2026/12/17/1153824/the-download-ai-2026-charts-china-rare-earths/"
+              "link": "https://www.technologyreview.com/2026/12/18/1153942/why-people-arent-always-onboard-with-longevity-research/"
             }
           ]
         },
         {
-          "title": "Why is the world so worried about China’s control of rare earths?",
-          "summary": "Leaders from the world’s largest economies met this week at the G20 summit, where they discussed huge topics like the war in Ukraine and how to govern artificial intelligence. Also on the agenda? Dysprosium. That’s right",
+          "title": "The shocking methane math of the data center boom",
+          "summary": "In the race to secure AI computing power, some of the biggest tech companies are counting on a type of gas engine that could substantially boost emissions of methane, a powerful greenhouse gas. Developers of large data c",
           "links": [
             {
               "source": "MIT Technology Review",
-              "link": "https://www.technologyreview.com/2026/12/17/1153529/rare-earth-metals-china/"
+              "link": "https://www.technologyreview.com/2026/12/18/1154010/the-shocking-methane-math-of-the-data-center-development-boom/"
             }
           ]
         },
         {
-          "title": "These 10 charts show what changed in AI in 2026",
-          "summary": "It’s been a crazy year for AI. The technology is being used to launch massive cyberattacks around the world, solve some of the hardest problems in mathematics, and even improve itself. At the same time, the AI boom conti",
-          "links": [
-            {
-              "source": "MIT Technology Review",
-              "link": "https://www.technologyreview.com/2026/12/17/1153367/charts-ai-2026/"
-            }
-          ]
-        },
-        {
-          "title": "Global post-election report",
-          "summary": "OpenAI reviews how ChatGPT helped voters find reliable information in 2026. The report covers efforts to curb AI misuse and protect election systems.",
+          "title": "Staying in the loop: Measuring human oversight of agent-mediated AI research",
+          "summary": "OpenAI measures human oversight in AI research, tracking the decisions Codex makes when designing experiments and how often researchers can identify them.",
           "links": [
             {
               "source": "OpenAI",
-              "link": "https://openai.com/index/global-post-election-report"
+              "link": "https://openai.com/index/human-oversight-of-ai-research"
             }
           ]
         },
         {
-          "title": "PerfectTed is making AI everyone’s advantage",
-          "summary": "Discover how PerfectTed uses ChatGPT, Codex and the OpenAI API to unlock creativity, automate workflows and empower its team to scale a global matcha brand.",
+          "title": "How we built Intelligent UI in ChatGPT",
+          "summary": "Learn how OpenAI built Intelligent UI in ChatGPT using a new response format, server-side compiler, client runtime, and platform-native renderers.",
           "links": [
             {
               "source": "OpenAI",
-              "link": "https://openai.com/business/customer-stories/perfectted"
+              "link": "https://openai.com/index/how-we-built-intelligent-ui"
             }
           ]
         },
         {
-          "title": "Introducing EmbeddingGemma for Biomedicine",
-          "summary": "EmbeddingGemma for Biomedicine",
+          "title": "How a small wealth firm puts ChatGPT, Codex, and dots to work",
+          "summary": "Abundance Wealth Counselors leverages AI to automate paperwork, build custom tools, and catch issues before they become problems.",
           "links": [
             {
-              "source": "Google AI",
-              "link": "https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed/"
+              "source": "OpenAI",
+              "link": "https://openai.com/business/customer-stories/abundance-wealth-counselors"
             }
           ]
         },
         {
-          "title": "Try the new Google Finance app on iOS for real-time market data and instant insights.",
-          "summary": "The new Google Finance app is now on iOS. Track portfolios with real-time data and get instant AI insights. Download the app today.",
+          "title": "Qodo reviews code 1.5x as fast with 50% fewer tokens",
+          "summary": "GPT-5.6 speeds up reviews and cuts token use compared with GPT-5.5, while GPT-6 raises the share of bug findings users act on by 20%.",
           "links": [
             {
-              "source": "Google AI",
-              "link": "https://blog.google/products-and-platforms/products/search/google-finance-ios-app/"
+              "source": "OpenAI",
+              "link": "https://openai.com/business/customer-stories/qodo"
+            }
+          ]
+        },
+        {
+          "title": "Market beyond your means",
+          "summary": "Use ChatGPT for Marketing to turn customer research into campaign briefs, on-brand emails, ads, and videos with the new Marketing plugin.",
+          "links": [
+            {
+              "source": "OpenAI",
+              "link": "https://openai.com/index/market-beyond-your-means"
             }
           ]
         }
@@ -91,82 +91,82 @@
       "name": "Tech & Startups",
       "stories": [
         {
-          "title": "Thinking Machines launches its real-time AI model in limited preview, about seven months after first showing it",
-          "summary": "After a bumpy year, Murati's Thinking Machines delivered a small but real win -- the real-time AI model it said was coming.",
+          "title": "Cybersecurity leaders are not alright",
+          "summary": "A massive uptick in AI-driven cyberattacks has CISOs on notice, alarmed, and freaked out about their ability to defend against cybercriminal and government attackers. Some believe the worst is yet to come.",
           "links": [
             {
               "source": "TechCrunch",
-              "link": "https://techcrunch.com/2026/12/17/thinking-machines-launches-its-real-time-ai-model-in-limited-preview-about-seven-months-after-first-showing-it/"
+              "link": "https://techcrunch.com/2026/12/18/cybersecurity-leaders-are-not-alright/"
             }
           ]
         },
         {
-          "title": "India’s deep tech ambitions collide with its VCs’ risk appetite",
-          "summary": "Copperhead's fundraising struggles come as the number of Indian deep tech startups securing their first investment fell 53% in 2026.",
+          "title": "What Colossal didn’t say about its dire wolves",
+          "summary": "The dire wolf story is coming apart.",
           "links": [
             {
               "source": "TechCrunch",
-              "link": "https://techcrunch.com/2026/12/17/indias-deep-tech-ambitions-collide-with-its-vcs-risk-appetite/"
+              "link": "https://techcrunch.com/2026/12/18/what-colossal-didnt-say-about-its-dire-wolves/"
             }
           ]
         },
         {
-          "title": "Tesla Cybercab crash in Texas comes amid robotaxi expansion",
-          "summary": "The single-vehicle crash, which did not result in any injuries, occurred in a recently expanded service area.",
+          "title": "a16z star Martin Casado on why we shouldn’t fear an AI security apocalypse",
+          "summary": "Andreessen Horowitz's star AI investor Martin Casado says of all the things that bother him about AI (and he has his list), cybersecurity doesn't scare him.",
           "links": [
             {
               "source": "TechCrunch",
-              "link": "https://techcrunch.com/2026/12/17/tesla-cybercab-crash-in-texas-comes-amid-robotaxi-expansion/"
+              "link": "https://techcrunch.com/2026/12/18/a16z-star-martin-casado-on-why-we-shouldnt-fear-an-ai-security-apocalypse/"
             }
           ]
         },
         {
-          "title": "Grok offered suicide advice to a man who gambled away his savings, lawsuit says",
-          "summary": "The chatbot allegedly encouraged a twenty-seven-year-old father of two to gamble every day and then let him easily bypass suicide discussion guardrails, claims a wrongful deal lawsuit.",
+          "title": "Sequoia’s returns hold up, most of its peers do not, UC’s portfolio indicates",
+          "summary": "In venture, one great fund rarely guarantees the next, and breaking up with a manager is a lot harder than it sounds.",
           "links": [
             {
               "source": "TechCrunch",
-              "link": "https://techcrunch.com/2026/12/17/grok-offered-suicide-advice-to-a-man-who-gambled-away-his-savings-lawsuit-says/"
+              "link": "https://techcrunch.com/2026/12/18/sequoias-returns-hold-up-most-of-its-peers-do-not-ucs-portfolio-indicates/"
             }
           ]
         },
         {
-          "title": "VW spinoff Scout Motors will build an off-road Audi for the US market",
-          "summary": "The announcement Thursday marks a new role for Scout Motors as a contract manufacturer.",
+          "title": "EFF calls on Google to let everyone turn off AI in Search, launches an AI-removing extension",
+          "summary": "The digital rights group also introduced a free browser extension that removes AI-generated summaries from Google and Bing.",
           "links": [
             {
               "source": "TechCrunch",
-              "link": "https://techcrunch.com/2026/12/17/vw-spinoff-scout-motors-will-build-an-off-road-audi-for-the-us-market/"
+              "link": "https://techcrunch.com/2026/12/18/eff-calls-on-google-to-let-everyone-turn-off-ai-in-search-launches-an-ai-removing-extension/"
             }
           ]
         },
         {
-          "title": "Mercor acknowledges customers paused projects after security incident",
-          "summary": "The Mercor CEO addressed allegations over the startup's China business after an anonymous account claiming to work for a competitor retracted its claims.",
+          "title": "Anthropic wants to pace AI development. Wall Street is betting on acceleration.",
+          "summary": "Wall Street projects trillion-dollar revenues for Anthropic, even as the AI company, safety researchers, and lawmakers push for restrictions on the pace of development of increasingly powerful AI models.",
           "links": [
             {
               "source": "TechCrunch",
-              "link": "https://techcrunch.com/2026/12/17/mercor-acknowledges-customers-paused-projects-after-security-incident/"
+              "link": "https://techcrunch.com/2026/12/18/anthropic-wants-to-pace-ai-development-wall-street-is-betting-on-acceleration/"
             }
           ]
         },
         {
-          "title": "Lutnick stands by embattled Nvidia CEO Jensen Huang",
-          "summary": "\"You realize how crazy this is,\" one Senator told Commerce Secretary Howard Lutnick, after Lutnick said that he knows of no way in which Nvidia Jensen Huang put national security at risk.",
+          "title": "TechCrunch’s 2027 event calendar features Austin, Miami, NYC, and more along the road to Disrupt",
+          "summary": "In 2027, all roads will lead to Disrupt, as we gather founders, innovators, and investors across a wider range of cities than we have in years.",
           "links": [
             {
               "source": "TechCrunch",
-              "link": "https://techcrunch.com/2026/12/17/lutnick-stands-by-embattled-nvidia-ceo-jensen-huang/"
+              "link": "https://techcrunch.com/2026/12/18/techcrunchs-2027-event-calendar-features-austin-miami-nyc-and-more-along-the-road-to-disrupt/"
             }
           ]
         },
         {
-          "title": "Lutnick says he will require tech to ‘brick’ chips and GPUs smuggled into China",
-          "summary": "Lutnick wants to require chip makers to add software to export-controlled chips that would make the chips unusable if they wound up in banned locations.",
+          "title": "AdvancedMD takes healthcare software used by 65,000 providers offline over a ‘security concern’",
+          "summary": "The outage, now in its second day, has disrupted access to patient records, electronic prescribing, telehealth, scheduling, and billing.",
           "links": [
             {
               "source": "TechCrunch",
-              "link": "https://techcrunch.com/2026/12/17/lutnick-says-he-will-require-tech-to-brick-chips-and-gpus-smuggled-into-china/"
+              "link": "https://techcrunch.com/2026/12/18/advancedmd-takes-healthcare-software-used-by-65000-providers-offline-over-a-security-concern/"
             }
           ]
         }
@@ -176,185 +176,188 @@
       "name": "India",
       "stories": [
         {
-          "title": "Sugar.fit Raises $17 Mn From Bertelsmann To Expand Diabetes, Obesity Care",
-          "summary": "Bengaluru-based healthtech startup Sugar.fit has raised $17 Mn (about ₹156.8 Cr) in a Series B funding round led by Bertelsmann…",
+          "title": "From Skillmatics To Country Delight — Indian Startups Raised Over $253 Mn This Week",
+          "summary": "The world’s third largest startup ecosystem was brimming with activity in the third week of December. The week saw four…",
           "links": [
             {
               "source": "Inc42",
-              "link": "https://inc42.com/buzz/sugar-fit-raises-17-mn-from-bertelsmann-to-expand-diabetes-obesity-care/"
+              "link": "https://inc42.com/buzz/from-skillmatics-to-country-delight-indian-startups-raised-over-253-mn-this-week/"
             }
           ]
         },
         {
-          "title": "Atomberg Lists At 31% Premium Over IPO Price on NSE",
-          "summary": "Consumer appliances maker Atomberg Technologies made a blockbuster stock market debut today, listing at ₹166.00 per share on the NSE,…",
+          "title": "Semicon 2.0: MeitY Issues Guidelines For Chip Design Incentives",
+          "summary": "The IT ministry (MeitY) has issued guidelines for the design pillar of the second phase of the India Semiconductor Mission…",
           "links": [
             {
               "source": "Inc42",
-              "link": "https://inc42.com/buzz/atomberg-lists-at-31-premium-over-ipo-price-on-nse/"
+              "link": "https://inc42.com/buzz/semicon-2-0-meity-issues-guidelines-for-chip-design-incentives/"
             }
           ]
         },
         {
-          "title": "OYO Parent PRISM Makes Stock Market Debut At 3.85% Premium To IPO Price",
-          "summary": "OYO parent PRISM made a modest stock market debut today, with its shares listing at ₹13.50 apiece on the BSE…",
+          "title": "Keep Sensitive Data Away From Frontier LLMs: Ex-Infosys CEO Vishal Sikka",
+          "summary": "Former Infosys CEO and Hang Ten Systems founder Vishal Sikka has urged businesses and startups to opt for on-premise open-weight…",
           "links": [
             {
               "source": "Inc42",
-              "link": "https://inc42.com/buzz/oyo-parent-prism-makes-stock-market-debut-at-3-85-premium-to-ipo-price/"
+              "link": "https://inc42.com/buzz/keep-sensitive-data-away-from-frontier-llms-ex-infosys-ceo-vishal-sikka/"
             }
           ]
         },
         {
-          "title": "Indian Gaming In 2027, ixigo Checks Into Yatra & More",
-          "summary": "The Great Indian Gaming Respawn It was a painful 2026 for the Indian gaming ecosystem. RMG died, funding tanked to…",
+          "title": "Can Navi’s UPI Flywheel Keep Its Lending Engine Growing?",
+          "summary": "Sachin Bansal’s Navi filed its draft IPO papers with SEBI last week. That’s a headline we first saw in 2022. …",
           "links": [
             {
               "source": "Inc42",
-              "link": "https://inc42.com/buzz/indian-gaming-in-2027-ixigo-checks-into-yatra-more/"
+              "link": "https://inc42.com/buzz/can-navis-upi-flywheel-keep-its-lending-engine-growing/"
             }
           ]
         },
         {
-          "title": "Apple Partners Servify To Bring Self-Service Repair Option To India",
-          "summary": "Apple has partnered with device management platform Servify to expand its repair and service options in India. As part of…",
+          "title": "Meta Muse: Tech Giant Faces Govt Scrutiny Over WhatsApp AI Restrictions",
+          "summary": "Union IT and Electronics Minister Ashwini Vaishnaw has reportedly said the central government plans to approach Meta to discuss its…",
           "links": [
             {
               "source": "Inc42",
-              "link": "https://inc42.com/buzz/apple-partners-servify-to-bring-self-service-repair-option-to-india/"
+              "link": "https://inc42.com/buzz/meta-muse-meta-faces-govt-scrutiny-over-whatsapp-ai-restrictions/"
             }
           ]
         },
         {
-          "title": "Music Labels Challenge OpenAI’s Use Of Copyrighted Material For Training",
-          "summary": "Multiple Indian music labels, including T Series, Warner Music India, Universal Music India and Sony Music Entertainment India, have reportedly…",
+          "title": "How Will Indian Fintechs Make Money In 2027?",
+          "summary": "For much of the past decade, India’s fintech industry was preoccupied with scale. The race was to acquire more customers,…",
           "links": [
             {
               "source": "Inc42",
-              "link": "https://inc42.com/resources/music-labels-challenge-openais-use-of-copyrighted-material-for-training/"
+              "link": "https://inc42.com/features/how-will-indian-fintechs-make-money-in-2027/"
             }
           ]
         },
         {
-          "title": "Inside Groww’s AI Plan: CTO Neeraj Singh On Building Within SEBI’s Lines",
-          "summary": "India’s investment tech platforms spent the last decade onboarding crores of first-time investors to open demat accounts. The next decade…",
+          "title": "Paytm’s First Games Gets Interim Relief In ₹704 Cr GST Dispute",
+          "summary": "Paytm’s gaming joint venture First Games Technology has secured a stay from the Allahabad High Court on a GST demand…",
           "links": [
             {
               "source": "Inc42",
-              "link": "https://inc42.com/features/inside-growws-ai-plan-cto-neeraj-singh-on-building-within-sebis-lines/"
+              "link": "https://inc42.com/buzz/paytms-first-games-gets-interim-relief-in-%e2%82%b9704-cr-gst-dispute/"
             }
           ]
         },
         {
-          "title": "Can Yatra Take ixigo The Extra Mile?",
-          "summary": "ixigo has built its business around helping travellers book trains, buses, and flights. It now wants to sell more hotel…",
+          "title": "Exclusive: D2C Brand Tuco Kids In Talks To Raise $8 Mn From Sorin Investments, Existing Investors",
+          "summary": "D2C children’s personal care brand Tuco Kids is in talks to raise around $8 Mn (about ₹74 Cr) at a…",
           "links": [
             {
               "source": "Inc42",
-              "link": "https://inc42.com/buzz/can-yatra-take-ixigo-the-extra-mile/"
+              "link": "https://inc42.com/buzz/tuco-kids-in-talks-to-raise-8-mn-at-inr-600-cr-valuation-sorin-investments-joins-round/"
             }
           ]
         }
       ]
     }
   ],
-  "date": "2026-12-18",
-  "generated_at": "2026-12-18T05:41:14.216683+00:00",
+  "date": "2026-12-19",
+  "generated_at": "2026-12-19T05:31:17.580950+00:00",
   "mode": "simple",
   "story_count": 91,
   "jobs": [
     {
-      "title": "Senior Software Engineer (UI/UX)",
-      "company": "FinStrat Management",
-      "location": "Asia",
-      "tags": [
-        "design"
-      ],
-      "link": "https://remoteOK.com/remote-jobs/remote-senior-software-engineer-ui-ux-finstrat-management-1139082"
-    },
-    {
-      "title": "Senior Frontend Engineer (React",
-      "company": "FinStrat Management",
-      "location": "Latin America",
+      "title": "Senior Manager, AI-Enabled Operations",
+      "company": "Tilt",
+      "location": "US Only",
       "tags": [
         "programming"
       ],
-      "link": "https://remoteOK.com/remote-jobs/remote-senior-frontend-engineer-react-finstrat-management-1139081"
+      "link": "https://remoteOK.com/remote-jobs/remote-senior-manager-ai-enabled-operations-tilt-1139157"
     },
     {
-      "title": "Principal Technical Support Engineer",
-      "company": "Red Hat",
-      "location": "Asia",
+      "title": "Senior Backend Engineer (Python), AI Platform: AI Model Services",
+      "company": "GitLab",
+      "location": "EMEA",
       "tags": [
-        "customer support"
+        "programming"
       ],
-      "link": "https://remoteOK.com/remote-jobs/remote-principal-technical-support-engineer-red-hat-1139062"
+      "link": "https://remoteOK.com/remote-jobs/remote-senior-backend-engineer-python-ai-platform-ai-model-services-gitlab-1139129"
     },
     {
-      "title": "Senior Business Development Manager - DSX",
-      "company": "NVIDIA",
-      "location": "US Only",
+      "title": "Engineering Manager, Architecture Engineering",
+      "company": "GitLab",
+      "location": "UK Only",
       "tags": [
-        "sales"
+        "programming"
       ],
-      "link": "https://remoteOK.com/remote-jobs/remote-senior-business-development-manager-dsx-nvidia-1139061"
+      "link": "https://remoteOK.com/remote-jobs/remote-engineering-manager-architecture-engineering-gitlab-1139128"
     },
     {
-      "title": "HealthShare Engineer (Remote Opportunity)",
-      "company": "VetsEZ",
-      "location": "US Only",
+      "title": "Controller",
+      "company": "Kaizen",
+      "location": "New York",
       "tags": [
-        "devops"
+        "controller",
+        "design",
+        "sys admin",
+        "technical"
       ],
-      "link": "https://remoteOK.com/remote-jobs/remote-healthshare-engineer-remote-opportunity-vetsez-1139034"
+      "link": "https://remoteOK.com/remote-jobs/remote-controller-kaizen-1139119"
     },
     {
-      "title": "Sr. Director, Sales - Retail Analytics",
-      "company": "NielsenIQ",
+      "title": "Senior Software Engineer AI Enablement",
+      "company": "NinjaOne",
+      "location": "Remote",
+      "tags": [
+        "dev",
+        "design",
+        "customer support",
+        "exec"
+      ],
+      "link": "https://remoteOK.com/remote-jobs/remote-senior-software-engineer-ai-enablement-ninjaone-1139116"
+    },
+    {
+      "title": "Senior Product Manager - AI Services",
+      "company": "CDW",
       "location": "US Only",
       "tags": [
         "product"
       ],
-      "link": "https://remoteOK.com/remote-jobs/remote-sr-director-sales-retail-analytics-nielseniq-1139033"
+      "link": "https://remoteOK.com/remote-jobs/remote-senior-product-manager-ai-services-cdw-1139108"
     },
     {
-      "title": "Senior Sales Engineer - Atlanta, GA",
-      "company": "Saviynt",
+      "title": "OpenShift Sales Specialist",
+      "company": "Red Hat",
       "location": "US Only",
       "tags": [
-        "sales"
+        "devops"
       ],
-      "link": "https://remoteOK.com/remote-jobs/remote-senior-sales-engineer-atlanta-ga-saviynt-1139028"
+      "link": "https://remoteOK.com/remote-jobs/remote-openshift-sales-specialist-red-hat-1139103"
     },
     {
-      "title": "Senior Sales Engineer - Ohio",
-      "company": "Saviynt",
+      "title": "Strategic Accounts Manager 3",
+      "company": "Red Hat",
       "location": "US Only",
       "tags": [
-        "sales"
+        "devops"
       ],
-      "link": "https://remoteOK.com/remote-jobs/remote-senior-sales-engineer-ohio-saviynt-1139021"
+      "link": "https://remoteOK.com/remote-jobs/remote-strategic-accounts-manager-3-red-hat-1139102"
     },
     {
-      "title": "Staff Engineer AI Native Commerce",
-      "company": "Reign",
-      "location": "U.S.",
-      "tags": [
-        "marketing",
-        "ops",
-        "engineer",
-        "ecommerce"
-      ],
-      "link": "https://remoteOK.com/remote-jobs/remote-staff-engineer-ai-native-commerce-reign-1139015"
-    },
-    {
-      "title": "Talent Development Internship (Master's or PHD)",
-      "company": "J.S. Held LLC",
+      "title": "AI Business Architect -Global Performance Solutions",
+      "company": "Guidewire",
       "location": "US Only",
       "tags": [
-        "exec"
+        "programming"
       ],
-      "link": "https://remoteOK.com/remote-jobs/remote-talent-development-internship-masters-or-phd-j-s-held-llc-1139009"
+      "link": "https://remoteOK.com/remote-jobs/remote-ai-business-architect-global-performance-solutions-guidewire-1139100"
+    },
+    {
+      "title": "Senior Teamcenter Application Support Engineer",
+      "company": "Unisys",
+      "location": "US Only",
+      "tags": [
+        "programming"
+      ],
+      "link": "https://remoteOK.com/remote-jobs/remote-senior-teamcenter-application-support-engineer-unisys-1139098"
     }
   ]
 }

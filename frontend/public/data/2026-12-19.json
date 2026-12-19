@@ -1,0 +1,363 @@
+{
+  "overview": "",
+  "top_stories": [],
+  "sections": [
+    {
+      "name": "AI",
+      "stories": [
+        {
+          "title": "The Download: Changing Hollywood’s longevity narrative",
+          "summary": "This is today’s edition of The Download, our weekday newsletter that provides a daily dose of what’s going on in the world of technology. Longevity seekers are usually the bad guys. One couple wants to flip the script. P",
+          "links": [
+            {
+              "source": "MIT Technology Review",
+              "link": "https://www.technologyreview.com/2026/12/18/1154095/the-download-longevity-image-anthropic-claude-biology/"
+            }
+          ]
+        },
+        {
+          "title": "Why people aren’t always on board with longevity research",
+          "summary": "Picture the scene: A woman becomes acutely aware of the toll that aging is taking on her body. She’s losing work because of it. She wants to find a way to slow or potentially reverse some of the physical effects. Can you",
+          "links": [
+            {
+              "source": "MIT Technology Review",
+              "link": "https://www.technologyreview.com/2026/12/18/1153942/why-people-arent-always-onboard-with-longevity-research/"
+            }
+          ]
+        },
+        {
+          "title": "The shocking methane math of the data center boom",
+          "summary": "In the race to secure AI computing power, some of the biggest tech companies are counting on a type of gas engine that could substantially boost emissions of methane, a powerful greenhouse gas. Developers of large data c",
+          "links": [
+            {
+              "source": "MIT Technology Review",
+              "link": "https://www.technologyreview.com/2026/12/18/1154010/the-shocking-methane-math-of-the-data-center-development-boom/"
+            }
+          ]
+        },
+        {
+          "title": "Staying in the loop: Measuring human oversight of agent-mediated AI research",
+          "summary": "OpenAI measures human oversight in AI research, tracking the decisions Codex makes when designing experiments and how often researchers can identify them.",
+          "links": [
+            {
+              "source": "OpenAI",
+              "link": "https://openai.com/index/human-oversight-of-ai-research"
+            }
+          ]
+        },
+        {
+          "title": "How we built Intelligent UI in ChatGPT",
+          "summary": "Learn how OpenAI built Intelligent UI in ChatGPT using a new response format, server-side compiler, client runtime, and platform-native renderers.",
+          "links": [
+            {
+              "source": "OpenAI",
+              "link": "https://openai.com/index/how-we-built-intelligent-ui"
+            }
+          ]
+        },
+        {
+          "title": "How a small wealth firm puts ChatGPT, Codex, and dots to work",
+          "summary": "Abundance Wealth Counselors leverages AI to automate paperwork, build custom tools, and catch issues before they become problems.",
+          "links": [
+            {
+              "source": "OpenAI",
+              "link": "https://openai.com/business/customer-stories/abundance-wealth-counselors"
+            }
+          ]
+        },
+        {
+          "title": "Qodo reviews code 1.5x as fast with 50% fewer tokens",
+          "summary": "GPT-5.6 speeds up reviews and cuts token use compared with GPT-5.5, while GPT-6 raises the share of bug findings users act on by 20%.",
+          "links": [
+            {
+              "source": "OpenAI",
+              "link": "https://openai.com/business/customer-stories/qodo"
+            }
+          ]
+        },
+        {
+          "title": "Market beyond your means",
+          "summary": "Use ChatGPT for Marketing to turn customer research into campaign briefs, on-brand emails, ads, and videos with the new Marketing plugin.",
+          "links": [
+            {
+              "source": "OpenAI",
+              "link": "https://openai.com/index/market-beyond-your-means"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Tech & Startups",
+      "stories": [
+        {
+          "title": "Cybersecurity leaders are not alright",
+          "summary": "A massive uptick in AI-driven cyberattacks has CISOs on notice, alarmed, and freaked out about their ability to defend against cybercriminal and government attackers. Some believe the worst is yet to come.",
+          "links": [
+            {
+              "source": "TechCrunch",
+              "link": "https://techcrunch.com/2026/12/18/cybersecurity-leaders-are-not-alright/"
+            }
+          ]
+        },
+        {
+          "title": "What Colossal didn’t say about its dire wolves",
+          "summary": "The dire wolf story is coming apart.",
+          "links": [
+            {
+              "source": "TechCrunch",
+              "link": "https://techcrunch.com/2026/12/18/what-colossal-didnt-say-about-its-dire-wolves/"
+            }
+          ]
+        },
+        {
+          "title": "a16z star Martin Casado on why we shouldn’t fear an AI security apocalypse",
+          "summary": "Andreessen Horowitz's star AI investor Martin Casado says of all the things that bother him about AI (and he has his list), cybersecurity doesn't scare him.",
+          "links": [
+            {
+              "source": "TechCrunch",
+              "link": "https://techcrunch.com/2026/12/18/a16z-star-martin-casado-on-why-we-shouldnt-fear-an-ai-security-apocalypse/"
+            }
+          ]
+        },
+        {
+          "title": "Sequoia’s returns hold up, most of its peers do not, UC’s portfolio indicates",
+          "summary": "In venture, one great fund rarely guarantees the next, and breaking up with a manager is a lot harder than it sounds.",
+          "links": [
+            {
+              "source": "TechCrunch",
+              "link": "https://techcrunch.com/2026/12/18/sequoias-returns-hold-up-most-of-its-peers-do-not-ucs-portfolio-indicates/"
+            }
+          ]
+        },
+        {
+          "title": "EFF calls on Google to let everyone turn off AI in Search, launches an AI-removing extension",
+          "summary": "The digital rights group also introduced a free browser extension that removes AI-generated summaries from Google and Bing.",
+          "links": [
+            {
+              "source": "TechCrunch",
+              "link": "https://techcrunch.com/2026/12/18/eff-calls-on-google-to-let-everyone-turn-off-ai-in-search-launches-an-ai-removing-extension/"
+            }
+          ]
+        },
+        {
+          "title": "Anthropic wants to pace AI development. Wall Street is betting on acceleration.",
+          "summary": "Wall Street projects trillion-dollar revenues for Anthropic, even as the AI company, safety researchers, and lawmakers push for restrictions on the pace of development of increasingly powerful AI models.",
+          "links": [
+            {
+              "source": "TechCrunch",
+              "link": "https://techcrunch.com/2026/12/18/anthropic-wants-to-pace-ai-development-wall-street-is-betting-on-acceleration/"
+            }
+          ]
+        },
+        {
+          "title": "TechCrunch’s 2027 event calendar features Austin, Miami, NYC, and more along the road to Disrupt",
+          "summary": "In 2027, all roads will lead to Disrupt, as we gather founders, innovators, and investors across a wider range of cities than we have in years.",
+          "links": [
+            {
+              "source": "TechCrunch",
+              "link": "https://techcrunch.com/2026/12/18/techcrunchs-2027-event-calendar-features-austin-miami-nyc-and-more-along-the-road-to-disrupt/"
+            }
+          ]
+        },
+        {
+          "title": "AdvancedMD takes healthcare software used by 65,000 providers offline over a ‘security concern’",
+          "summary": "The outage, now in its second day, has disrupted access to patient records, electronic prescribing, telehealth, scheduling, and billing.",
+          "links": [
+            {
+              "source": "TechCrunch",
+              "link": "https://techcrunch.com/2026/12/18/advancedmd-takes-healthcare-software-used-by-65000-providers-offline-over-a-security-concern/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "India",
+      "stories": [
+        {
+          "title": "From Skillmatics To Country Delight — Indian Startups Raised Over $253 Mn This Week",
+          "summary": "The world’s third largest startup ecosystem was brimming with activity in the third week of December. The week saw four…",
+          "links": [
+            {
+              "source": "Inc42",
+              "link": "https://inc42.com/buzz/from-skillmatics-to-country-delight-indian-startups-raised-over-253-mn-this-week/"
+            }
+          ]
+        },
+        {
+          "title": "Semicon 2.0: MeitY Issues Guidelines For Chip Design Incentives",
+          "summary": "The IT ministry (MeitY) has issued guidelines for the design pillar of the second phase of the India Semiconductor Mission…",
+          "links": [
+            {
+              "source": "Inc42",
+              "link": "https://inc42.com/buzz/semicon-2-0-meity-issues-guidelines-for-chip-design-incentives/"
+            }
+          ]
+        },
+        {
+          "title": "Keep Sensitive Data Away From Frontier LLMs: Ex-Infosys CEO Vishal Sikka",
+          "summary": "Former Infosys CEO and Hang Ten Systems founder Vishal Sikka has urged businesses and startups to opt for on-premise open-weight…",
+          "links": [
+            {
+              "source": "Inc42",
+              "link": "https://inc42.com/buzz/keep-sensitive-data-away-from-frontier-llms-ex-infosys-ceo-vishal-sikka/"
+            }
+          ]
+        },
+        {
+          "title": "Can Navi’s UPI Flywheel Keep Its Lending Engine Growing?",
+          "summary": "Sachin Bansal’s Navi filed its draft IPO papers with SEBI last week. That’s a headline we first saw in 2022. …",
+          "links": [
+            {
+              "source": "Inc42",
+              "link": "https://inc42.com/buzz/can-navis-upi-flywheel-keep-its-lending-engine-growing/"
+            }
+          ]
+        },
+        {
+          "title": "Meta Muse: Tech Giant Faces Govt Scrutiny Over WhatsApp AI Restrictions",
+          "summary": "Union IT and Electronics Minister Ashwini Vaishnaw has reportedly said the central government plans to approach Meta to discuss its…",
+          "links": [
+            {
+              "source": "Inc42",
+              "link": "https://inc42.com/buzz/meta-muse-meta-faces-govt-scrutiny-over-whatsapp-ai-restrictions/"
+            }
+          ]
+        },
+        {
+          "title": "How Will Indian Fintechs Make Money In 2027?",
+          "summary": "For much of the past decade, India’s fintech industry was preoccupied with scale. The race was to acquire more customers,…",
+          "links": [
+            {
+              "source": "Inc42",
+              "link": "https://inc42.com/features/how-will-indian-fintechs-make-money-in-2027/"
+            }
+          ]
+        },
+        {
+          "title": "Paytm’s First Games Gets Interim Relief In ₹704 Cr GST Dispute",
+          "summary": "Paytm’s gaming joint venture First Games Technology has secured a stay from the Allahabad High Court on a GST demand…",
+          "links": [
+            {
+              "source": "Inc42",
+              "link": "https://inc42.com/buzz/paytms-first-games-gets-interim-relief-in-%e2%82%b9704-cr-gst-dispute/"
+            }
+          ]
+        },
+        {
+          "title": "Exclusive: D2C Brand Tuco Kids In Talks To Raise $8 Mn From Sorin Investments, Existing Investors",
+          "summary": "D2C children’s personal care brand Tuco Kids is in talks to raise around $8 Mn (about ₹74 Cr) at a…",
+          "links": [
+            {
+              "source": "Inc42",
+              "link": "https://inc42.com/buzz/tuco-kids-in-talks-to-raise-8-mn-at-inr-600-cr-valuation-sorin-investments-joins-round/"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "date": "2026-12-19",
+  "generated_at": "2026-12-19T05:31:17.580950+00:00",
+  "mode": "simple",
+  "story_count": 91,
+  "jobs": [
+    {
+      "title": "Senior Manager, AI-Enabled Operations",
+      "company": "Tilt",
+      "location": "US Only",
+      "tags": [
+        "programming"
+      ],
+      "link": "https://remoteOK.com/remote-jobs/remote-senior-manager-ai-enabled-operations-tilt-1139157"
+    },
+    {
+      "title": "Senior Backend Engineer (Python), AI Platform: AI Model Services",
+      "company": "GitLab",
+      "location": "EMEA",
+      "tags": [
+        "programming"
+      ],
+      "link": "https://remoteOK.com/remote-jobs/remote-senior-backend-engineer-python-ai-platform-ai-model-services-gitlab-1139129"
+    },
+    {
+      "title": "Engineering Manager, Architecture Engineering",
+      "company": "GitLab",
+      "location": "UK Only",
+      "tags": [
+        "programming"
+      ],
+      "link": "https://remoteOK.com/remote-jobs/remote-engineering-manager-architecture-engineering-gitlab-1139128"
+    },
+    {
+      "title": "Controller",
+      "company": "Kaizen",
+      "location": "New York",
+      "tags": [
+        "controller",
+        "design",
+        "sys admin",
+        "technical"
+      ],
+      "link": "https://remoteOK.com/remote-jobs/remote-controller-kaizen-1139119"
+    },
+    {
+      "title": "Senior Software Engineer AI Enablement",
+      "company": "NinjaOne",
+      "location": "Remote",
+      "tags": [
+        "dev",
+        "design",
+        "customer support",
+        "exec"
+      ],
+      "link": "https://remoteOK.com/remote-jobs/remote-senior-software-engineer-ai-enablement-ninjaone-1139116"
+    },
+    {
+      "title": "Senior Product Manager - AI Services",
+      "company": "CDW",
+      "location": "US Only",
+      "tags": [
+        "product"
+      ],
+      "link": "https://remoteOK.com/remote-jobs/remote-senior-product-manager-ai-services-cdw-1139108"
+    },
+    {
+      "title": "OpenShift Sales Specialist",
+      "company": "Red Hat",
+      "location": "US Only",
+      "tags": [
+        "devops"
+      ],
+      "link": "https://remoteOK.com/remote-jobs/remote-openshift-sales-specialist-red-hat-1139103"
+    },
+    {
+      "title": "Strategic Accounts Manager 3",
+      "company": "Red Hat",
+      "location": "US Only",
+      "tags": [
+        "devops"
+      ],
+      "link": "https://remoteOK.com/remote-jobs/remote-strategic-accounts-manager-3-red-hat-1139102"
+    },
+    {
+      "title": "AI Business Architect -Global Performance Solutions",
+      "company": "Guidewire",
+      "location": "US Only",
+      "tags": [
+        "programming"
+      ],
+      "link": "https://remoteOK.com/remote-jobs/remote-ai-business-architect-global-performance-solutions-guidewire-1139100"
+    },
+    {
+      "title": "Senior Teamcenter Application Support Engineer",
+      "company": "Unisys",
+      "location": "US Only",
+      "tags": [
+        "programming"
+      ],
+      "link": "https://remoteOK.com/remote-jobs/remote-senior-teamcenter-application-support-engineer-unisys-1139098"
+    }
+  ]
+}

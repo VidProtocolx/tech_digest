@@ -1,0 +1,276 @@
+{
+  "overview": "",
+  "top_stories": [],
+  "sections": [
+    {
+      "name": "AI",
+      "stories": []
+    },
+    {
+      "name": "Tech & Startups",
+      "stories": [
+        {
+          "title": "In India, astrology apps have overtaken dating apps, with a boost from AI",
+          "summary": "Astrology app downloads in India grew more than 100% year over year between January and November, while dating app downloads fell 15%.",
+          "links": [
+            {
+              "source": "TechCrunch",
+              "link": "https://techcrunch.com/2026/12/20/in-india-astrology-apps-have-overtaken-dating-apps-with-a-boost-from-ai/"
+            }
+          ]
+        },
+        {
+          "title": "‘Dune’ director says ‘there’s no AI in the film’",
+          "summary": "\"If it replaces human creativity, then there's a problem.\"",
+          "links": [
+            {
+              "source": "TechCrunch",
+              "link": "https://techcrunch.com/2026/12/20/dune-director-says-theres-no-ai-in-the-film/"
+            }
+          ]
+        },
+        {
+          "title": "US Senate passes new chip export controls",
+          "summary": "The House could take up the bill on Monday.",
+          "links": [
+            {
+              "source": "TechCrunch",
+              "link": "https://techcrunch.com/2026/12/20/us-senate-passes-new-chip-export-controls/"
+            }
+          ]
+        },
+        {
+          "title": "The underrated pleasures of an internet radio",
+          "summary": "For anyone suffering digital burnout, an internet radio offers a screenless way to listen to thousands of stations worldwide",
+          "links": [
+            {
+              "source": "TechCrunch",
+              "link": "https://techcrunch.com/2026/12/20/the-underrated-pleasures-of-an-internet-radio/"
+            }
+          ]
+        },
+        {
+          "title": "Timothée Chalamet closes SNL with a plea for AI guardrails",
+          "summary": "Timothée Chalamet ended his fourth stint hosting “Saturday NIght Live” with an F-bomb and a plea to the AI industry.",
+          "links": [
+            {
+              "source": "TechCrunch",
+              "link": "https://techcrunch.com/2026/12/20/timothee-chalamet-closes-snl-with-a-plea-for-ai-guardrails/"
+            }
+          ]
+        },
+        {
+          "title": "TechCrunch Mobility: From a beer run to a driverless truck business",
+          "summary": "Welcome back to TechCrunch Mobility, your hub for the future of transportation and, now more than ever, the role AI is playing in it.",
+          "links": [
+            {
+              "source": "TechCrunch",
+              "link": "https://techcrunch.com/2026/12/20/techcrunch-mobility-from-a-beer-run-to-a-driverless-truck-business/"
+            }
+          ]
+        },
+        {
+          "title": "a16z’s Martin Casado has been so successful in AI, he’s building his own Westworld",
+          "summary": "Martin Casado has gone so all-in on AI that he's building a persistent world inspired by Westworld, and he's turned his house over to Grokbot and letting it build a \"Weird Science\" home.",
+          "links": [
+            {
+              "source": "TechCrunch",
+              "link": "https://techcrunch.com/2026/12/20/a16zs-martin-casado-has-been-so-successful-in-ai-hes-building-his-own-westworld/"
+            }
+          ]
+        },
+        {
+          "title": "OpenAI says an experimental AI model unexpectedly trained a ‘daughter’ and wrote poetry",
+          "summary": "Months after OpenAI revamped security controls on testing AI models after one of its projects hacked Hugging Face and others, the company said on Sunday evening that another experimental internal model, EIM1, was \"miscon",
+          "links": [
+            {
+              "source": "The Verge",
+              "link": "https://www.theverge.com/ai-artificial-intelligence/1060034/openai-eim1-ai-safety-incident-goal-drift"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "India",
+      "stories": [
+        {
+          "title": "Blume-Backed Flash AI To Shut Down After Failing To Raise Fresh Capital",
+          "summary": "Agentic commerce startup Flash AI is shutting down this month after failing to build a business that could fund its…",
+          "links": [
+            {
+              "source": "Inc42",
+              "link": "https://inc42.com/buzz/blume-backed-flash-ai-to-shut-down-after-failing-to-raise-fresh-capital/"
+            }
+          ]
+        },
+        {
+          "title": "Lending Tech Startups Tap Public Markets, But Will Investors Buy In?",
+          "summary": "Digital lending has found new momentum in India, thanks largely to a number of new public listings and their ability…",
+          "links": [
+            {
+              "source": "Inc42",
+              "link": "https://inc42.com/features/lending-tech-startups-tap-public-markets-but-will-investors-buy-in/"
+            }
+          ]
+        },
+        {
+          "title": "Why Atomberg Needs More Than Fans After Dream Debut",
+          "summary": "Winning the first battle does not necessarily mean winning the war. For Atomberg Technologies, which made a stellar debut on…",
+          "links": [
+            {
+              "source": "Inc42",
+              "link": "https://inc42.com/features/why-atomberg-needs-more-than-fans-after-dream-debut/"
+            }
+          ]
+        },
+        {
+          "title": "Rockets, Drones, And AI: Inside India’s 2026 Unicorn Class",
+          "summary": "India’s unicorn class of 2026 could build you an app, handle your payments, deliver your order, and even put a…",
+          "links": [
+            {
+              "source": "Inc42",
+              "link": "https://inc42.com/buzz/rockets-drones-and-ai-inside-indias-2026-unicorn-class/"
+            }
+          ]
+        },
+        {
+          "title": "AI Will Bring Another Golden Age Of Entrepreneurship For India: Kanwal Rekhi",
+          "summary": "When IBM introduced PCs to businesses in 1982, Kanwal Rekhi saw an opportunity few at the time considered worth pursuing:…",
+          "links": [
+            {
+              "source": "Inc42",
+              "link": "https://inc42.com/buzz/with-ai-i-see-a-golden-age-of-entrepreneurship-for-india-kanwal-rekhi/"
+            }
+          ]
+        },
+        {
+          "title": "MapmyIndia is building maps that fix themselves and opening them to developers",
+          "summary": "At DevSparks Delhi 2026, MapmyIndia's Sapna Ahuja explained how AI and live sensor data keep maps current, and how developers can build on them via APIs.",
+          "links": [
+            {
+              "source": "YourStory",
+              "link": "https://yourstory.com/2026/12/devsparks-delhi-mapmyindia-living-map-ai-geospatial-data"
+            }
+          ]
+        },
+        {
+          "title": "Own your intelligence: Nvidia’s Megh Makwana on why developers should build on open models",
+          "summary": "At DevSparks Delhi 2026, Nvidia’s Megh Makwana explained why owning data, models, and serving infrastructure can help developers differentiate their products.",
+          "links": [
+            {
+              "source": "YourStory",
+              "link": "https://yourstory.com/2026/12/nvidia-open-source-ai-models-developers-devsparks-delhi"
+            }
+          ]
+        },
+        {
+          "title": "Andhra Pradesh to build India's largest electronics components plant",
+          "summary": "Andhra Pradesh’s Rs 1,076 crore PCB facility at Naidupeta is set to create 1,100 jobs, with commercial production expected to begin in April 2027.",
+          "links": [
+            {
+              "source": "YourStory",
+              "link": "https://yourstory.com/2026/12/andhra-pradesh-to-build-indias-largest-electronics-components-plant"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "date": "2026-12-21",
+  "generated_at": "2026-12-21T05:58:17.762789+00:00",
+  "mode": "simple",
+  "story_count": 44,
+  "jobs": [
+    {
+      "title": "Assistant General Counsel",
+      "company": "Thomson Reuters",
+      "location": "Europe",
+      "tags": [
+        "devops"
+      ],
+      "link": "https://remoteOK.com/remote-jobs/remote-assistant-general-counsel-thomson-reuters-1139308"
+    },
+    {
+      "title": "Senior Full-Stack Software Engineer, Storage Management Platform - DGX Cloud",
+      "company": "NVIDIA",
+      "location": "US Only",
+      "tags": [
+        "programming"
+      ],
+      "link": "https://remoteOK.com/remote-jobs/remote-senior-full-stack-software-engineer-storage-management-platform-dgx-cloud-nvidia-1139306"
+    },
+    {
+      "title": "Backend Engineer III, User Safety",
+      "company": "Reddit",
+      "location": "US Only",
+      "tags": [
+        "programming"
+      ],
+      "link": "https://remoteOK.com/remote-jobs/remote-backend-engineer-iii-user-safety-reddit-1139298"
+    },
+    {
+      "title": "Engineering Manager - Performance & Reliability",
+      "company": "Feedzai",
+      "location": "UK Only",
+      "tags": [
+        "programming"
+      ],
+      "link": "https://remoteOK.com/remote-jobs/remote-engineering-manager-performance-reliability-feedzai-1139297"
+    },
+    {
+      "title": "Senior Engineering Manager, GitLab Delivery",
+      "company": "GitLab",
+      "location": "North America",
+      "tags": [
+        "programming"
+      ],
+      "link": "https://remoteOK.com/remote-jobs/remote-senior-engineering-manager-gitlab-delivery-gitlab-1139295"
+    },
+    {
+      "title": "Staff Backend Engineer (Python), AI Platform: Evaluations",
+      "company": "GitLab",
+      "location": "North America",
+      "tags": [
+        "programming"
+      ],
+      "link": "https://remoteOK.com/remote-jobs/remote-staff-backend-engineer-python-ai-platform-evaluations-gitlab-1139294"
+    },
+    {
+      "title": "Senior Retail and CPG Account Manager",
+      "company": "NVIDIA",
+      "location": "UK Only",
+      "tags": [
+        "sales"
+      ],
+      "link": "https://remoteOK.com/remote-jobs/remote-senior-retail-and-cpg-account-manager-nvidia-1139291"
+    },
+    {
+      "title": "Pre-Sales Legal Engineer - GLLF",
+      "company": "Thomson Reuters",
+      "location": "US Only",
+      "tags": [
+        "product"
+      ],
+      "link": "https://remoteOK.com/remote-jobs/remote-pre-sales-legal-engineer-gllf-thomson-reuters-1139284"
+    },
+    {
+      "title": "People & Organisation Development (POD)  Lead",
+      "company": "Unisys",
+      "location": "UK Only",
+      "tags": [
+        "product"
+      ],
+      "link": "https://remoteOK.com/remote-jobs/remote-people-organisation-development-pod-lead-unisys-1139283"
+    },
+    {
+      "title": "Azure Cloud Engineer I",
+      "company": "Rackspace",
+      "location": "Asia",
+      "tags": [
+        "devops"
+      ],
+      "link": "https://remoteOK.com/remote-jobs/remote-azure-cloud-engineer-i-rackspace-1139280"
+    }
+  ]
+}

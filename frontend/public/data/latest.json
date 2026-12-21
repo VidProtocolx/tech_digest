@@ -10,82 +10,82 @@
       "name": "Tech & Startups",
       "stories": [
         {
-          "title": "Kathy Hochul’s veto looks like good news for NYC surveillance pricing ban",
-          "summary": "NYC passed a separate ban on December 12.",
+          "title": "In India, astrology apps have overtaken dating apps, with a boost from AI",
+          "summary": "Astrology app downloads in India grew more than 100% year over year between January and November, while dating app downloads fell 15%.",
           "links": [
             {
               "source": "TechCrunch",
-              "link": "https://techcrunch.com/2026/12/19/kathy-hochuls-veto-looks-like-good-news-for-nyc-surveillance-pricing-ban/"
+              "link": "https://techcrunch.com/2026/12/20/in-india-astrology-apps-have-overtaken-dating-apps-with-a-boost-from-ai/"
             }
           ]
         },
         {
-          "title": "FAA whistleblower says AI rollout is leaving air traffic controllers ‘confused and frustrated’",
-          "summary": "An air traffic controller with the Federal Aviation Administration said the “hasty integration” of an AI tool called the SMART system has left his colleagues “confused and frustrated.”",
+          "title": "‘Dune’ director says ‘there’s no AI in the film’",
+          "summary": "\"If it replaces human creativity, then there's a problem.\"",
           "links": [
             {
               "source": "TechCrunch",
-              "link": "https://techcrunch.com/2026/12/19/faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-controllers-confused-and-frustrated/"
+              "link": "https://techcrunch.com/2026/12/20/dune-director-says-theres-no-ai-in-the-film/"
             }
           ]
         },
         {
-          "title": "Is Anthropic restricting AI research for safety — or to ‘kneecap’ its competitors?",
-          "summary": "Anthropic said, \"We expect this approach to be unpopular.\"",
+          "title": "US Senate passes new chip export controls",
+          "summary": "The House could take up the bill on Monday.",
           "links": [
             {
               "source": "TechCrunch",
-              "link": "https://techcrunch.com/2026/12/19/is-anthropic-restricting-ai-research-for-safety-or-to-kneecap-its-competitors/"
+              "link": "https://techcrunch.com/2026/12/20/us-senate-passes-new-chip-export-controls/"
             }
           ]
         },
         {
-          "title": "The Xteink X4 Classic is a great mini-reader, but it’s not really distraction-free",
-          "summary": "For the $59 it's selling for right now, the X4 Classic packs quite the punch, but beware the allure of its app store.",
+          "title": "The underrated pleasures of an internet radio",
+          "summary": "For anyone suffering digital burnout, an internet radio offers a screenless way to listen to thousands of stations worldwide",
           "links": [
             {
               "source": "TechCrunch",
-              "link": "https://techcrunch.com/2026/12/19/the-xteink-x4-classic-is-a-great-mini-reader-but-its-not-really-distraction-free/"
+              "link": "https://techcrunch.com/2026/12/20/the-underrated-pleasures-of-an-internet-radio/"
             }
           ]
         },
         {
-          "title": "The best gadgets to make traveling easier this holiday season",
-          "summary": "Traveling can be stressful and exhausting, especially long-haul flights or roadtrips, but having the right gadgets and accessories can make any journey more comfortable and convenient.",
+          "title": "Timothée Chalamet closes SNL with a plea for AI guardrails",
+          "summary": "Timothée Chalamet ended his fourth stint hosting “Saturday NIght Live” with an F-bomb and a plea to the AI industry.",
           "links": [
             {
               "source": "TechCrunch",
-              "link": "https://techcrunch.com/2026/12/19/the-best-gadgets-to-make-traveling-easier-this-holiday-season/"
+              "link": "https://techcrunch.com/2026/12/20/timothee-chalamet-closes-snl-with-a-plea-for-ai-guardrails/"
             }
           ]
         },
         {
-          "title": "Cybersecurity leaders are not alright",
-          "summary": "A massive uptick in AI-driven cyberattacks has CISOs on notice, alarmed, and freaked out about their ability to defend against cybercriminal and government attackers. Some believe the worst is yet to come.",
+          "title": "TechCrunch Mobility: From a beer run to a driverless truck business",
+          "summary": "Welcome back to TechCrunch Mobility, your hub for the future of transportation and, now more than ever, the role AI is playing in it.",
           "links": [
             {
               "source": "TechCrunch",
-              "link": "https://techcrunch.com/2026/12/18/cybersecurity-leaders-are-not-alright/"
+              "link": "https://techcrunch.com/2026/12/20/techcrunch-mobility-from-a-beer-run-to-a-driverless-truck-business/"
             }
           ]
         },
         {
-          "title": "What Colossal didn’t say about its dire wolves",
-          "summary": "The dire wolf story is coming apart.",
+          "title": "a16z’s Martin Casado has been so successful in AI, he’s building his own Westworld",
+          "summary": "Martin Casado has gone so all-in on AI that he's building a persistent world inspired by Westworld, and he's turned his house over to Grokbot and letting it build a \"Weird Science\" home.",
           "links": [
             {
               "source": "TechCrunch",
-              "link": "https://techcrunch.com/2026/12/18/what-colossal-didnt-say-about-its-dire-wolves/"
+              "link": "https://techcrunch.com/2026/12/20/a16zs-martin-casado-has-been-so-successful-in-ai-hes-building-his-own-westworld/"
             }
           ]
         },
         {
-          "title": "a16z star Martin Casado on why we shouldn’t fear an AI security apocalypse",
-          "summary": "Andreessen Horowitz's star AI investor Martin Casado says of all the things that bother him about AI (and he has his list), cybersecurity doesn't scare him.",
+          "title": "OpenAI says an experimental AI model unexpectedly trained a ‘daughter’ and wrote poetry",
+          "summary": "Months after OpenAI revamped security controls on testing AI models after one of its projects hacked Hugging Face and others, the company said on Sunday evening that another experimental internal model, EIM1, was \"miscon",
           "links": [
             {
-              "source": "TechCrunch",
-              "link": "https://techcrunch.com/2026/12/18/a16z-star-martin-casado-on-why-we-shouldnt-fear-an-ai-security-apocalypse/"
+              "source": "The Verge",
+              "link": "https://www.theverge.com/ai-artificial-intelligence/1060034/openai-eim1-ai-safety-incident-goal-drift"
             }
           ]
         }
@@ -94,6 +94,36 @@
     {
       "name": "India",
       "stories": [
+        {
+          "title": "Blume-Backed Flash AI To Shut Down After Failing To Raise Fresh Capital",
+          "summary": "Agentic commerce startup Flash AI is shutting down this month after failing to build a business that could fund its…",
+          "links": [
+            {
+              "source": "Inc42",
+              "link": "https://inc42.com/buzz/blume-backed-flash-ai-to-shut-down-after-failing-to-raise-fresh-capital/"
+            }
+          ]
+        },
+        {
+          "title": "Lending Tech Startups Tap Public Markets, But Will Investors Buy In?",
+          "summary": "Digital lending has found new momentum in India, thanks largely to a number of new public listings and their ability…",
+          "links": [
+            {
+              "source": "Inc42",
+              "link": "https://inc42.com/features/lending-tech-startups-tap-public-markets-but-will-investors-buy-in/"
+            }
+          ]
+        },
+        {
+          "title": "Why Atomberg Needs More Than Fans After Dream Debut",
+          "summary": "Winning the first battle does not necessarily mean winning the war. For Atomberg Technologies, which made a stellar debut on…",
+          "links": [
+            {
+              "source": "Inc42",
+              "link": "https://inc42.com/features/why-atomberg-needs-more-than-fans-after-dream-debut/"
+            }
+          ]
+        },
         {
           "title": "Rockets, Drones, And AI: Inside India’s 2026 Unicorn Class",
           "summary": "India’s unicorn class of 2026 could build you an app, handle your payments, deliver your order, and even put a…",
@@ -115,168 +145,132 @@
           ]
         },
         {
-          "title": "Indian Startup IPO Tracker 2026",
-          "summary": "Dalal Street emerged as a founder’s paradise in 2025, with 18 Indian startups listing on the bourses and collectively mopping…",
+          "title": "MapmyIndia is building maps that fix themselves and opening them to developers",
+          "summary": "At DevSparks Delhi 2026, MapmyIndia's Sapna Ahuja explained how AI and live sensor data keep maps current, and how developers can build on them via APIs.",
           "links": [
             {
-              "source": "Inc42",
-              "link": "https://inc42.com/features/indian-startup-ipo-tracker-2026/"
+              "source": "YourStory",
+              "link": "https://yourstory.com/2026/12/devsparks-delhi-mapmyindia-living-map-ai-geospatial-data"
             }
           ]
         },
         {
-          "title": "[Update] PhysicsWallah Picks Up 30% Stake In College Vidya For ₹60 Cr",
-          "summary": "Update | December 20, 2026, 05:01 IST Weeks after PhysicsWallah’s (PW) board approved the acquisition of a stake in College…",
+          "title": "Own your intelligence: Nvidia’s Megh Makwana on why developers should build on open models",
+          "summary": "At DevSparks Delhi 2026, Nvidia’s Megh Makwana explained why owning data, models, and serving infrastructure can help developers differentiate their products.",
           "links": [
             {
-              "source": "Inc42",
-              "link": "https://inc42.com/buzz/physicswallah-to-buy-stakes-in-college-vidya-teamlease-edtech-for-%e2%82%b9134-cr/"
+              "source": "YourStory",
+              "link": "https://yourstory.com/2026/12/nvidia-open-source-ai-models-developers-devsparks-delhi"
             }
           ]
         },
         {
-          "title": "New-Age Tech Stocks Add $3.2 Bn In M-Cap This Week, Ather And Honasa Hit Fresh Highs",
-          "summary": "The startup IPO momentum picked up steam towards the fag end of 2026, with the world’s third largest startup ecosystem…",
+          "title": "Andhra Pradesh to build India's largest electronics components plant",
+          "summary": "Andhra Pradesh’s Rs 1,076 crore PCB facility at Naidupeta is set to create 1,100 jobs, with commercial production expected to begin in April 2027.",
           "links": [
             {
-              "source": "Inc42",
-              "link": "https://inc42.com/buzz/new-age-tech-stocks-add-3-2-bn-in-m-cap-this-week-ather-and-honasa-hit-fresh-highs/"
-            }
-          ]
-        },
-        {
-          "title": "Swiggy’s Year Of Fighting On Two Fronts",
-          "summary": "Swiggy entered 2026 with two businesses pulling in different directions. Its food-delivery operation was beginning to demonstrate that growth and…",
-          "links": [
-            {
-              "source": "Inc42",
-              "link": "https://inc42.com/features/inside-swiggys-year-of-fighting-on-two-fronts/"
-            }
-          ]
-        },
-        {
-          "title": "NCPCR Proposes Age-Based Restrictions On Social Media, Gaming Platforms",
-          "summary": "The National Commission for Protection of Child Rights (NCPCR) has proposed a set of guidelines to regulate children’s access to…",
-          "links": [
-            {
-              "source": "Inc42",
-              "link": "https://inc42.com/buzz/ncpcr-proposes-age-based-restrictions-on-social-media-gaming-platforms/"
-            }
-          ]
-        },
-        {
-          "title": "Now, Bank Of Maharashtra Hit By A Cybersecurity Breach, Begins Assessment",
-          "summary": "State-owned Bank of Maharashtra has reported a cybersecurity incident and has initiated a detailed assessment to assess its extent. In…",
-          "links": [
-            {
-              "source": "Inc42",
-              "link": "https://inc42.com/buzz/now-bank-of-maharashtra-hit-by-a-cybersecurity-breach-begins-assessment/"
+              "source": "YourStory",
+              "link": "https://yourstory.com/2026/12/andhra-pradesh-to-build-indias-largest-electronics-components-plant"
             }
           ]
         }
       ]
     }
   ],
-  "date": "2026-12-20",
-  "generated_at": "2026-12-20T05:26:13.042904+00:00",
+  "date": "2026-12-21",
+  "generated_at": "2026-12-21T05:58:17.762789+00:00",
   "mode": "simple",
-  "story_count": 55,
+  "story_count": 44,
   "jobs": [
     {
-      "title": "Senior Business Engineer - Ads",
+      "title": "Assistant General Counsel",
+      "company": "Thomson Reuters",
+      "location": "Europe",
+      "tags": [
+        "devops"
+      ],
+      "link": "https://remoteOK.com/remote-jobs/remote-assistant-general-counsel-thomson-reuters-1139308"
+    },
+    {
+      "title": "Senior Full-Stack Software Engineer, Storage Management Platform - DGX Cloud",
+      "company": "NVIDIA",
+      "location": "US Only",
+      "tags": [
+        "programming"
+      ],
+      "link": "https://remoteOK.com/remote-jobs/remote-senior-full-stack-software-engineer-storage-management-platform-dgx-cloud-nvidia-1139306"
+    },
+    {
+      "title": "Backend Engineer III, User Safety",
       "company": "Reddit",
       "location": "US Only",
       "tags": [
         "programming"
       ],
-      "link": "https://remoteOK.com/remote-jobs/remote-senior-business-engineer-ads-reddit-1139255"
+      "link": "https://remoteOK.com/remote-jobs/remote-backend-engineer-iii-user-safety-reddit-1139298"
     },
     {
-      "title": "Advanced Support Lead",
-      "company": "Cloudbeds",
-      "location": "Remote",
-      "tags": [
-        "technical",
-        "customer support",
-        "dev",
-        "exec"
-      ],
-      "link": "https://remoteOK.com/remote-jobs/remote-advanced-support-lead-cloudbeds-1139244"
-    },
-    {
-      "title": "Full Stack Engineer III - Infrastructure team (Remote)",
-      "company": "CrowdStrike",
-      "location": "US Only",
-      "tags": [
-        "programming"
-      ],
-      "link": "https://remoteOK.com/remote-jobs/remote-full-stack-engineer-iii-infrastructure-team-remote-crowdstrike-1139237"
-    },
-    {
-      "title": "Senior Full Stack Software Engineer (C#/.NET and Angular)",
-      "company": "Motorola Solutions",
-      "location": "Latin America",
-      "tags": [
-        "programming"
-      ],
-      "link": "https://remoteOK.com/remote-jobs/remote-senior-full-stack-software-engineer-c-net-and-angular-motorola-solutions-1139236"
-    },
-    {
-      "title": "SDE - Customer Engineering | Automation Testing - Selenium | Pre-sales & Post-sales",
-      "company": "BrowserStack",
-      "location": "Asia",
-      "tags": [
-        "programming"
-      ],
-      "link": "https://remoteOK.com/remote-jobs/remote-sde-customer-engineering-automation-testing-selenium-pre-sales-post-sales-browserstack-1139234"
-    },
-    {
-      "title": "Developer Relations Manager - WDK",
-      "company": "Tether Operations Limited",
+      "title": "Engineering Manager - Performance & Reliability",
+      "company": "Feedzai",
       "location": "UK Only",
       "tags": [
         "programming"
       ],
-      "link": "https://remoteOK.com/remote-jobs/remote-developer-relations-manager-wdk-tether-operations-limited-1139233"
+      "link": "https://remoteOK.com/remote-jobs/remote-engineering-manager-performance-reliability-feedzai-1139297"
     },
     {
-      "title": "Senior Engineer - Managed Services - Mainframe z/OS ISV",
-      "company": "CDW",
-      "location": "US Only",
+      "title": "Senior Engineering Manager, GitLab Delivery",
+      "company": "GitLab",
+      "location": "North America",
       "tags": [
         "programming"
       ],
-      "link": "https://remoteOK.com/remote-jobs/remote-senior-engineer-managed-services-mainframe-z-os-isv-cdw-1139232"
+      "link": "https://remoteOK.com/remote-jobs/remote-senior-engineering-manager-gitlab-delivery-gitlab-1139295"
     },
     {
-      "title": "Associate Sales Specialist - MLF Growth Team",
-      "company": "Thomson Reuters",
-      "location": "US Only",
+      "title": "Staff Backend Engineer (Python), AI Platform: Evaluations",
+      "company": "GitLab",
+      "location": "North America",
+      "tags": [
+        "programming"
+      ],
+      "link": "https://remoteOK.com/remote-jobs/remote-staff-backend-engineer-python-ai-platform-evaluations-gitlab-1139294"
+    },
+    {
+      "title": "Senior Retail and CPG Account Manager",
+      "company": "NVIDIA",
+      "location": "UK Only",
       "tags": [
         "sales"
       ],
-      "link": "https://remoteOK.com/remote-jobs/remote-associate-sales-specialist-mlf-growth-team-thomson-reuters-1139220"
+      "link": "https://remoteOK.com/remote-jobs/remote-senior-retail-and-cpg-account-manager-nvidia-1139291"
     },
     {
-      "title": "Senior Engineering Manager",
-      "company": "Nectar",
-      "location": "Palo Alto",
-      "tags": [
-        "exec",
-        "design",
-        "saas",
-        "react"
-      ],
-      "link": "https://remoteOK.com/remote-jobs/remote-senior-engineering-manager-nectar-1139217"
-    },
-    {
-      "title": "Director of AI Operations",
-      "company": "AppGate Cybersecurity, Inc.",
+      "title": "Pre-Sales Legal Engineer - GLLF",
+      "company": "Thomson Reuters",
       "location": "US Only",
+      "tags": [
+        "product"
+      ],
+      "link": "https://remoteOK.com/remote-jobs/remote-pre-sales-legal-engineer-gllf-thomson-reuters-1139284"
+    },
+    {
+      "title": "People & Organisation Development (POD)  Lead",
+      "company": "Unisys",
+      "location": "UK Only",
+      "tags": [
+        "product"
+      ],
+      "link": "https://remoteOK.com/remote-jobs/remote-people-organisation-development-pod-lead-unisys-1139283"
+    },
+    {
+      "title": "Azure Cloud Engineer I",
+      "company": "Rackspace",
+      "location": "Asia",
       "tags": [
         "devops"
       ],
-      "link": "https://remoteOK.com/remote-jobs/remote-director-of-ai-operations-appgate-cybersecurity-inc-1139215"
+      "link": "https://remoteOK.com/remote-jobs/remote-azure-cloud-engineer-i-rackspace-1139280"
     }
   ]
 }

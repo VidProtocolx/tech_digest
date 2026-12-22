@@ -1,0 +1,350 @@
+{
+  "overview": "",
+  "top_stories": [],
+  "sections": [
+    {
+      "name": "AI",
+      "stories": [
+        {
+          "title": "Why biologists sense an AI reckoning ahead",
+          "summary": "This story originally appeared in The Algorithm, our weekly newsletter on AI. To get stories like this in your inbox first, sign up here. Last Thursday, Anthropic released more than 250 scientific conjectures—unproven hy",
+          "links": [
+            {
+              "source": "MIT Technology Review",
+              "link": "https://www.technologyreview.com/2026/12/21/1154381/why-biologists-sense-an-ai-reckoning-ahead/"
+            }
+          ]
+        },
+        {
+          "title": "The Download: AI’s hidden methane problem and our hunt for young innovators",
+          "summary": "This is today’s edition of The Download, our weekday newsletter that provides a daily dose of what’s going on in the world of technology. The shocking methane math of the data center boom In the race to secure AI computi",
+          "links": [
+            {
+              "source": "MIT Technology Review",
+              "link": "https://www.technologyreview.com/2026/12/21/1154297/the-download-ai-methane-problem-innovators-under-35/"
+            }
+          ]
+        },
+        {
+          "title": "The six worst technologies of 2026",
+          "summary": "Hello, and welcome to MIT Technology Review’s list of the top technological mistakes, menaces, and misfires of 2026. The point of our annual “worst” list is to entertain, to inform, and, of course, to plop coal in the st",
+          "links": [
+            {
+              "source": "MIT Technology Review",
+              "link": "https://www.technologyreview.com/2026/12/21/1154259/the-six-worst-technologies-of-2026/"
+            }
+          ]
+        },
+        {
+          "title": "Introducing OpenAI Voyager",
+          "summary": "OpenAI Voyager is a new program giving companies and researchers access to the next major leaps in AI capabilities to solve longstanding problems and achieve previously impossible results.",
+          "links": [
+            {
+              "source": "OpenAI",
+              "link": "https://openai.com/index/voyager"
+            }
+          ]
+        },
+        {
+          "title": "GPT-Ada helps physicists make progress on decades-old problems",
+          "summary": "In two preprints, physicists describe how GPT-Ada helped them model an accelerating universe and move closer to simulating the Standard Model in real time.",
+          "links": [
+            {
+              "source": "OpenAI",
+              "link": "https://openai.com/index/gpt-ada-physics"
+            }
+          ]
+        },
+        {
+          "title": "The next generation of game development",
+          "summary": "OpenAI used GPT-Ada to build two games in two weeks. We adapted CRITTERZ with the filmmakers and built Bite Size Town from scratch.",
+          "links": [
+            {
+              "source": "OpenAI",
+              "link": "https://openai.com/index/next-generation-game-development"
+            }
+          ]
+        },
+        {
+          "title": "70 of our most helpful tips and prompts of 2026",
+          "summary": "Animated 2026 roundup banner cycling “Tips for” headlines across nine topics beside matching 3D everyday objects.",
+          "links": [
+            {
+              "source": "Google AI",
+              "link": "https://blog.google/innovation-and-ai/technology/ai/google-ai-tips-2026/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Tech & Startups",
+      "stories": [
+        {
+          "title": "Microsoft CEO blasts AI labs for creating a cybersecurity crisis —then cashing in on it",
+          "summary": "In an essay on his personal blog on Sunday, Satya Nadella admonished the AI labs, not just for creating this situation, but for cashing in on the crises of their own making.",
+          "links": [
+            {
+              "source": "TechCrunch",
+              "link": "https://techcrunch.com/2026/12/21/microsoft-ceo-blasts-ai-labs-for-creating-a-cybersecurity-crises-then-cashing-in-on-it/"
+            }
+          ]
+        },
+        {
+          "title": "This retro-looking Bluetooth speaker from Syitren is my new favorite desktop accessory",
+          "summary": "Syitren's N200 Bluetooth speaker will give your office setup a fun, early-internet-era feel.",
+          "links": [
+            {
+              "source": "TechCrunch",
+              "link": "https://techcrunch.com/2026/12/21/this-retro-looking-bluetooth-speaker-from-syitren-is-my-new-favorite-desktop-accessory/"
+            }
+          ]
+        },
+        {
+          "title": "Less diligence, smaller stakes — how VC has changed in the last decade",
+          "summary": "VCs are moving faster and doing less homework than they did a decade ago, and they're settling for much smaller slices of startups, though even a sliver can now be worth a fortune.",
+          "links": [
+            {
+              "source": "TechCrunch",
+              "link": "https://techcrunch.com/2026/12/21/less-diligence-smaller-stakes-how-vc-has-changed-in-the-last-decade/"
+            }
+          ]
+        },
+        {
+          "title": "OpenAI is loosening restrictions on its models for cybersecurity pros",
+          "summary": "Facing enterprise complaints, OpenAI released a new cybersecurity model designed to help defenders patch their systems more quickly.",
+          "links": [
+            {
+              "source": "TechCrunch",
+              "link": "https://techcrunch.com/2026/12/21/openai-is-loosening-restrictions-on-its-models-for-cybersecurity-pros/"
+            }
+          ]
+        },
+        {
+          "title": "Slate Auto starts production of its low-cost analog EV pickup truck",
+          "summary": "Slate Auto is zigging where many automakers have zagged, with a simple unpainted gray electric truck that lacks the technological bells and whistles common in modern vehicles.",
+          "links": [
+            {
+              "source": "TechCrunch",
+              "link": "https://techcrunch.com/2026/12/21/slate-auto-starts-production-of-its-low-cost-analog-ev-pickup-truck/"
+            }
+          ]
+        },
+        {
+          "title": "Google blames ‘editorial lapse’ for deleted blog post on AI search and traffic declines",
+          "summary": "The company says the since-deleted Google Cloud post was framed too broadly and didn't reflect its Search team's official guidance.",
+          "links": [
+            {
+              "source": "TechCrunch",
+              "link": "https://techcrunch.com/2026/12/21/google-blames-editorial-lapse-for-deleted-blog-post-on-ai-search-and-traffic-declines/"
+            }
+          ]
+        },
+        {
+          "title": "Anthropic releases new Sonnet and Opus models with enhanced 3D skills",
+          "summary": "Pricing will remain the same for both models.",
+          "links": [
+            {
+              "source": "TechCrunch",
+              "link": "https://techcrunch.com/2026/12/21/anthropic-releases-new-sonnet-and-opus-models-with-enhanced-3d-skills/"
+            }
+          ]
+        },
+        {
+          "title": "Another AI employee leaves Google over frontier pacing concerns",
+          "summary": "Google DeepMind interpretability researcher Neel Nanda resigned over concerns about AI’s rapid advancement, calling for government intervention to slow frontier AI development as existing safety mechanisms risk becoming ",
+          "links": [
+            {
+              "source": "TechCrunch",
+              "link": "https://techcrunch.com/2026/12/21/another-ai-employee-leaves-google-over-frontier-pacing-concerns/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "India",
+      "stories": [
+        {
+          "title": "Travelstack Q2 Profit Falls 84% To ₹5.8 Cr On Tax Base Effect, Revenue Rises 26% YoY",
+          "summary": "Recently listed Travelstack Tech, the parent of FabHotels, reported an 84.4% decline in net profit to ₹5.8 Cr in the…",
+          "links": [
+            {
+              "source": "Inc42",
+              "link": "https://inc42.com/buzz/travelstack-q2-profit-falls-84-to-%e2%82%b95-8-cr-on-tax-base-effect-revenue-rises-26-yoy/"
+            }
+          ]
+        },
+        {
+          "title": "The Missing Key In India’s Toy Story",
+          "summary": "Picture a couple playing with their three-year-old on a Sunday afternoon. Their high-rise apartment living room is strewn with all…",
+          "links": [
+            {
+              "source": "Inc42",
+              "link": "https://inc42.com/features/the-missing-key-in-indias-toy-story/"
+            }
+          ]
+        },
+        {
+          "title": "Amazon-Backed Acko Files DRHP For ₹1,250 Cr Fresh Issue",
+          "summary": "Insurtech startup Acko has filed its DRHP with SEBI to raise up to ₹1,250 Cr through a fresh issue of…",
+          "links": [
+            {
+              "source": "Inc42",
+              "link": "https://inc42.com/buzz/amazon-backed-acko-files-drhp-for-%e2%82%b91250-cr-fresh-issue/"
+            }
+          ]
+        },
+        {
+          "title": "KKR, Accel, A91: Inside The Biggest Startup IPO Paydays Of 2026",
+          "summary": "A startup investment is often a bet on a future that can take years to arrive. For investors in a…",
+          "links": [
+            {
+              "source": "Inc42",
+              "link": "https://inc42.com/features/kkr-accel-a91-inside-the-biggest-startup-ipo-paydays-of-2026/"
+            }
+          ]
+        },
+        {
+          "title": "Indian AI’s 2027 Frontier, Flash AI To Shut Down & More",
+          "summary": "Indian AI’s 2027 Frontier The AI hype cycle is giving way to hard realities. Moving into 2027, the AI race…",
+          "links": [
+            {
+              "source": "Inc42",
+              "link": "https://inc42.com/buzz/indian-ais-2027-frontier-flash-ai-to-shut-down-more/"
+            }
+          ]
+        },
+        {
+          "title": "UPI Frauds Cross FY26 Tally In Eight Months Of FY27",
+          "summary": "UPI-related fraud cases in India touched 19.5 Lakh during April-November 2026 or 8MFY27. Total amount users have been defrauded soared…",
+          "links": [
+            {
+              "source": "Inc42",
+              "link": "https://inc42.com/buzz/upi-frauds-cross-fy26-tally-in-eight-months-of-fy27/"
+            }
+          ]
+        },
+        {
+          "title": "AI’s 2027 Frontier: Security, Robotics, And The Race To Lower Cost",
+          "summary": "AI is no longer a technology businesses are merely experimenting with. It’s reshaping how they operate, serve customers and build…",
+          "links": [
+            {
+              "source": "Inc42",
+              "link": "https://inc42.com/features/ais-2027-frontier-security-robotics-and-the-race-to-lower-cost/"
+            }
+          ]
+        },
+        {
+          "title": "BharatPe Secures RBI Approval For In-Store And Online Payment Aggregation",
+          "summary": "BharatPe’s parent company Resilient Innovations Pvt Ltd has been granted final authorisation to aggregate payments at physical outlets in India…",
+          "links": [
+            {
+              "source": "Inc42",
+              "link": "https://inc42.com/buzz/bharatpe-secures-rbi-approval-for-in-store-and-online-payment-aggregation/"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "date": "2026-12-22",
+  "generated_at": "2026-12-22T06:53:24.428116+00:00",
+  "mode": "simple",
+  "story_count": 90,
+  "jobs": [
+    {
+      "title": "Sr. Automation QA Engineer",
+      "company": "Thomson Reuters",
+      "location": "US Only",
+      "tags": [
+        "product"
+      ],
+      "link": "https://remoteOK.com/remote-jobs/remote-sr-automation-qa-engineer-thomson-reuters-1139357"
+    },
+    {
+      "title": "Cloud Incident Response Sr. Consultant (Remote)",
+      "company": "CrowdStrike",
+      "location": "US Only",
+      "tags": [
+        "devops"
+      ],
+      "link": "https://remoteOK.com/remote-jobs/remote-cloud-incident-response-sr-consultant-remote-crowdstrike-1139356"
+    },
+    {
+      "title": "Senior Cybersecurity Engineer, Incident Commander",
+      "company": "NVIDIA",
+      "location": "US Only",
+      "tags": [
+        "devops"
+      ],
+      "link": "https://remoteOK.com/remote-jobs/remote-senior-cybersecurity-engineer-incident-commander-nvidia-1139354"
+    },
+    {
+      "title": "Sr. Director, Technical Program Management - AI Systems (Remote)",
+      "company": "CrowdStrike",
+      "location": "US Only",
+      "tags": [
+        "devops"
+      ],
+      "link": "https://remoteOK.com/remote-jobs/remote-sr-director-technical-program-management-ai-systems-remote-crowdstrike-1139352"
+    },
+    {
+      "title": "Full Stack Engineer II - Infrastructure Team (Remote)",
+      "company": "CrowdStrike",
+      "location": "US Only",
+      "tags": [
+        "programming"
+      ],
+      "link": "https://remoteOK.com/remote-jobs/remote-full-stack-engineer-ii-infrastructure-team-remote-crowdstrike-1139350"
+    },
+    {
+      "title": "Manager/Senior Manager, Forward Deployed Engineering",
+      "company": "Databricks",
+      "location": "Asia",
+      "tags": [
+        "programming"
+      ],
+      "link": "https://remoteOK.com/remote-jobs/remote-manager-senior-manager-forward-deployed-engineering-databricks-1139346"
+    },
+    {
+      "title": "Sr. Machine Learning Scientist (R14403)",
+      "company": "Oportun",
+      "location": "Asia",
+      "tags": [
+        "programming"
+      ],
+      "link": "https://remoteOK.com/remote-jobs/remote-sr-machine-learning-scientist-r14403-oportun-1139344"
+    },
+    {
+      "title": "Senior Manager, Software Engineering",
+      "company": "Freenome",
+      "location": "Worldwide",
+      "tags": [
+        "programming"
+      ],
+      "link": "https://remoteOK.com/remote-jobs/remote-senior-manager-software-engineering-freenome-1139343"
+    },
+    {
+      "title": "Senior Account Manager",
+      "company": "RevX",
+      "location": "Brazil",
+      "tags": [
+        "exec",
+        "design",
+        "marketing",
+        "mobile"
+      ],
+      "link": "https://remoteOK.com/remote-jobs/remote-senior-account-manager-revx-1139342"
+    },
+    {
+      "title": "Customer Engineering Manager",
+      "company": "BrowserStack",
+      "location": "Asia",
+      "tags": [
+        "devops"
+      ],
+      "link": "https://remoteOK.com/remote-jobs/remote-customer-engineering-manager-browserstack-1139337"
+    }
+  ]
+}

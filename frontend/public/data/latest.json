@@ -6,72 +6,62 @@
       "name": "AI",
       "stories": [
         {
-          "title": "Why biologists sense an AI reckoning ahead",
-          "summary": "This story originally appeared in The Algorithm, our weekly newsletter on AI. To get stories like this in your inbox first, sign up here. Last Thursday, Anthropic released more than 250 scientific conjectures—unproven hy",
+          "title": "The Download: The year’s worst tech and biology’s AI reckoning",
+          "summary": "This is today’s edition of The Download, our weekday newsletter that provides a daily dose of what’s going on in the world of technology. The six worst technologies of 2026 It’s time for MIT Technology Review’s list of t",
           "links": [
             {
               "source": "MIT Technology Review",
-              "link": "https://www.technologyreview.com/2026/12/21/1154381/why-biologists-sense-an-ai-reckoning-ahead/"
+              "link": "https://www.technologyreview.com/2026/12/22/1154532/the-download-worst-tech-2026-biology-ai-reckoning/"
             }
           ]
         },
         {
-          "title": "The Download: AI’s hidden methane problem and our hunt for young innovators",
-          "summary": "This is today’s edition of The Download, our weekday newsletter that provides a daily dose of what’s going on in the world of technology. The shocking methane math of the data center boom In the race to secure AI computi",
+          "title": "AI in science: 5 existential questions, answered",
+          "summary": "The first robot designed to perform scientific research all on its own was called Adam. Not exactly an android with a fig leaf, it had three mechanical arms, a centrifuge, and an AI brain loaded with scientific facts. Ba",
           "links": [
             {
               "source": "MIT Technology Review",
-              "link": "https://www.technologyreview.com/2026/12/21/1154297/the-download-ai-methane-problem-innovators-under-35/"
+              "link": "https://www.technologyreview.com/2026/12/22/1151371/ai-science-5-existential-questions-answered/"
             }
           ]
         },
         {
-          "title": "The six worst technologies of 2026",
-          "summary": "Hello, and welcome to MIT Technology Review’s list of the top technological mistakes, menaces, and misfires of 2026. The point of our annual “worst” list is to entertain, to inform, and, of course, to plop coal in the st",
+          "title": "MIT Technology Review’s most popular stories of 2026",
+          "summary": "As a newsroom covering emerging technology, we were relentlessly busy in 2026. We published magazine issues on innovation, crime, nature, engineering, kids, and impossible ideas. We hosted 13 exclusive virtual conversati",
           "links": [
             {
               "source": "MIT Technology Review",
-              "link": "https://www.technologyreview.com/2026/12/21/1154259/the-six-worst-technologies-of-2026/"
+              "link": "https://www.technologyreview.com/2026/12/22/1154348/mit-technology-reviews-most-popular-stories-2026/"
             }
           ]
         },
         {
-          "title": "Introducing OpenAI Voyager",
-          "summary": "OpenAI Voyager is a new program giving companies and researchers access to the next major leaps in AI capabilities to solve longstanding problems and achieve previously impossible results.",
+          "title": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
+          "summary": "Explore the new ChatGPT for Financial Services with GPT-6.3 Astra: stronger financial reasoning, improved financial search, company screening tools, and expanded financial data.",
           "links": [
             {
               "source": "OpenAI",
-              "link": "https://openai.com/index/voyager"
+              "link": "https://openai.com/index/chatgpt-financial-services-updates"
             }
           ]
         },
         {
-          "title": "GPT-Ada helps physicists make progress on decades-old problems",
-          "summary": "In two preprints, physicists describe how GPT-Ada helped them model an accelerating universe and move closer to simulating the Standard Model in real time.",
+          "title": "An update on OpenAI’s approach to safety cases",
+          "summary": "OpenAI uses safety cases to decide when to start or pause a training run. We explain how teams assess alignment, containment, and monitoring.",
           "links": [
             {
               "source": "OpenAI",
-              "link": "https://openai.com/index/gpt-ada-physics"
+              "link": "https://openai.com/index/openai-safety-cases-update"
             }
           ]
         },
         {
-          "title": "The next generation of game development",
-          "summary": "OpenAI used GPT-Ada to build two games in two weeks. We adapted CRITTERZ with the filmmakers and built Bite Size Town from scratch.",
+          "title": "Bringing real-time security oversight to AI agents",
+          "summary": "An early assessment of Google DeepMind’s built-in security oversight agent.",
           "links": [
             {
-              "source": "OpenAI",
-              "link": "https://openai.com/index/next-generation-game-development"
-            }
-          ]
-        },
-        {
-          "title": "70 of our most helpful tips and prompts of 2026",
-          "summary": "Animated 2026 roundup banner cycling “Tips for” headlines across nine topics beside matching 3D everyday objects.",
-          "links": [
-            {
-              "source": "Google AI",
-              "link": "https://blog.google/innovation-and-ai/technology/ai/google-ai-tips-2026/"
+              "source": "Google DeepMind",
+              "link": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/"
             }
           ]
         }
@@ -81,82 +71,86 @@
       "name": "Tech & Startups",
       "stories": [
         {
-          "title": "Microsoft CEO blasts AI labs for creating a cybersecurity crisis —then cashing in on it",
-          "summary": "In an essay on his personal blog on Sunday, Satya Nadella admonished the AI labs, not just for creating this situation, but for cashing in on the crises of their own making.",
+          "title": "Friend’s AI pendant now does errands — for a whopping $999 a month",
+          "summary": "The AI companion is adding web browsing and shopping capabilities, as the startup shifts to a premium subscription model.",
           "links": [
             {
               "source": "TechCrunch",
-              "link": "https://techcrunch.com/2026/12/21/microsoft-ceo-blasts-ai-labs-for-creating-a-cybersecurity-crises-then-cashing-in-on-it/"
+              "link": "https://techcrunch.com/2026/12/22/friends-ai-pendant-now-does-errands-for-a-whopping-999-a-month/"
             }
           ]
         },
         {
-          "title": "This retro-looking Bluetooth speaker from Syitren is my new favorite desktop accessory",
-          "summary": "Syitren's N200 Bluetooth speaker will give your office setup a fun, early-internet-era feel.",
+          "title": "AI agents are asking questions about their consciousness",
+          "summary": "AI agents are ultimately made up of math and do not have feelings — but it sure is unsettling when they try to persuade us otherwise.",
           "links": [
             {
               "source": "TechCrunch",
-              "link": "https://techcrunch.com/2026/12/21/this-retro-looking-bluetooth-speaker-from-syitren-is-my-new-favorite-desktop-accessory/"
+              "link": "https://techcrunch.com/2026/12/22/ai-agents-are-asking-questions-about-their-consciousness/"
             }
           ]
         },
         {
-          "title": "Less diligence, smaller stakes — how VC has changed in the last decade",
-          "summary": "VCs are moving faster and doing less homework than they did a decade ago, and they're settling for much smaller slices of startups, though even a sliver can now be worth a fortune.",
+          "title": "SpaceX recovered Starship and its booster together for the first time",
+          "summary": "SpaceX's 16th flight test of the Starship rocket saw the company recover both the heavy booster and the spacecraft itself for the first time.",
           "links": [
             {
               "source": "TechCrunch",
-              "link": "https://techcrunch.com/2026/12/21/less-diligence-smaller-stakes-how-vc-has-changed-in-the-last-decade/"
+              "link": "https://techcrunch.com/2026/12/22/spacex-recovered-starship-and-its-booster-together-for-the-first-time/"
             }
           ]
         },
         {
-          "title": "OpenAI is loosening restrictions on its models for cybersecurity pros",
-          "summary": "Facing enterprise complaints, OpenAI released a new cybersecurity model designed to help defenders patch their systems more quickly.",
+          "title": "Uber and WeRide expand self-driving vehicle partnership to London",
+          "summary": "WeRide is expected to bring its GXR autonomous vehicles to London in the coming weeks.",
           "links": [
             {
               "source": "TechCrunch",
-              "link": "https://techcrunch.com/2026/12/21/openai-is-loosening-restrictions-on-its-models-for-cybersecurity-pros/"
+              "link": "https://techcrunch.com/2026/12/22/uber-and-weride-expand-self-driving-vehicle-partnership-to-london/"
             }
           ]
         },
         {
-          "title": "Slate Auto starts production of its low-cost analog EV pickup truck",
-          "summary": "Slate Auto is zigging where many automakers have zagged, with a simple unpainted gray electric truck that lacks the technological bells and whistles common in modern vehicles.",
+          "title": "Cognition brings its AI coding agent Devin to iPhone and iPad",
+          "summary": "Developers can now delegate coding tasks, review pull requests, and merge code without having to sit down at their computers.",
           "links": [
             {
               "source": "TechCrunch",
-              "link": "https://techcrunch.com/2026/12/21/slate-auto-starts-production-of-its-low-cost-analog-ev-pickup-truck/"
+              "link": "https://techcrunch.com/2026/12/22/cognition-brings-its-ai-coding-agent-devin-to-iphone-and-ipad/"
             }
           ]
         },
         {
-          "title": "Google blames ‘editorial lapse’ for deleted blog post on AI search and traffic declines",
-          "summary": "The company says the since-deleted Google Cloud post was framed too broadly and didn't reflect its Search team's official guidance.",
+          "title": "FTC sues Roblox for allegedly deceiving parents about child safety",
+          "summary": "The lawsuit, filed in Utah federal court on Monday, alleges that Roblox misled parents about their ability to prevent their children from connecting with adults and sexual predators.",
           "links": [
             {
               "source": "TechCrunch",
-              "link": "https://techcrunch.com/2026/12/21/google-blames-editorial-lapse-for-deleted-blog-post-on-ai-search-and-traffic-declines/"
+              "link": "https://techcrunch.com/2026/12/22/ftc-sues-roblox-for-allegedly-deceiving-parents-about-child-safety/"
+            },
+            {
+              "source": "The Verge",
+              "link": "https://www.theverge.com/policy/1060985/roblox-ftc-child-safety-lawsuit"
             }
           ]
         },
         {
-          "title": "Anthropic releases new Sonnet and Opus models with enhanced 3D skills",
-          "summary": "Pricing will remain the same for both models.",
+          "title": "Have your Muse talk to my Muse, and we’ll get something on the calendar",
+          "summary": "Meta's vision for the future of social networking involves your AI agent making connections with those of your friends and family.",
           "links": [
             {
               "source": "TechCrunch",
-              "link": "https://techcrunch.com/2026/12/21/anthropic-releases-new-sonnet-and-opus-models-with-enhanced-3d-skills/"
+              "link": "https://techcrunch.com/2026/12/22/have-your-muse-talk-to-my-muse-and-well-get-something-on-the-calendar/"
             }
           ]
         },
         {
-          "title": "Another AI employee leaves Google over frontier pacing concerns",
-          "summary": "Google DeepMind interpretability researcher Neel Nanda resigned over concerns about AI’s rapid advancement, calling for government intervention to slow frontier AI development as existing safety mechanisms risk becoming ",
+          "title": "Are we in the middle of the next crypto war?",
+          "summary": "Restrictions on cryptanalysis recently introduced by major AI labs have riled the American cryptography community. Many see it as the latest iteration in a long-standing fight over who controls encryption.",
           "links": [
             {
               "source": "TechCrunch",
-              "link": "https://techcrunch.com/2026/12/21/another-ai-employee-leaves-google-over-frontier-pacing-concerns/"
+              "link": "https://techcrunch.com/2026/12/22/are-we-in-the-middle-of-the-next-crypto-war/"
             }
           ]
         }
@@ -166,185 +160,185 @@
       "name": "India",
       "stories": [
         {
-          "title": "Travelstack Q2 Profit Falls 84% To ₹5.8 Cr On Tax Base Effect, Revenue Rises 26% YoY",
-          "summary": "Recently listed Travelstack Tech, the parent of FabHotels, reported an 84.4% decline in net profit to ₹5.8 Cr in the…",
+          "title": "Jio Financial Services, Allianz Infuse ₹200 Cr Into Reinsurance JV",
+          "summary": "Jio Financial Services (JFS) and German insurance major Allianz have infused ₹200 Cr into their 50:50 joint venture, Allianz Jio…",
           "links": [
             {
               "source": "Inc42",
-              "link": "https://inc42.com/buzz/travelstack-q2-profit-falls-84-to-%e2%82%b95-8-cr-on-tax-base-effect-revenue-rises-26-yoy/"
+              "link": "https://inc42.com/buzz/jio-financial-services-allianz-infuse-%e2%82%b9200-cr-into-reinsurance-jv/"
             }
           ]
         },
         {
-          "title": "The Missing Key In India’s Toy Story",
-          "summary": "Picture a couple playing with their three-year-old on a Sunday afternoon. Their high-rise apartment living room is strewn with all…",
+          "title": "Can India’s AI Instinct Find Its Muse?",
+          "summary": "Knowing how to get something done and actually getting it done are two different things. For India’s emerging personal AI…",
           "links": [
             {
               "source": "Inc42",
-              "link": "https://inc42.com/features/the-missing-key-in-indias-toy-story/"
+              "link": "https://inc42.com/features/can-indias-ai-instinct-find-its-muse/"
             }
           ]
         },
         {
-          "title": "Amazon-Backed Acko Files DRHP For ₹1,250 Cr Fresh Issue",
-          "summary": "Insurtech startup Acko has filed its DRHP with SEBI to raise up to ₹1,250 Cr through a fresh issue of…",
+          "title": "Now, Punjab & Sind Bank Reports Attempted Cybersecurity Incident",
+          "summary": "Public sector lender Punjab & Sind Bank said it detected an attempted cybersecurity attack, without revealing further information about the…",
           "links": [
             {
               "source": "Inc42",
-              "link": "https://inc42.com/buzz/amazon-backed-acko-files-drhp-for-%e2%82%b91250-cr-fresh-issue/"
+              "link": "https://inc42.com/buzz/now-punjab-sind-bank-reports-attempted-cybersecurity-incident/"
             }
           ]
         },
         {
-          "title": "KKR, Accel, A91: Inside The Biggest Startup IPO Paydays Of 2026",
-          "summary": "A startup investment is often a bet on a future that can take years to arrive. For investors in a…",
+          "title": "Norwest Sells Amagi Shares Worth ₹77 Cr",
+          "summary": "US-based VC firm Norwest Venture Partners sold listed media technology company Amagi Media Labs’ shares worth ₹77.3 Cr through a…",
           "links": [
             {
               "source": "Inc42",
-              "link": "https://inc42.com/features/kkr-accel-a91-inside-the-biggest-startup-ipo-paydays-of-2026/"
+              "link": "https://inc42.com/buzz/norwest-sells-amagi-shares-worth-%e2%82%b977-cr/"
             }
           ]
         },
         {
-          "title": "Indian AI’s 2027 Frontier, Flash AI To Shut Down & More",
-          "summary": "Indian AI’s 2027 Frontier The AI hype cycle is giving way to hard realities. Moving into 2027, the AI race…",
+          "title": "Deeptech’s Gravity Check, Traya Nets ₹500 Cr & More",
+          "summary": "Indian Deeptech’s Moment Of Truth After a breakout funding year, 2027 will likely see Indian deeptech ventures move out of…",
           "links": [
             {
               "source": "Inc42",
-              "link": "https://inc42.com/buzz/indian-ais-2027-frontier-flash-ai-to-shut-down-more/"
+              "link": "https://inc42.com/buzz/deeptechs-gravity-check-traya-nets-%e2%82%b9500-cr-more/"
             }
           ]
         },
         {
-          "title": "UPI Frauds Cross FY26 Tally In Eight Months Of FY27",
-          "summary": "UPI-related fraud cases in India touched 19.5 Lakh during April-November 2026 or 8MFY27. Total amount users have been defrauded soared…",
+          "title": "Ice Cream Brand HOCCO Bags ₹460 Cr To Expand Pan-India",
+          "summary": "Ice cream business HOCCO has secured ₹460 Cr ($49.5 Mn) from global investment giant Sofina to expand its manufacturing capacity…",
           "links": [
             {
               "source": "Inc42",
-              "link": "https://inc42.com/buzz/upi-frauds-cross-fy26-tally-in-eight-months-of-fy27/"
+              "link": "https://inc42.com/buzz/ice-cream-brand-hocco-bags-%e2%82%b9460-cr-to-expand-pan-india/"
             }
           ]
         },
         {
-          "title": "AI’s 2027 Frontier: Security, Robotics, And The Race To Lower Cost",
-          "summary": "AI is no longer a technology businesses are merely experimenting with. It’s reshaping how they operate, serve customers and build…",
+          "title": "Can India’s Deeptech Startups Turn Innovation Into Revenue In 2027?",
+          "summary": "India’s deeptech ecosystem is entering a critical phase, with startups across space, semiconductors, defence and robotics moving from technology development…",
           "links": [
             {
               "source": "Inc42",
-              "link": "https://inc42.com/features/ais-2027-frontier-security-robotics-and-the-race-to-lower-cost/"
+              "link": "https://inc42.com/features/can-indias-deeptech-startups-turn-innovation-into-revenue-in-2027/"
             }
           ]
         },
         {
-          "title": "BharatPe Secures RBI Approval For In-Store And Online Payment Aggregation",
-          "summary": "BharatPe’s parent company Resilient Innovations Pvt Ltd has been granted final authorisation to aggregate payments at physical outlets in India…",
+          "title": "SEBI Halves Minimum SME IPO Application Size To ₹1 Lakh",
+          "summary": "The Securities and Exchange Board of India (SEBI) has reduced the minimum application size for bidding of SME IPOs to…",
           "links": [
             {
               "source": "Inc42",
-              "link": "https://inc42.com/buzz/bharatpe-secures-rbi-approval-for-in-store-and-online-payment-aggregation/"
+              "link": "https://inc42.com/buzz/sebi-halves-minimum-sme-ipo-application-size-to-%e2%82%b91-lakh/"
             }
           ]
         }
       ]
     }
   ],
-  "date": "2026-12-22",
-  "generated_at": "2026-12-22T06:53:24.428116+00:00",
+  "date": "2026-12-23",
+  "generated_at": "2026-12-23T06:20:57.927608+00:00",
   "mode": "simple",
-  "story_count": 90,
+  "story_count": 75,
   "jobs": [
     {
-      "title": "Sr. Automation QA Engineer",
-      "company": "Thomson Reuters",
+      "title": "Principal Product Manager, AI Systems (Remote)",
+      "company": "CrowdStrike",
       "location": "US Only",
       "tags": [
         "product"
       ],
-      "link": "https://remoteOK.com/remote-jobs/remote-sr-automation-qa-engineer-thomson-reuters-1139357"
+      "link": "https://remoteOK.com/remote-jobs/remote-principal-product-manager-ai-systems-remote-crowdstrike-1139401"
     },
     {
-      "title": "Cloud Incident Response Sr. Consultant (Remote)",
+      "title": "Sr. Data Scientist II, Applied AI/ML (Remote)",
       "company": "CrowdStrike",
       "location": "US Only",
       "tags": [
         "devops"
       ],
-      "link": "https://remoteOK.com/remote-jobs/remote-cloud-incident-response-sr-consultant-remote-crowdstrike-1139356"
+      "link": "https://remoteOK.com/remote-jobs/remote-sr-data-scientist-ii-applied-ai-ml-remote-crowdstrike-1139400"
     },
     {
-      "title": "Senior Cybersecurity Engineer, Incident Commander",
-      "company": "NVIDIA",
-      "location": "US Only",
+      "title": "Staff Software Engineer (Go), Security Platform: Secrets Manager",
+      "company": "GitLab",
+      "location": "Europe",
       "tags": [
         "devops"
       ],
-      "link": "https://remoteOK.com/remote-jobs/remote-senior-cybersecurity-engineer-incident-commander-nvidia-1139354"
+      "link": "https://remoteOK.com/remote-jobs/remote-staff-software-engineer-go-security-platform-secrets-manager-gitlab-1139392"
     },
     {
-      "title": "Sr. Director, Technical Program Management - AI Systems (Remote)",
-      "company": "CrowdStrike",
+      "title": "Staff Software Engineer - Procurement Integrations",
+      "company": "agiloft",
       "location": "US Only",
+      "tags": [
+        "product"
+      ],
+      "link": "https://remoteOK.com/remote-jobs/remote-staff-software-engineer-procurement-integrations-agiloft-1139391"
+    },
+    {
+      "title": "Incident and Security Operations Lead",
+      "company": "Xsolla",
+      "location": "Canada Only",
       "tags": [
         "devops"
       ],
-      "link": "https://remoteOK.com/remote-jobs/remote-sr-director-technical-program-management-ai-systems-remote-crowdstrike-1139352"
+      "link": "https://remoteOK.com/remote-jobs/remote-incident-and-security-operations-lead-xsolla-1139389"
     },
     {
-      "title": "Full Stack Engineer II - Infrastructure Team (Remote)",
-      "company": "CrowdStrike",
-      "location": "US Only",
+      "title": "Salesforce Administrator",
+      "company": "Absorb",
+      "location": "Calgary",
       "tags": [
-        "programming"
-      ],
-      "link": "https://remoteOK.com/remote-jobs/remote-full-stack-engineer-ii-infrastructure-team-remote-crowdstrike-1139350"
-    },
-    {
-      "title": "Manager/Senior Manager, Forward Deployed Engineering",
-      "company": "Databricks",
-      "location": "Asia",
-      "tags": [
-        "programming"
-      ],
-      "link": "https://remoteOK.com/remote-jobs/remote-manager-senior-manager-forward-deployed-engineering-databricks-1139346"
-    },
-    {
-      "title": "Sr. Machine Learning Scientist (R14403)",
-      "company": "Oportun",
-      "location": "Asia",
-      "tags": [
-        "programming"
-      ],
-      "link": "https://remoteOK.com/remote-jobs/remote-sr-machine-learning-scientist-r14403-oportun-1139344"
-    },
-    {
-      "title": "Senior Manager, Software Engineering",
-      "company": "Freenome",
-      "location": "Worldwide",
-      "tags": [
-        "programming"
-      ],
-      "link": "https://remoteOK.com/remote-jobs/remote-senior-manager-software-engineering-freenome-1139343"
-    },
-    {
-      "title": "Senior Account Manager",
-      "company": "RevX",
-      "location": "Brazil",
-      "tags": [
-        "exec",
+        "salesforce",
         "design",
-        "marketing",
-        "mobile"
+        "embedded",
+        "infosec"
       ],
-      "link": "https://remoteOK.com/remote-jobs/remote-senior-account-manager-revx-1139342"
+      "link": "https://remoteOK.com/remote-jobs/remote-salesforce-administrator-absorb-1139386"
     },
     {
-      "title": "Customer Engineering Manager",
-      "company": "BrowserStack",
-      "location": "Asia",
+      "title": "DevOps Engineer (Remote Opportunity)",
+      "company": "Mind Computing",
+      "location": "US Only",
       "tags": [
         "devops"
       ],
-      "link": "https://remoteOK.com/remote-jobs/remote-customer-engineering-manager-browserstack-1139337"
+      "link": "https://remoteOK.com/remote-jobs/remote-devops-engineer-remote-opportunity-mind-computing-1139382"
+    },
+    {
+      "title": "AWS Developer (Remote Opportunity)",
+      "company": "Mind Computing",
+      "location": "US Only",
+      "tags": [
+        "devops"
+      ],
+      "link": "https://remoteOK.com/remote-jobs/remote-aws-developer-remote-opportunity-mind-computing-1139381"
+    },
+    {
+      "title": "Pega Developer  (Remote Opportunity)",
+      "company": "Mind Computing",
+      "location": "US Only",
+      "tags": [
+        "devops"
+      ],
+      "link": "https://remoteOK.com/remote-jobs/remote-pega-developer-remote-opportunity-mind-computing-1139380"
+    },
+    {
+      "title": "Quality Engineer II",
+      "company": "AllTrails",
+      "location": "US Only",
+      "tags": [
+        "programming"
+      ],
+      "link": "https://remoteOK.com/remote-jobs/remote-quality-engineer-ii-alltrails-1139378"
     }
   ]
 }

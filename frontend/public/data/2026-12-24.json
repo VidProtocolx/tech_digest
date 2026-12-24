@@ -1,0 +1,327 @@
+{
+  "overview": "",
+  "top_stories": [],
+  "sections": [
+    {
+      "name": "AI",
+      "stories": [
+        {
+          "title": "The problem with crop-based jet fuel",
+          "summary": "Jet fuel prices have basically doubled over the past year. Wouldn’t it be great if we could just … grow more fuel to power our planes? That’s the promise of some sustainable aviation fuels, or SAFs, which can be made fro",
+          "links": [
+            {
+              "source": "MIT Technology Review",
+              "link": "https://www.technologyreview.com/2026/12/23/1153980/crop-based-jet-fuel-saf/"
+            }
+          ]
+        },
+        {
+          "title": "See the data behind our investigation of deaths at the border",
+          "summary": "Our investigation into why people are dying where some of the country’s most advanced surveillance technology watches the US-Mexico border meant we worked with lots of data. Now, MIT Technology Review is making that data",
+          "links": [
+            {
+              "source": "MIT Technology Review",
+              "link": "https://www.technologyreview.com/2026/12/23/1154595/see-the-data-behind-our-investigation-of-deaths-at-the-border/"
+            }
+          ]
+        },
+        {
+          "title": "Federal surveillance video could reveal the truth about border deaths. But local investigators don’t see it.",
+          "summary": "After his son’s death, Armando Ramírez received a call from the San Diego County Medical Examiner’s Office. The investigator on the phone walked Ramírez through the results of the autopsy. Ramírez knew his son Edson had ",
+          "links": [
+            {
+              "source": "MIT Technology Review",
+              "link": "https://www.technologyreview.com/2026/12/23/1154786/when-migrants-die-near-the-border-federal-surveillance-could-reveal-how-and-who-was-responsible-but-local-investigators-never-find-out/"
+            }
+          ]
+        },
+        {
+          "title": "The Download: Science’s existential AI crisis and the right to know",
+          "summary": "This is today’s edition of The Download, our weekday newsletter that provides a daily dose of what’s going on in the world of technology. How AI is creating an existential crisis in science AI has swept across science, l",
+          "links": [
+            {
+              "source": "MIT Technology Review",
+              "link": "https://www.technologyreview.com/2026/12/23/1154783/the-download-ai-existential-crisis-science-open-records/"
+            }
+          ]
+        },
+        {
+          "title": "This astrophysicist’s techniques could reveal the very first stars",
+          "summary": "Seiji Fujimoto arrived in Copenhagen in the middle of winter in 2019, just before the outbreak of the covid-19 pandemic. With only a few hours of sunlight a day, it was an unnerving transition from his home in Japan. “I ",
+          "links": [
+            {
+              "source": "MIT Technology Review",
+              "link": "https://www.technologyreview.com/2026/12/23/1151461/seiji-fujimoto-astrophysicist-reveal-very-first-stars/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Tech & Startups",
+      "stories": [
+        {
+          "title": "Sam Altman proposes a new federal agency, says AI safety ‘requires the attention of the federal government’",
+          "summary": "\"Models are now smarter than people in some important ways,\" Altman wrote in a post on X.",
+          "links": [
+            {
+              "source": "TechCrunch",
+              "link": "https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/"
+            }
+          ]
+        },
+        {
+          "title": "Tesla delivers its first Cybercab to a private customer",
+          "summary": "The delivery marks the company's first sale of its two-seater robotaxi that lacks a steering wheel or pedals to a private customer, despite an ongoing federal investigation into whether the vehicle meets safety standards",
+          "links": [
+            {
+              "source": "TechCrunch",
+              "link": "https://techcrunch.com/2026/12/23/tesla-delivers-its-first-cybercab-to-a-private-customer/"
+            }
+          ]
+        },
+        {
+          "title": "Inside Anthropic, AI agents run the show and humans try to catch up",
+          "summary": "Anthropic, the first publicly traded AI company, is operated by tens of thousands of agents while humans struggle to catch up, according to employees and two new reports from independent researchers embedded inside the f",
+          "links": [
+            {
+              "source": "TechCrunch",
+              "link": "https://techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up/"
+            }
+          ]
+        },
+        {
+          "title": "Palo Alto Networks to acquire Terra Security to tackle AI security threats",
+          "summary": "Palo Alto Networks said the purchase will help organizations patch security flaws before AI attackers can exploit them.",
+          "links": [
+            {
+              "source": "TechCrunch",
+              "link": "https://techcrunch.com/2026/12/23/palo-alto-networks-to-acquire-terra-security-to-tackle-ai-security-threats/"
+            }
+          ]
+        },
+        {
+          "title": "Cloudflare reports 3,000% jump in cyberattack response calls in December as AI hacking takes off",
+          "summary": "AI-powered hacking tools are allowing attackers, including nation-states, to accelerate their campaigns and exploit overlooked security weaknesses.",
+          "links": [
+            {
+              "source": "TechCrunch",
+              "link": "https://techcrunch.com/2026/12/23/cloudflare-reports-3000-jump-in-cyberattack-response-calls-in-december-as-ai-hacking-takes-off/"
+            }
+          ]
+        },
+        {
+          "title": "Inside Lucid’s factory, where luxury EVs and robotaxis are born side by side",
+          "summary": "The EV maker has shipped its first batch of commercial-ready robotaxis to California, less than 18 months after announcing its partnership with Uber and Nuro.",
+          "links": [
+            {
+              "source": "TechCrunch",
+              "link": "https://techcrunch.com/2026/12/23/inside-lucids-race-to-mass-produce-robotaxis-for-uber/"
+            }
+          ]
+        },
+        {
+          "title": "SpaceX says it deliberately slowed Starlink in Ukraine ‘to prevent misuse’",
+          "summary": "Without providing answers about whether it was Elon Musk, who tweeted that \"Truth is the first casualty in war,\" or Donald Trump who made the call to change how Starlink worked in Ukraine, SpaceX has provided some clarif",
+          "links": [
+            {
+              "source": "The Verge",
+              "link": "https://www.theverge.com/news/1062395/spacex-starlink-ukraine-slowdown"
+            }
+          ]
+        },
+        {
+          "title": "Tesla delivers first steering-wheel-less Cybercab to private buyer",
+          "summary": "A Tesla Cybercab drove itself to real estate agent Matt Holm's home in Austin, Texas today, in what the company is calling the first delivery of a fully driverless vehicle to a private buyer. By driving itself from the G",
+          "links": [
+            {
+              "source": "The Verge",
+              "link": "https://www.theverge.com/transportation/1062349/tesla-first-autonomous-cybercab-private-delivery-austin-mkbhd-bet"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "India",
+      "stories": [
+        {
+          "title": "[Update] Unacademy Cofounders Launch AI, Deeptech Fund Longshot Capital",
+          "summary": "Update | December 24, 2026, 11:00 IST Unacademy cofounders Sumit Jain and Roman Saini have launched Longshot Capital, a venture…",
+          "links": [
+            {
+              "source": "Inc42",
+              "link": "https://inc42.com/buzz/unacademy-cofounders-plan-%e2%82%b9700-cr-ai-deeptech-fund-longshot-capital/"
+            }
+          ]
+        },
+        {
+          "title": "Accel-Backed Scripbox Files IPO Papers Via Confidential Route",
+          "summary": "Accel-backed wealthtech startup Scripbox has filed its DRHP through the confidential route, taking another step towards a public listing. Scripbox…",
+          "links": [
+            {
+              "source": "Inc42",
+              "link": "https://inc42.com/buzz/accel-backed-scripbox-files-ipo-papers-via-confidential-route/"
+            }
+          ]
+        },
+        {
+          "title": "Bank Of Maharashtra Cyber Breach: China, Hong Kong IPs Flagged A Month Earlier",
+          "summary": "Some IP addresses used in the cybersecurity breach at Bank of Maharashtra had been flagged by central agencies and shared…",
+          "links": [
+            {
+              "source": "Inc42",
+              "link": "https://inc42.com/buzz/bank-of-maharashtra-cyber-breach-china-hong-kong-ips-flagged-a-month-earlier/"
+            }
+          ]
+        },
+        {
+          "title": "MobiKwik, Pine Labs, Paytm Fall Up To 6.5% After UPI MDR Update",
+          "summary": "Shares of MobiKwik, Pine Labs, and Paytm fell up to 6.5% in early trade today after the Centre said yesterday…",
+          "links": [
+            {
+              "source": "Inc42",
+              "link": "https://inc42.com/buzz/mobikwik-pine-labs-paytm-fall-up-to-6-5-after-upi-mdr-update/"
+            }
+          ]
+        },
+        {
+          "title": "Ather Revs Up In 2026, The AI Funding Boom & More",
+          "summary": "The Lopsided 2026 E2W Race No longer playing catch up with rival Ola Electric, Ather raced ahead in 2026. Powered…",
+          "links": [
+            {
+              "source": "Inc42",
+              "link": "https://inc42.com/buzz/ather-revs-up-in-2026-the-ai-funding-boom-more/"
+            }
+          ]
+        },
+        {
+          "title": "Govt Defers UPI MDR Rollout, No Clarity On Fresh Timeline",
+          "summary": "After much back and forth, the Centre has officially postponed the implementation of the proposed merchant discount rate (MDR) on…",
+          "links": [
+            {
+              "source": "Inc42",
+              "link": "https://inc42.com/buzz/govt-defers-upi-mdr-rollout-no-clarity-on-fresh-timeline/"
+            }
+          ]
+        },
+        {
+          "title": "Steadview Capital Sells BlueStone Shares Via ₹139 Cr Block Deal",
+          "summary": "Early backer and hedge fund Steadview Capital today sold 18.9 Lakh shares of listed omnichannel jewellery brand BlueStone via an…",
+          "links": [
+            {
+              "source": "Inc42",
+              "link": "https://inc42.com/buzz/steadview-capital-sells-bluestone-shares-via-%e2%82%b9139-cr-block-deal/"
+            }
+          ]
+        },
+        {
+          "title": "Why Less Could Be More For Indian Ecommerce In 2027",
+          "summary": "Sometimes, the bigger a market gets, the narrower the opportunities. India’s ecommerce industry, which is projected to grow from $165…",
+          "links": [
+            {
+              "source": "Inc42",
+              "link": "https://inc42.com/features/why-less-could-be-more-for-indian-ecommerce-in-2027/"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "date": "2026-12-24",
+  "generated_at": "2026-12-24T06:30:07.745042+00:00",
+  "mode": "simple",
+  "story_count": 77,
+  "jobs": [
+    {
+      "title": "System Software Integration and CI Engineer",
+      "company": "NVIDIA",
+      "location": "US Only",
+      "tags": [
+        "devops"
+      ],
+      "link": "https://remoteOK.com/remote-jobs/remote-system-software-integration-and-ci-engineer-nvidia-1139457"
+    },
+    {
+      "title": "Senior Contract Lifecycle Management Administrator",
+      "company": "NVIDIA",
+      "location": "US Only",
+      "tags": [
+        "devops"
+      ],
+      "link": "https://remoteOK.com/remote-jobs/remote-senior-contract-lifecycle-management-administrator-nvidia-1139455"
+    },
+    {
+      "title": "VP, AI Safety",
+      "company": "CrowdStrike",
+      "location": "US Only",
+      "tags": [
+        "devops"
+      ],
+      "link": "https://remoteOK.com/remote-jobs/remote-vp-ai-safety-crowdstrike-1139454"
+    },
+    {
+      "title": "Implementation Engineer - Identity Threat Detection & Response (Remote, IND)",
+      "company": "CrowdStrike",
+      "location": "Asia",
+      "tags": [
+        "devops"
+      ],
+      "link": "https://remoteOK.com/remote-jobs/remote-implementation-engineer-identity-threat-detection-response-remote-ind-crowdstrike-1139453"
+    },
+    {
+      "title": "Senior Forward Deployed Engineer",
+      "company": "Vultr",
+      "location": "US Only",
+      "tags": [
+        "programming"
+      ],
+      "link": "https://remoteOK.com/remote-jobs/remote-senior-forward-deployed-engineer-vultr-1139451"
+    },
+    {
+      "title": "Principal Software Engineer Cloud Networking",
+      "company": "Vultr",
+      "location": "US Only",
+      "tags": [
+        "programming"
+      ],
+      "link": "https://remoteOK.com/remote-jobs/remote-principal-software-engineer-cloud-networking-vultr-1139450"
+    },
+    {
+      "title": "Senior Staff Software Engineer (R14418)",
+      "company": "Oportun",
+      "location": "Asia",
+      "tags": [
+        "programming"
+      ],
+      "link": "https://remoteOK.com/remote-jobs/remote-senior-staff-software-engineer-r14418-oportun-1139447"
+    },
+    {
+      "title": "Staff Software Engineer - Backend",
+      "company": "agiloft",
+      "location": "US Only",
+      "tags": [
+        "product"
+      ],
+      "link": "https://remoteOK.com/remote-jobs/remote-staff-software-engineer-backend-agiloft-1139441"
+    },
+    {
+      "title": "Solutions Engineer Management (India, Bangalore, Remote)",
+      "company": "Broadcom",
+      "location": "Asia",
+      "tags": [
+        "devops"
+      ],
+      "link": "https://remoteOK.com/remote-jobs/remote-solutions-engineer-management-india-bangalore-remote-broadcom-1139438"
+    },
+    {
+      "title": "Audit/Accounting AI Solutions Specialist",
+      "company": "Thomson Reuters",
+      "location": "US Only",
+      "tags": [
+        "finance"
+      ],
+      "link": "https://remoteOK.com/remote-jobs/remote-audit-accounting-ai-solutions-specialist-thomson-reuters-1139431"
+    }
+  ]
+}

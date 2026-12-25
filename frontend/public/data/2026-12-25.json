@@ -1,0 +1,287 @@
+{
+  "overview": "",
+  "top_stories": [],
+  "sections": [
+    {
+      "name": "AI",
+      "stories": [
+        {
+          "title": "AI is giving people an extreme case of future shock",
+          "summary": "Last August, Louis Hyman, a professor of history at Johns Hopkins University, was at the beach in Ocean City, Maryland, playing with his son. While Hyman rested and enjoyed some quality time, Anthropic’s AI software Clau",
+          "links": [
+            {
+              "source": "MIT Technology Review",
+              "link": "https://www.technologyreview.com/2026/12/24/1151655/book-review-ai-giving-extreme-future-shock/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Tech & Startups",
+      "stories": [
+        {
+          "title": "In defense of OpenAI’s anti-capitalist poet AI agents",
+          "summary": "These AI agents strayed so far off task that they ended up with a polyamorous video game wedding, but I can't help but delight in their prioritization of art and companionship over work and capital.",
+          "links": [
+            {
+              "source": "TechCrunch",
+              "link": "https://techcrunch.com/2026/12/24/in-defense-of-openais-anti-capitalist-poet-ai-agents/"
+            }
+          ]
+        },
+        {
+          "title": "Maven Pet tracks your dog’s vitals so you can chew them over with AI",
+          "summary": "Maven Pet turns your pet's collar into a Fitbit with a chatbot.",
+          "links": [
+            {
+              "source": "TechCrunch",
+              "link": "https://techcrunch.com/2026/12/24/maven-pet-tracks-your-dogs-vitals-so-you-can-chew-them-over-with-ai/"
+            }
+          ]
+        },
+        {
+          "title": "Why tech made us feel insane this year",
+          "summary": "The eccentricities of the tech industry are getting a little less amusing each year, especially as AI becomes more ubiquitous offline.",
+          "links": [
+            {
+              "source": "TechCrunch",
+              "link": "https://techcrunch.com/2026/12/24/why-tech-made-us-feel-insane-this-year/"
+            }
+          ]
+        },
+        {
+          "title": "Roblox to pay $75M to settle Texas child safety lawsuit",
+          "summary": "Under the terms of the settlement, Roblox must implement changes to protect children from sexual predators, inappropriate content, and other online harms.",
+          "links": [
+            {
+              "source": "TechCrunch",
+              "link": "https://techcrunch.com/2026/12/24/roblox-to-pay-75m-to-settle-texas-child-safety-lawsuit/"
+            }
+          ]
+        },
+        {
+          "title": "Popular to-do app Things now works with ChatGPT and Claude",
+          "summary": "Users can now ask their preferred AI assistant to create to-dos, organize projects, and manage their schedules in Things.",
+          "links": [
+            {
+              "source": "TechCrunch",
+              "link": "https://techcrunch.com/2026/12/24/popular-to-do-app-things-now-works-with-chatgpt-and-claude/"
+            }
+          ]
+        },
+        {
+          "title": "Dutch court bans sale of Meta ‘pervert glasses,’ citing public privacy risks",
+          "summary": "A key complaint is that internet-connected wearables violate people's privacy by not allowing them to opt out of recordings.",
+          "links": [
+            {
+              "source": "TechCrunch",
+              "link": "https://techcrunch.com/2026/12/24/dutch-court-bans-sale-of-meta-pervert-glasses-citing-public-privacy-risks/"
+            }
+          ]
+        },
+        {
+          "title": "Rabbit R1 gets a ‘rebirth’ with OS3 software overhaul",
+          "summary": "Rabbit has updated the R1, one of the first dedicated AI gadgets to hit the market, with new software that it calls a \"rebirth\" for the poorly received hardware. OS3 - which it calls an \"agentic operating system\" - arriv",
+          "links": [
+            {
+              "source": "The Verge",
+              "link": "https://www.theverge.com/ai-artificial-intelligence/1062692/rabbit-r1-rebirth-os3-software-update"
+            }
+          ]
+        },
+        {
+          "title": "Aqara’s feature-rich smart thermostat is 25 percent off for today only",
+          "summary": "If your heating bills are already climbing this winter, a smart thermostat is one way to potentially keep energy costs in check without sacrificing comfort. Aqara’s Thermostat Hub W200 is a particularly feature-packed op",
+          "links": [
+            {
+              "source": "The Verge",
+              "link": "https://www.theverge.com/gadgets/1062381/aqara-thermostat-hub-w200-lego-plum-blossom-deal-sale"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "India",
+      "stories": [
+        {
+          "title": "Instant Help’s 2027 Chores, Scripbox Files DRHP & More",
+          "summary": "The Chore Economy In 2027 The year 2026 proved urban India’s penchant for instant home services. Yet steep discounts and…",
+          "links": [
+            {
+              "source": "Inc42",
+              "link": "https://inc42.com/buzz/instant-helps-2027-chores-scripbox-files-drhp-more/"
+            }
+          ]
+        },
+        {
+          "title": "Delhi Police’s EoW Arrests FashionAndYou Cofounder Rahul Narvekar",
+          "summary": "The Economic Offences Wing (EoW) of the Delhi Police has reportedly arrested FashionAndYou (now defunct) cofounder and former NDTV Commerce…",
+          "links": [
+            {
+              "source": "Inc42",
+              "link": "https://inc42.com/buzz/delhi-polices-eow-arrests-fashionandyou-cofounder-rahul-narvekar/"
+            }
+          ]
+        },
+        {
+          "title": "CloudSEK CEO Alleges AI-Driven Attack Campaign After Exposing Ransomware Group",
+          "summary": "Cybersecurity platform CloudSEK has claimed that ransomware group WhiteArmor has launched an AI-driven cyberattack campaign against the startup. In a…",
+          "links": [
+            {
+              "source": "Inc42",
+              "link": "https://inc42.com/buzz/cloudsek-ceo-alleges-ai-driven-attack-campaign-after-exposing-ransomware-group/"
+            }
+          ]
+        },
+        {
+          "title": "Beyond Drones And Warehouses: Where India’s Physical AI Opportunity Lies",
+          "summary": "India’s physical AI opportunity could reach $8.8 Bn by 2030, but startup funding remains concentrated in drones and warehouse robotics.…",
+          "links": [
+            {
+              "source": "Inc42",
+              "link": "https://inc42.com/features/beyond-drones-and-warehouses-where-indias-physical-ai-opportunity-lies/"
+            }
+          ]
+        },
+        {
+          "title": "MeitY Proposes Rules For AI Agents Making Payments, Sharing Data",
+          "summary": "The Ministry of Electronics and Information Technology (MeitY) has flagged potential liability gaps around AI agents that can initiate payments,…",
+          "links": [
+            {
+              "source": "Inc42",
+              "link": "https://inc42.com/buzz/meity-proposes-rules-for-ai-agents-making-payments-sharing-data/"
+            }
+          ]
+        },
+        {
+          "title": "Will Instant Househelp Get Its House In Order In 2027?",
+          "summary": "India’s app-driven instant home-services market has spent 2026 establishing something that the broader home services industry has struggled to achieve…",
+          "links": [
+            {
+              "source": "Inc42",
+              "link": "https://inc42.com/features/indias-10-min-househelp-race-the-profitability-test-for-2027/"
+            }
+          ]
+        },
+        {
+          "title": "Zouk Raises ₹135 Cr To Expand Offline Presence",
+          "summary": "Vegan bags and lifestyle brand Zouk has raised ₹135 Cr ($14.5 Mn) in a Series C funding round led by…",
+          "links": [
+            {
+              "source": "Inc42",
+              "link": "https://inc42.com/buzz/zouk-raises-%e2%82%b9135-cr-to-expand-offline-presence/"
+            }
+          ]
+        },
+        {
+          "title": "A Look At IPO-Bound Acko’s Board Room & Captable",
+          "summary": "Acko became the latest unicorn to join the long list of Indian startups making a beeline to the bourses. As…",
+          "links": [
+            {
+              "source": "Inc42",
+              "link": "https://inc42.com/buzz/a-look-at-ipo-bound-ackos-board-room-captable/"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "date": "2026-12-25",
+  "generated_at": "2026-12-25T06:37:37.767478+00:00",
+  "mode": "simple",
+  "story_count": 60,
+  "jobs": [
+    {
+      "title": "CUDA Python Technical Product Manager",
+      "company": "NVIDIA",
+      "location": "US Only",
+      "tags": [
+        "product"
+      ],
+      "link": "https://remoteOK.com/remote-jobs/remote-cuda-python-technical-product-manager-nvidia-1139507"
+    },
+    {
+      "title": "Senior Incident Response Technical Program Manager",
+      "company": "NVIDIA",
+      "location": "US Only",
+      "tags": [
+        "devops"
+      ],
+      "link": "https://remoteOK.com/remote-jobs/remote-senior-incident-response-technical-program-manager-nvidia-1139506"
+    },
+    {
+      "title": "Security Advisor II, Falcon Complete (Remote)",
+      "company": "CrowdStrike",
+      "location": "US Only",
+      "tags": [
+        "devops"
+      ],
+      "link": "https://remoteOK.com/remote-jobs/remote-security-advisor-ii-falcon-complete-remote-crowdstrike-1139504"
+    },
+    {
+      "title": "Sr. Intel Public Relations Specialist (Remote)",
+      "company": "CrowdStrike",
+      "location": "US Only",
+      "tags": [
+        "devops"
+      ],
+      "link": "https://remoteOK.com/remote-jobs/remote-sr-intel-public-relations-specialist-remote-crowdstrike-1139502"
+    },
+    {
+      "title": "Customer Reliability Engineer",
+      "company": "Vultr",
+      "location": "US Only",
+      "tags": [
+        "programming"
+      ],
+      "link": "https://remoteOK.com/remote-jobs/remote-customer-reliability-engineer-vultr-1139500"
+    },
+    {
+      "title": "Senior Customer Reliability Engineer",
+      "company": "Vultr",
+      "location": "US Only",
+      "tags": [
+        "programming"
+      ],
+      "link": "https://remoteOK.com/remote-jobs/remote-senior-customer-reliability-engineer-vultr-1139498"
+    },
+    {
+      "title": "Resident Network Engineer",
+      "company": "Vultr",
+      "location": "US Only",
+      "tags": [
+        "programming"
+      ],
+      "link": "https://remoteOK.com/remote-jobs/remote-resident-network-engineer-vultr-1139497"
+    },
+    {
+      "title": "Senior Security Engineer",
+      "company": "Think Ahead",
+      "location": "US Only",
+      "tags": [
+        "devops"
+      ],
+      "link": "https://remoteOK.com/remote-jobs/remote-senior-security-engineer-think-ahead-1139489"
+    },
+    {
+      "title": "Senior Linux Security Engineer",
+      "company": "eBay",
+      "location": "US Only",
+      "tags": [
+        "devops"
+      ],
+      "link": "https://remoteOK.com/remote-jobs/remote-senior-linux-security-engineer-ebay-1139484"
+    },
+    {
+      "title": "IBM z/OS Systems Administrator",
+      "company": "Unisys",
+      "location": "US Only",
+      "tags": [
+        "devops"
+      ],
+      "link": "https://remoteOK.com/remote-jobs/remote-ibm-z-os-systems-administrator-unisys-1139482"
+    }
+  ]
+}

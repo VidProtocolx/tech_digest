@@ -4,99 +4,88 @@
   "sections": [
     {
       "name": "AI",
-      "stories": [
-        {
-          "title": "Tiny trackers are unlocking the lives of insects",
-          "summary": "In an app on his phone, Jaret Daniels could see the line of small blue dots heading north from central Florida. They started near Gainesville and popped up again near Atlanta, in eastern Tennessee, and finally in southea",
-          "links": [
-            {
-              "source": "MIT Technology Review",
-              "link": "https://www.technologyreview.com/2026/12/25/1151688/tiny-trackers-unlocking-lives-insects/"
-            }
-          ]
-        }
-      ]
+      "stories": []
     },
     {
       "name": "Tech & Startups",
       "stories": [
         {
-          "title": "A look back at the European unicorns of 2026",
-          "summary": "57 new unicorns were born out of Europe in 2026 — more than one a week.",
+          "title": "North Korean crypto hacks are reportedly powered by AI and social engineering",
+          "summary": "vEen before a $6.3 billion hack prompted Binance to pause withdrawals for several days this fall, North Korean hackers had reportedly compromised the computers of at least five workers at the crypto exchange.",
           "links": [
             {
               "source": "TechCrunch",
-              "link": "https://techcrunch.com/2026/12/25/meet-the-new-european-unicorns-of-2026/"
+              "link": "https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering/"
             }
           ]
         },
         {
-          "title": "2026 was the year AI pace-quitting became a thing",
-          "summary": "Forget rage-quitting — AI researchers are pace-quitting over fears that development is outstripping safety, fueling a growing push for regulation that could reshape the race toward superintelligence in 2027 and beyond.",
+          "title": "It’s a tough time for influencers",
+          "summary": "There’s been a sharp downturn in the financial prospects for most influencers.",
           "links": [
             {
               "source": "TechCrunch",
-              "link": "https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing/"
+              "link": "https://techcrunch.com/2026/12/26/its-a-tough-time-for-influencers/"
             }
           ]
         },
         {
-          "title": "I tried Adam Mosseri’s $300 Negroni and unfortunately it’s very good",
-          "summary": "I was tapping idly through Instagram stories earlier this year when a Negroni recipe stopped me in my tracks. Adam Mosseri, Meta's head of Instagram, was the author of the post. He and his friends, it said, had been work",
+          "title": "Study finds AI chatbots abandon safe medical advice when users push back",
+          "summary": "While AI chatbots can offer solid medical advice when first asked, they will often abandon that advice in the face of user resistance, according to a new study.",
+          "links": [
+            {
+              "source": "TechCrunch",
+              "link": "https://techcrunch.com/2026/12/26/study-finds-ai-chatbots-abandon-safe-medical-advice-when-users-push-back/"
+            }
+          ]
+        },
+        {
+          "title": "The 17 top automotive, transportation, space, and defense tech startups from Disrupt Startup Battlefield",
+          "summary": "Every year, TechCrunch’s Startup Battlefield pitch contest draws thousands of applicants. Here is the full list of the auto/transportation and space Startup Battlefield 200 selectees, along with a note on what makes them",
+          "links": [
+            {
+              "source": "TechCrunch",
+              "link": "https://techcrunch.com/2026/12/26/the-17-top-automotive-transportation-space-and-defense-tech-startups-from-disrupt-startup-battlefield/"
+            }
+          ]
+        },
+        {
+          "title": "The 18 top ag, food, energy, and clean tech startups from Disrupt Startup Battlefield",
+          "summary": "Every year, TechCrunch’s Startup Battlefield pitch contest draws thousands of applicants. Here are the best startups in the food/agtech and clean energy categories.",
+          "links": [
+            {
+              "source": "TechCrunch",
+              "link": "https://techcrunch.com/2026/12/26/the-18-top-ag-food-energy-and-clean-tech-startups-from-disrupt-startup-battlefield/"
+            }
+          ]
+        },
+        {
+          "title": "One company says Congress just gave it a green light for deep-sea mining",
+          "summary": "The Trump administration just certified one company's plans to mine the deep sea, the latest step in a contentious saga over what rules would govern such an endeavor. Democrats and lawmakers from other countries have cri",
           "links": [
             {
               "source": "The Verge",
-              "link": "https://www.theverge.com/tech/1060515/meta-instagram-adam-mosseri-negroni"
+              "link": "https://www.theverge.com/report/1062338/deep-sea-mining-battery-minerals-tmc-trump-baaja-permit"
             }
           ]
         },
         {
-          "title": "Jensen Huang and the dark side of the founder myth",
-          "summary": "It was such a transparently bad idea to put Jensen Huang back in charge of Nvidia that I was amused that anyone would advocate for it, and surprised the board actually did it. But Huang himself wanted it - his post about",
+          "title": "Europe finally builds world-class EVs — but will Americans pay the price?",
+          "summary": "Driven gently, the 2027 BMW iX3 50 xDrive can range for a class-whipping 430 miles in the real world, about 130 more than a Tesla Model Y Performance - enough for useful extra hours on the road before you recharge, espec",
           "links": [
             {
               "source": "The Verge",
-              "link": "https://www.theverge.com/ai-artificial-intelligence/1057707/jensen-huang-founder-myth"
+              "link": "https://www.theverge.com/transportation/1061145/europe-evs-bmw-ix3-mercedes-glc-us-tariffs"
             }
           ]
         },
         {
-          "title": "Volkswagen is the canary in China’s automotive coal mine",
-          "summary": "Volkswagen Group is in crisis right now. The German auto giant is reeling from a $6.5 billion quarterly loss - and facing an existential threat that money alone can't fix. Some have even questioned whether it will live t",
-          "links": [
-            {
-              "source": "The Verge",
-              "link": "https://www.theverge.com/transportation/1058612/vw-china-ev-crisis-western-automakers-warning"
-            }
-          ]
-        },
-        {
-          "title": "My smoke alarm expired like a carton of milk—your holiday gadgets don’t have to",
-          "summary": "This holiday season, give the gift of repairability.",
-          "links": [
-            {
-              "source": "Ars Technica",
-              "link": "https://arstechnica.com/gadgets/2026/12/my-smoke-alarm-expired-like-a-carton-of-milk-your-holiday-gadgets-dont-have-to/"
-            }
-          ]
-        },
-        {
-          "title": "Evil Attractor States in LLMs",
-          "summary": "Article URL: https://www.lesswrong.com/posts/Ya4d5kYsj4Epxo4W9/evil-attractor-states-in-llms Comments URL: https://news.ycombinator.com/item?id=51054983 Points: 157 # Comments: 102",
+          "title": "UK Pirate Radio – Archive of British pirate radio stations",
+          "summary": "Article URL: https://ukpirateradio.co.uk/ Comments URL: https://news.ycombinator.com/item?id=51066416 Points: 167 # Comments: 44",
           "links": [
             {
               "source": "Hacker News",
-              "link": "https://www.lesswrong.com/posts/Ya4d5kYsj4Epxo4W9/evil-attractor-states-in-llms"
-            }
-          ]
-        },
-        {
-          "title": "End of an Era",
-          "summary": "Article URL: https://www.highcaffeinecontent.com/blog/20261224-End-Of-An-Era Comments URL: https://news.ycombinator.com/item?id=51054158 Points: 212 # Comments: 201",
-          "links": [
-            {
-              "source": "Hacker News",
-              "link": "https://www.highcaffeinecontent.com/blog/20261224-End-Of-An-Era"
+              "link": "https://ukpirateradio.co.uk/"
             }
           ]
         }
@@ -106,93 +95,159 @@
       "name": "India",
       "stories": [
         {
-          "title": "From Traya To Yu Foods— Indian Startups Raised About $184.7 Mn This Week",
-          "summary": "Indian startup funding activity slowed down further in the fourth week of December. Homegrown new-age tech companies cumulatively raised $184.7…",
+          "title": "Ola’s Financial Troubles Are Coming Full Circle",
+          "summary": "The Ola group’s problems were visible well before December 16, when the company made the headlines for a loan default.…",
           "links": [
             {
               "source": "Inc42",
-              "link": "https://inc42.com/buzz/from-traya-to-yu-foods-indian-startups-raised-about-184-7-mn-this-week/"
+              "link": "https://inc42.com/features/ola-financial-troubles-are-coming-full-circle/"
             }
           ]
         },
         {
-          "title": "Mainrōse Gets Unilever Ventures’ Backing To Take Its Fragrance Bet Beyond Mists",
-          "summary": "A favourite fragrance need not stop at perfume. It can extend to the body wash or lotion a consumer reaches…",
+          "title": "Now, Jio Payments Bank Hit By Alleged ₹3.6 Cr Cyber Fraud: Report",
+          "summary": "Jio Payments Bank has reportedly been hit by an alleged cyber fraud, involving an amount of ₹3.6 Cr. According to…",
           "links": [
             {
               "source": "Inc42",
-              "link": "https://inc42.com/buzz/mainrose-gets-unilever-ventures-backing-to-take-its-fragrance-bet-beyond-mists/"
+              "link": "https://inc42.com/buzz/now-jio-payments-bank-hit-by-alleged-%e2%82%b93-6-cr-cyber-fraud-report/"
             }
           ]
         },
         {
-          "title": "Big Offers, Uneven Rewards: Inside India’s 22 New-Age Tech IPOs Worth ₹32,860 Cr In 2026",
-          "summary": "India’s startup IPO market produced some striking contrasts in 2026. ESDS Software Solution and Tonbo Imaging listed at substantial premiums,…",
+          "title": "India’s Enterprise AI Market Set To Grow 6.5X To $71 Bn By 2030",
+          "summary": "With AI in the loop, the market opportunity to build solutions for enterprises is expected to significantly outweigh the opportunity…",
           "links": [
             {
               "source": "Inc42",
-              "link": "https://inc42.com/features/big-offers-uneven-rewards-inside-indias-22-new-age-tech-ipos-worth-%e2%82%b932860-cr-in-2026/"
+              "link": "https://inc42.com/features/indias-enterprise-ai-market-set-to-grow-6-5x-to-71-bn-by-2030/"
             }
           ]
         },
         {
-          "title": "Rajasthan Takes 100+ Govt Websites Offline After Suspected Ransomware Threat",
-          "summary": "The Rajasthan government took more than 100 websites belonging to its departments, boards, and corporations offline yesterday after detecting early…",
+          "title": "New-Age Tech Stocks Slide This Week, PRISM & Fibe Buck The Trend",
+          "summary": "Most new-age tech stocks under Inc42’s coverage declined during the holiday-shortened week, mirroring weakness in the broader Indian equity market.…",
           "links": [
             {
               "source": "Inc42",
-              "link": "https://inc42.com/buzz/rajasthan-takes-100-govt-websites-offline-after-suspected-ransomware-threat/"
+              "link": "https://inc42.com/buzz/new-age-tech-stocks-slide-this-week-prism-fibe-buck-the-trend/"
             }
           ]
         },
         {
-          "title": "Eternal Gets ₹99 Cr GST Demand Order From Maharashtra Authorities",
-          "summary": "Foodtech major Eternal, the parent company of Zomato and Blinkit, has received a GST demand order of ₹98.51 Cr, including…",
+          "title": "Startup Profitability: Who Turned The Corner In 2026?",
+          "summary": "For years, Paytm and Meesho were among the best-known faces of India’s cash-burning startup economy. Both poured billions of investor…",
           "links": [
             {
               "source": "Inc42",
-              "link": "https://inc42.com/buzz/eternal-gets-%e2%82%b999-cr-gst-demand-order-from-maharashtra-authorities/"
+              "link": "https://inc42.com/features/startup-profitability-who-turned-the-corner-in-2026/"
             }
           ]
         },
         {
-          "title": "What’s Cooking For Indian Food Delivery In 2027?",
-          "summary": "The business of convenience becomes tricky when profitability comes at the cost of affordability. This is the dilemma facing India’s…",
+          "title": "Indian Listed New-Age Tech Company Tracker: Market Cap, Revenue & More",
+          "summary": "For years, we at Inc42 have tracked the Indian tech startup ecosystem and seen it grow from a kid to…",
           "links": [
             {
               "source": "Inc42",
-              "link": "https://inc42.com/features/whats-cooking-for-indian-food-delivery-in-2027/"
+              "link": "https://inc42.com/features/indian-listed-new-age-tech-company-tracker-market-cap-revenue-more/"
             }
           ]
         },
         {
-          "title": "Big Tech’s $81 Bn India AI Bet: Capacity First, Cheaper Compute Later?",
-          "summary": "Amazon, Microsoft, and Google parent Alphabet have announced about $81 Bn in investment plans for India over periods spanning 2026-2030.…",
+          "title": "D2CX Converge Lucknow: Founders Unpack Customer Obsession, Channel Bets And The Road To ₹100 Cr",
+          "summary": "When Inc42’s D2CX Converge arrived in Lucknow on December 9, in partnership with Shadowfax, the conversations reflected a city where…",
           "links": [
             {
               "source": "Inc42",
-              "link": "https://inc42.com/buzz/big-techs-81-bn-india-bet-capacity-first-cheaper-compute-later/"
+              "link": "https://inc42.com/startups/d2cx-converge-lucknow-founders-unpack-customer-obsession-channel-bets-and-the-road-to-%e2%82%b9100-cr/"
             }
           ]
         },
         {
-          "title": "Instant Help’s 2027 Chores, Scripbox Files DRHP & More",
-          "summary": "The Chore Economy In 2027 The year 2026 proved urban India’s penchant for instant home services. Yet steep discounts and…",
+          "title": "2026: The Year Travel Tech Went Off The Beaten Track",
+          "summary": "If one were to sum up 2026 for India’s travel tech players, it would be the year they looked to…",
           "links": [
             {
               "source": "Inc42",
-              "link": "https://inc42.com/buzz/instant-helps-2027-chores-scripbox-files-drhp-more/"
+              "link": "https://inc42.com/features/2026-the-year-travel-tech-went-off-the-beaten-track/"
             }
           ]
         }
       ]
     }
   ],
-  "date": "2026-12-26",
-  "generated_at": "2026-12-26T06:21:23.851818+00:00",
+  "date": "2026-12-27",
+  "generated_at": "2026-12-27T06:10:51.369470+00:00",
   "mode": "simple",
-  "story_count": 41,
+  "story_count": 33,
   "jobs": [
+    {
+      "title": "Director, Federal PPS & Partner Delivery (Remote)",
+      "company": "CrowdStrike",
+      "location": "US Only",
+      "tags": [
+        "devops"
+      ],
+      "link": "https://remoteOK.com/remote-jobs/remote-director-federal-pps-partner-delivery-remote-crowdstrike-1139536"
+    },
+    {
+      "title": "Professional Services Associate Project Manager (Remote)",
+      "company": "CrowdStrike",
+      "location": "US Only",
+      "tags": [
+        "devops"
+      ],
+      "link": "https://remoteOK.com/remote-jobs/remote-professional-services-associate-project-manager-remote-crowdstrike-1139535"
+    },
+    {
+      "title": "Professional Services Technical Operations Engineer- Agentic AI (Remote)",
+      "company": "CrowdStrike",
+      "location": "US Only",
+      "tags": [
+        "devops"
+      ],
+      "link": "https://remoteOK.com/remote-jobs/remote-professional-services-technical-operations-engineer-agentic-ai-remote-crowdstrike-1139534"
+    },
+    {
+      "title": "Senior Marketing Orchestration Manager",
+      "company": "Ping Identity",
+      "location": "US Only",
+      "tags": [
+        "devops"
+      ],
+      "link": "https://remoteOK.com/remote-jobs/remote-senior-marketing-orchestration-manager-ping-identity-1139533"
+    },
+    {
+      "title": "Staff Machine Learning Scientist (R14406)",
+      "company": "Oportun",
+      "location": "Worldwide",
+      "tags": [
+        "product"
+      ],
+      "link": "https://remoteOK.com/remote-jobs/remote-staff-machine-learning-scientist-r14406-oportun-1139531"
+    },
+    {
+      "title": "Full Stack Software Engineer",
+      "company": "SkyCell AG",
+      "location": "Remote",
+      "tags": [
+        "full stack",
+        "dev",
+        "design",
+        "react"
+      ],
+      "link": "https://remoteOK.com/remote-jobs/remote-full-stack-software-engineer-skycell-ag-1139530"
+    },
+    {
+      "title": "Program Manager, Customer Data & AI Enablement",
+      "company": "Thomson Reuters",
+      "location": "Canada Only",
+      "tags": [
+        "devops"
+      ],
+      "link": "https://remoteOK.com/remote-jobs/remote-program-manager-customer-data-ai-enablement-thomson-reuters-1139529"
+    },
     {
       "title": "Platform Professional Services Architect (Remote, MEX)",
       "company": "CrowdStrike",
@@ -219,69 +274,6 @@
         "programming"
       ],
       "link": "https://remoteOK.com/remote-jobs/remote-engineering-manager-trigger-and-catalogue-gitlab-1139521"
-    },
-    {
-      "title": "AI/ML Engineer",
-      "company": "Solvative",
-      "location": "Asia",
-      "tags": [
-        "programming"
-      ],
-      "link": "https://remoteOK.com/remote-jobs/remote-ai-ml-engineer-solvative-1139508"
-    },
-    {
-      "title": "CUDA Python Technical Product Manager",
-      "company": "NVIDIA",
-      "location": "US Only",
-      "tags": [
-        "product"
-      ],
-      "link": "https://remoteOK.com/remote-jobs/remote-cuda-python-technical-product-manager-nvidia-1139507"
-    },
-    {
-      "title": "Senior Incident Response Technical Program Manager",
-      "company": "NVIDIA",
-      "location": "US Only",
-      "tags": [
-        "devops"
-      ],
-      "link": "https://remoteOK.com/remote-jobs/remote-senior-incident-response-technical-program-manager-nvidia-1139506"
-    },
-    {
-      "title": "Security Advisor II, Falcon Complete (Remote)",
-      "company": "CrowdStrike",
-      "location": "US Only",
-      "tags": [
-        "devops"
-      ],
-      "link": "https://remoteOK.com/remote-jobs/remote-security-advisor-ii-falcon-complete-remote-crowdstrike-1139504"
-    },
-    {
-      "title": "Sr. Intel Public Relations Specialist (Remote)",
-      "company": "CrowdStrike",
-      "location": "US Only",
-      "tags": [
-        "devops"
-      ],
-      "link": "https://remoteOK.com/remote-jobs/remote-sr-intel-public-relations-specialist-remote-crowdstrike-1139502"
-    },
-    {
-      "title": "Customer Reliability Engineer",
-      "company": "Vultr",
-      "location": "US Only",
-      "tags": [
-        "programming"
-      ],
-      "link": "https://remoteOK.com/remote-jobs/remote-customer-reliability-engineer-vultr-1139500"
-    },
-    {
-      "title": "Senior Customer Reliability Engineer",
-      "company": "Vultr",
-      "location": "US Only",
-      "tags": [
-        "programming"
-      ],
-      "link": "https://remoteOK.com/remote-jobs/remote-senior-customer-reliability-engineer-vultr-1139498"
     }
   ]
 }

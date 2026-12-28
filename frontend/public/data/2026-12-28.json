@@ -1,0 +1,290 @@
+{
+  "overview": "",
+  "top_stories": [],
+  "sections": [
+    {
+      "name": "AI",
+      "stories": [
+        {
+          "title": "Dedicated cryptanalysis safeguards for Gemini",
+          "summary": "",
+          "links": [
+            {
+              "source": "Google DeepMind",
+              "link": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Tech & Startups",
+      "stories": [
+        {
+          "title": "Trump warns Republicans that chip export bill would make attack on Taiwan ‘inevitable’",
+          "summary": "A message sent on behalf of President Donald Trump reportedly warned congressional Republicans that new chip export controls “could end up, literally, in World War III.\"",
+          "links": [
+            {
+              "source": "TechCrunch",
+              "link": "https://techcrunch.com/2026/12/27/trump-warns-republicans-that-chip-export-bill-would-make-attack-on-taiwan-inevitable/"
+            }
+          ]
+        },
+        {
+          "title": "Tired of doomscrolling? Try these apps instead",
+          "summary": "It's hard to break the cycle of doomscrolling, but there are plenty of apps that can help you spend more time on content that’s engaging and productive.",
+          "links": [
+            {
+              "source": "TechCrunch",
+              "link": "https://techcrunch.com/2026/12/27/apps-to-distract-you-from-the-endless-cycle-of-doomscrolling/"
+            }
+          ]
+        },
+        {
+          "title": "Elizabeth Holmes has a new legal team",
+          "summary": "Elizabeth Holmes’ longtime law firm says it's withdrawing as the Theranos founder’s legal counsel.",
+          "links": [
+            {
+              "source": "TechCrunch",
+              "link": "https://techcrunch.com/2026/12/27/elizabeth-holmes-has-a-new-legal-team/"
+            }
+          ]
+        },
+        {
+          "title": "Google says it’s adding guardrails to prevent Gemini from weakening cryptography",
+          "summary": "It can be a fraught decision for tech companies to restrict AI model capabilities in the name of safety.",
+          "links": [
+            {
+              "source": "TechCrunch",
+              "link": "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography/"
+            }
+          ]
+        },
+        {
+          "title": "Vodafone says cyberattack affected ‘limited information about some customers’",
+          "summary": "Mobile carrier Vodafone announced that a cyberattack on December 22 compromised “limited information about some customers.\"",
+          "links": [
+            {
+              "source": "TechCrunch",
+              "link": "https://techcrunch.com/2026/12/27/vodafone-says-cyberattack-affected-limited-information-about-some-customers/"
+            }
+          ]
+        },
+        {
+          "title": "Asia-Pacific ends 2026 on high cyber alert",
+          "summary": "Asia ends 2026 on high cyber alert as a suspected AI-assisted attack hits China’s payment sector and a string of data breaches puts millions of people’s personal information at risk across the region.",
+          "links": [
+            {
+              "source": "TechCrunch",
+              "link": "https://techcrunch.com/2026/12/27/asia-pacific-ends-2026-on-high-cyber-alert/"
+            }
+          ]
+        },
+        {
+          "title": "The 21 top consumer, edtech, and social impact startups from Disrupt Startup Battlefield",
+          "summary": "Every year, TechCrunch’s Startup Battlefield pitch contest draws thousands of applicants. Here is the full list of the consumer, edtech, and social impact Startup Battlefield 200 selectees, along with a note on what make",
+          "links": [
+            {
+              "source": "TechCrunch",
+              "link": "https://techcrunch.com/2026/12/27/the-21-top-consumer-edtech-and-social-impact-startups-from-disrupt-startup-battlefield/"
+            }
+          ]
+        },
+        {
+          "title": "The 38 top biotech, pharma, health, and wellness startups from Disrupt Startup Battlefield",
+          "summary": "Every year, TechCrunch’s Startup Battlefield pitch contest draws thousands of applicants. Here is the full list of the biotech and wellness Startup Battlefield 200 selectees, along with a note on what makes them special.",
+          "links": [
+            {
+              "source": "TechCrunch",
+              "link": "https://techcrunch.com/2026/12/27/the-38-top-biotech-pharma-health-and-wellness-startups-from-disrupt-startup-battlefield/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "India",
+      "stories": [
+        {
+          "title": "AI Firms Are Service Providers, Not Intermediaries: Ashwini Vaishnaw",
+          "summary": "The Centre views companies developing generative AI applications as service providers rather than intermediaries, Union Electronics and IT Minister Ashwini…",
+          "links": [
+            {
+              "source": "Inc42",
+              "link": "https://inc42.com/buzz/ai-firms-are-service-providers-not-intermediaries-ashwini-vaishnaw/"
+            }
+          ]
+        },
+        {
+          "title": "Axis Bank Joins Growing List Of Indian Banks Hit By Cyberattacks",
+          "summary": "Axis Bank disclosed a cybersecurity incident yesterday, joining several Indian financial institutions that have reported security incidents in recent weeks.…",
+          "links": [
+            {
+              "source": "Inc42",
+              "link": "https://inc42.com/buzz/axis-bank-joins-growing-list-of-indian-banks-hit-by-cyberattacks/"
+            }
+          ]
+        },
+        {
+          "title": "The Profit Report Card, India’s AI Epicentre & More…",
+          "summary": "Indian Startups’ Profitability Check For years, Paytm and Meesho symbolised India’s cash-burning startup era. In 2026, both flipped the script…",
+          "links": [
+            {
+              "source": "Inc42",
+              "link": "https://inc42.com/buzz/the-profit-report-card-indias-ai-epicentre-more/"
+            }
+          ]
+        },
+        {
+          "title": "Indian Startup IPO Tracker 2026",
+          "summary": "Dalal Street emerged as a founder’s paradise in 2025, with 18 Indian startups listing on the bourses and collectively mopping…",
+          "links": [
+            {
+              "source": "Inc42",
+              "link": "https://inc42.com/features/indian-startup-ipo-tracker-2026/"
+            }
+          ]
+        },
+        {
+          "title": "Startup IPOs In 2027: A Bigger Pipeline, But A Higher Bar",
+          "summary": "Hey, As 2026 comes to a close, India’s startup IPO story is turning into a more interesting chapter. After 18…",
+          "links": [
+            {
+              "source": "Inc42",
+              "link": "https://inc42.com/features/startup-ipos-in-2027-a-bigger-pipeline-but-a-higher-bar/"
+            }
+          ]
+        },
+        {
+          "title": "How AI Startups Are Turning Video Into Searchable, Actionable Data",
+          "summary": "The problem with CCTV is not recording what happens. It’s finding what you are looking for. CCTV cameras in offices…",
+          "links": [
+            {
+              "source": "Inc42",
+              "link": "https://inc42.com/features/how-ai-startups-are-turning-video-into-searchable-actionable-data/"
+            }
+          ]
+        },
+        {
+          "title": "Ola’s Financial Troubles Are Coming Full Circle",
+          "summary": "The Ola group’s problems were visible well before December 16, when the company made the headlines for a loan default.…",
+          "links": [
+            {
+              "source": "Inc42",
+              "link": "https://inc42.com/features/ola-financial-troubles-are-coming-full-circle/"
+            }
+          ]
+        },
+        {
+          "title": "AI has made building cheap. So why are startups still failing?",
+          "summary": "CB Insights looked at more than 400 venture-backed startups that shut down in 2023. Running out of cash was the most common final trigger, but it usually wasn’t the root cause. More than 40% failed because they never fou",
+          "links": [
+            {
+              "source": "YourStory",
+              "link": "https://yourstory.com/2026/12/ai-startups-product-market-fit-customer-timing-venture-capital"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "date": "2026-12-28",
+  "generated_at": "2026-12-28T07:06:04.814930+00:00",
+  "mode": "simple",
+  "story_count": 41,
+  "jobs": [
+    {
+      "title": "Director, Federal PPS & Partner Delivery (Remote)",
+      "company": "CrowdStrike",
+      "location": "US Only",
+      "tags": [
+        "devops"
+      ],
+      "link": "https://remoteOK.com/remote-jobs/remote-director-federal-pps-partner-delivery-remote-crowdstrike-1139536"
+    },
+    {
+      "title": "Professional Services Associate Project Manager (Remote)",
+      "company": "CrowdStrike",
+      "location": "US Only",
+      "tags": [
+        "devops"
+      ],
+      "link": "https://remoteOK.com/remote-jobs/remote-professional-services-associate-project-manager-remote-crowdstrike-1139535"
+    },
+    {
+      "title": "Professional Services Technical Operations Engineer- Agentic AI (Remote)",
+      "company": "CrowdStrike",
+      "location": "US Only",
+      "tags": [
+        "devops"
+      ],
+      "link": "https://remoteOK.com/remote-jobs/remote-professional-services-technical-operations-engineer-agentic-ai-remote-crowdstrike-1139534"
+    },
+    {
+      "title": "Senior Marketing Orchestration Manager",
+      "company": "Ping Identity",
+      "location": "US Only",
+      "tags": [
+        "devops"
+      ],
+      "link": "https://remoteOK.com/remote-jobs/remote-senior-marketing-orchestration-manager-ping-identity-1139533"
+    },
+    {
+      "title": "Staff Machine Learning Scientist (R14406)",
+      "company": "Oportun",
+      "location": "Worldwide",
+      "tags": [
+        "product"
+      ],
+      "link": "https://remoteOK.com/remote-jobs/remote-staff-machine-learning-scientist-r14406-oportun-1139531"
+    },
+    {
+      "title": "Full Stack Software Engineer",
+      "company": "SkyCell AG",
+      "location": "Remote",
+      "tags": [
+        "full stack",
+        "dev",
+        "design",
+        "react"
+      ],
+      "link": "https://remoteOK.com/remote-jobs/remote-full-stack-software-engineer-skycell-ag-1139530"
+    },
+    {
+      "title": "Program Manager, Customer Data & AI Enablement",
+      "company": "Thomson Reuters",
+      "location": "Canada Only",
+      "tags": [
+        "devops"
+      ],
+      "link": "https://remoteOK.com/remote-jobs/remote-program-manager-customer-data-ai-enablement-thomson-reuters-1139529"
+    },
+    {
+      "title": "Platform Professional Services Architect (Remote, MEX)",
+      "company": "CrowdStrike",
+      "location": "North America",
+      "tags": [
+        "devops"
+      ],
+      "link": "https://remoteOK.com/remote-jobs/remote-platform-professional-services-architect-remote-mex-crowdstrike-1139527"
+    },
+    {
+      "title": "Subcontractor Manager - Incident Response Services (Remote)",
+      "company": "CrowdStrike",
+      "location": "US Only",
+      "tags": [
+        "devops"
+      ],
+      "link": "https://remoteOK.com/remote-jobs/remote-subcontractor-manager-incident-response-services-remote-crowdstrike-1139525"
+    },
+    {
+      "title": "Engineering Manager, Trigger and Catalogue",
+      "company": "GitLab",
+      "location": "UK Only",
+      "tags": [
+        "programming"
+      ],
+      "link": "https://remoteOK.com/remote-jobs/remote-engineering-manager-trigger-and-catalogue-gitlab-1139521"
+    }
+  ]
+}

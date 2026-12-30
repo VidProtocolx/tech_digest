@@ -6,32 +6,42 @@
       "name": "AI",
       "stories": [
         {
-          "title": "This invisible light could make indoor air safer",
-          "summary": "Hitching a ride on a microscopic respiratory particle, an influenza virus ventures from an infected person’s lungs. Before anyone else breathes it in, an air filter might capture it, ventilation might carry it outside, o",
+          "title": "How will we know when we’ve found life beyond Earth?",
+          "summary": "MIT Technology Review Explains: Let our writers untangle the complex, messy world of science and technology to help you understand what’s coming next. You can read more from the series here. Fifty years ago, an ungainly ",
           "links": [
             {
               "source": "MIT Technology Review",
-              "link": "https://www.technologyreview.com/2026/12/28/1151713/far-uvc-invisible-light-makes-indoor-air-safer/"
+              "link": "https://www.technologyreview.com/2026/12/29/1152476/biosignatures-how-will-we-know-life-beyond-earth/"
             }
           ]
         },
         {
-          "title": "What’s next in space for 2027",
-          "summary": "In 2027 the world will mark 70 years since the dawn of the space age. It was in October 1957 that the Soviet Union launched Sputnik 1, the first human-made satellite. The USSR had dashed plans for a more sophisticated sa",
+          "title": "Four predictions for cybersecurity in 2027",
+          "summary": "In the final stretch of 2026, it seemed like every day brought news of another outage, breach, vulnerability, or cyberattack. Not even the world’s biggest companies or government agencies were immune. Over a single week ",
           "links": [
             {
               "source": "MIT Technology Review",
-              "link": "https://www.technologyreview.com/2026/12/28/1154199/whats-next-in-space-for-2027/"
+              "link": "https://www.technologyreview.com/2026/12/29/1154954/four-predictions-for-cybersecurity-in-2027/"
             }
           ]
         },
         {
-          "title": "6 ways to stick to your 2027 resolutions with Search",
-          "summary": "Animation with varying color backgrounds and \"2027\". Instead of the 0 there are different products, one at a time, and a Google search bar over each product",
+          "title": "60 of our biggest announcements in 2026",
+          "summary": "Large cream 2026 over a dark grid of animated 3D colored blocks displaying Google product, hardware, and AI launch visuals",
           "links": [
             {
               "source": "Google AI",
-              "link": "https://blog.google/products-and-platforms/products/search/new-years-resolutions-tips-2027/"
+              "link": "https://blog.google/innovation-and-ai/technology/ai/google-announcements-recap-2026/"
+            }
+          ]
+        },
+        {
+          "title": "The latest AI news we announced in December 2026",
+          "summary": "Curved arc highlighting Frontier & creative models above cards for Gemini Titanium, Nano Banana 3, and Lyria 4 on light blue.",
+          "links": [
+            {
+              "source": "Google AI",
+              "link": "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-december-2026/"
             }
           ]
         }
@@ -41,82 +51,82 @@
       "name": "Tech & Startups",
       "stories": [
         {
-          "title": "AI’s gift to workers in 2027 could be more security holes to patch",
-          "summary": "AI hasn't brought a job apocalypse yet, but it's squeezing junior programmers while creating construction work and, potentially, more demand for people to defend against cyber threats.",
+          "title": "Meta has been selling a sunny story about AI, but in private, its chief AI officer painted a different picture",
+          "summary": "If you think anything is private anymore, ask Alexandr Wang how his day is going.",
           "links": [
             {
               "source": "TechCrunch",
-              "link": "https://techcrunch.com/2026/12/28/ais-gift-to-workers-in-2027-could-be-more-security-holes-to-patch/"
+              "link": "https://techcrunch.com/2026/12/29/meta-has-been-selling-a-sunny-story-about-ai-but-in-private-its-chief-ai-officer-painted-a-different-picture/"
             }
           ]
         },
         {
-          "title": "Can a word-guessing game keep AI under control?",
-          "summary": "Perplexity offers a way to accurately measure the capabilities of frontier AI models — but it's not as simple as it sounds.",
+          "title": "We dug, we pestered, we published: our favorite scoops of 2026",
+          "summary": "Below is a list of some of our favorites that covered cybersecurity and defense, AI, EVs and autonomous vehicles, venture capital, and climate tech.",
           "links": [
             {
               "source": "TechCrunch",
-              "link": "https://techcrunch.com/2026/12/28/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/"
+              "link": "https://techcrunch.com/2026/12/29/we-dug-we-pestered-we-published-our-favorite-scoops-of-2026/"
             }
           ]
         },
         {
-          "title": "Megaspeed now faces criminal charges in Singapore",
-          "summary": "Singapore has charged Megaspeed, the company tied to the Nvidia scandal, over the alleged illegal transfer of about $162 million in servers containing Nvidia chips. The case is separate from the U.S. export investigation",
+          "title": "XPeng CEO says humanoid robots could become more profitable than its cars",
+          "summary": "XPeng founder and CEO He Xiaopeng told TechCrunch that he expects the company’s humanoid robotics business to generate more profit than its automotive business within three to four years.",
           "links": [
             {
               "source": "TechCrunch",
-              "link": "https://techcrunch.com/2026/12/28/megaspeed-now-faces-criminal-charges-in-singapore/"
+              "link": "https://techcrunch.com/2026/12/29/xpeng-ceo-says-humanoid-robots-could-become-more-profitable-than-its-cars/"
             }
           ]
         },
         {
-          "title": "When OpenAI ships your roadmap: 5 lessons for AI founders in 2027",
-          "summary": "As OpenAI and Anthropic expand into new markets, a venture capitalist and two tech executives share five lessons for AI startup founders looking to stay competitive and succeed in 2027.",
+          "title": "SpaceX made Future Ventures’ investors a lot of money. Now they want more.",
+          "summary": "Steve Jurvetson and Maryanna Saenko have made their Future Ventures investors a lot of money, largely thanks to SpaceX. And although plenty more people now want in, the two are keeping their new fund small and pouring it",
           "links": [
             {
               "source": "TechCrunch",
-              "link": "https://techcrunch.com/2026/12/28/when-openai-ships-your-roadmap-5-lessons-for-ai-founders-in-2027/"
+              "link": "https://techcrunch.com/2026/12/29/spacex-made-future-ventures-investors-a-lot-of-money-now-they-want-more/"
             }
           ]
         },
         {
-          "title": "Talk softly and carry a smart ring? Six dictation gadgets for the new year",
-          "summary": "Dictation gadgets are coming in different form factors, like rings, keypads, and earbuds.",
+          "title": "Why nuclear startups are supersizing their small modular reactors",
+          "summary": "Nuclear startups are hoping that small modular reactors will bring costs down, but it is still unclear whether the approach will offer a significant cost advantage over conventional nuclear power plants.",
           "links": [
             {
               "source": "TechCrunch",
-              "link": "https://techcrunch.com/2026/12/28/talk-softly-and-carry-a-smart-ring-six-dictation-gadgets-for-the-new-year/"
+              "link": "https://techcrunch.com/2026/12/29/why-nuclear-startups-are-supersizing-their-small-modular-reactors/"
             }
           ]
         },
         {
-          "title": "How Hinge is courting an AI-wary Gen Z",
-          "summary": "Hinge is still growing while the dating app business struggles, and CEO Jackie Jantos says that comes from focusing on what users want, which includes going easy on AI for a wary Gen Z, beefing up safety in India, and ke",
+          "title": "Nvidia’s biggest startup bets since 2023, from AI labs to robots",
+          "summary": "Over the last few years, Nvidia has used its ballooning fortunes to invest in more than 100 AI startups. Here are the semiconductor giant's largest investments.",
           "links": [
             {
               "source": "TechCrunch",
-              "link": "https://techcrunch.com/2026/12/28/how-hinge-is-courting-an-ai-wary-gen-z/"
+              "link": "https://techcrunch.com/2026/12/29/nvidias-ai-empire-a-look-at-its-top-startup-investments/"
             }
           ]
         },
         {
-          "title": "The 16 top e-commerce, retail, marketing, advertising, entertainment, and media startups from Disrupt Startup Battlefield",
-          "summary": "Every year, TechCrunch’s Startup Battlefield pitch contest draws thousands of applicants. Here is the full list of the e-commerce, retail, ad, and entertainment Startup Battlefield 200 selectees, along with a note on wha",
+          "title": "The 18 top logistics and industrial startups from Disrupt Startup Battlefield",
+          "summary": "Every year, TechCrunch’s Startup Battlefield pitch contest draws thousands of applicants. Here is the full list of the 18 logistics and industrial Startup Battlefield 200 selectees, along with a note on what makes them s",
           "links": [
             {
               "source": "TechCrunch",
-              "link": "https://techcrunch.com/2026/12/28/the-16-top-e-commerce-retail-marketing-advertising-entertainment-and-media-startups-from-disrupt-startup-battlefield/"
+              "link": "https://techcrunch.com/2026/12/29/the-18-top-logistics-and-industrial-startups-from-disrupt-startup-battlefield/"
             }
           ]
         },
         {
-          "title": "The 20 top cybersecurity, government, legal, and regulatory startups from Disrupt Startup Battlefield",
-          "summary": "Every year, TechCrunch’s Startup Battlefield pitch contest draws thousands of applicants. Here is the full list of the cybersecurity, legal, and regulatory Startup Battlefield 200 selectees, along with a note on what mak",
+          "title": "AI will get cheaper to use, and pricier to build, in 2027",
+          "summary": "AI investors and founders predict cheaper intelligence, infrastructure consolidation, and pressure on frontier labs’ pricing power in 2027, reshaping how AI companies compete and where investors place their next bets.",
           "links": [
             {
               "source": "TechCrunch",
-              "link": "https://techcrunch.com/2026/12/28/the-20-top-cybersecurity-government-legal-and-regulatory-startups-from-disrupt-startup-battlefield/"
+              "link": "https://techcrunch.com/2026/12/29/ai-will-get-cheaper-to-use-and-pricier-to-build-in-2027/"
             }
           ]
         }
@@ -126,93 +136,156 @@
       "name": "India",
       "stories": [
         {
-          "title": "Microsoft-Backed FarEye Files DRHP For OFS-Only IPO",
-          "summary": "Noida-based logistics SaaS startup FarEye has filed its DRHP for an IPO comprising only an offer for sale (OFS) of…",
+          "title": "Can Battery Smart’s ₹1,650 Cr IPO Clear The Path To Profits?",
+          "summary": "Battery swapping company Battery Smart has built a business around letting commercial EV drivers use batteries without buying them. Its…",
           "links": [
             {
               "source": "Inc42",
-              "link": "https://inc42.com/buzz/microsoft-backed-fareye-files-drhp-for-ofs-only-ipo/"
+              "link": "https://inc42.com/buzz/can-battery-smarts-%e2%82%b91650-cr-ipo-clear-the-path-to-profits/"
             }
           ]
         },
         {
-          "title": "L&T Sets Sights On Gigawatt-Scale AI Facility With NVIDIA Backing",
-          "summary": "Larsen & Toubro (L&T) plans to establish a gigawatt-scale AI computing facility in India through its NVIDIA-backed subsidiary LTN Compute,…",
+          "title": "India’s Defence AI And The Missing Link",
+          "summary": "For a country’s defence forces, having access to more intelligence does not automatically translate to easier decision-making. A drone may…",
           "links": [
             {
               "source": "Inc42",
-              "link": "https://inc42.com/buzz/lt-sets-sights-on-gigawatt-scale-ai-facility-with-nvidia-backing/"
+              "link": "https://inc42.com/features/indias-defence-ai-and-the-missing-link/"
             }
           ]
         },
         {
-          "title": "Ola Electric Surges Over 8% On F&O Entry, Meesho Also Makes The Cut",
-          "summary": "Shares of electric two-wheeler maker Ola Electric rose as much as 8.28% today after the NSE selected it for inclusion…",
+          "title": "Nexus Venture-Backed MoveInSync Files IPO Papers, Eyes ₹320 Cr Fresh Issue",
+          "summary": "Bengaluru-based employee commute solutions provider MoveInSync has filed its DRHP for an IPO comprising a fresh issue of up to…",
           "links": [
             {
               "source": "Inc42",
-              "link": "https://inc42.com/buzz/ola-electric-surges-over-8-on-fo-entry-meesho-also-makes-the-cut/"
+              "link": "https://inc42.com/buzz/nexus-venture-backed-moveinsync-files-ipo-papers-eyes-%e2%82%b9320-cr-fresh-issue/"
             }
           ]
         },
         {
-          "title": "Jeevansathi Hit By Cyber Incident Amid Spate Of Attacks On Indian Firms",
-          "summary": "Naukri parent Info Edge disclosed cybersecurity incidents at its matrimonial platform Jeevansathi and HR tech subsidiary Zwayam Digital, adding to…",
+          "title": "End Of The Road For Minus Zero, FarEye Files DRHP & More",
+          "summary": "Another Startup Bites The Dust It is the end of the road for Minus Zero. Five years after setting out…",
           "links": [
             {
               "source": "Inc42",
-              "link": "https://inc42.com/buzz/jeevansathi-hit-by-cyber-incident-amid-spate-of-attacks-on-indian-firms/"
+              "link": "https://inc42.com/buzz/end-of-the-road-for-minus-zero-fareye-files-drhp-more/"
             }
           ]
         },
         {
-          "title": "Perfios Aims Big AI Win With Small Models",
-          "summary": "Indian banking is fast gearing up for an AI-driven future. They are increasingly deploying AI to assess creditworthiness, process loan…",
+          "title": "How Newtral Is Using AI To End Manufacturers’ Compliance Woes",
+          "summary": "For manufacturers and exporters, compliance is rapidly evolving from a corporate governance priority to a business-critical requirement. As sustainability disclosures,…",
           "links": [
             {
               "source": "Inc42",
-              "link": "https://inc42.com/features/perfios-aims-big-ai-win-with-small-models/"
+              "link": "https://inc42.com/startups/how-newtral-is-using-ai-to-end-manufacturers-compliance-woes/"
             }
           ]
         },
         {
-          "title": "Ecommerce’s New Middleman Problem",
-          "summary": "An online shopper who wants a kurta under ₹2,000 can now ask an AI assistant to shortlist options suitable for…",
+          "title": "Data Breach At Indian Express Exposes Email IDs & Phone Numbers",
+          "summary": "Media publication The Indian Express (Digital) has been hit by a cybersecurity incident. The media portal has informed its subscribers…",
           "links": [
             {
               "source": "Inc42",
-              "link": "https://inc42.com/features/ecommerces-new-middleman-problem/"
+              "link": "https://inc42.com/buzz/data-breach-at-indian-express-exposes-email-ids-phone-numbers/"
             }
           ]
         },
         {
-          "title": "Year Of Hiring Reset, UNMANND Nets $5 Mn & More",
-          "summary": "The 2027 Startup Hiring Reset The Indian startup hiring landscape is undergoing a major shift. Founders are aggressively using AI…",
+          "title": "GainBitcoin Scam: CBI Files Two Chargesheets Against 23 Accused",
+          "summary": "The Central Bureau of Investigation (CBI) has filed two chargesheets against 23 people, including alleged masterminds Ajay Bhardwaj and Vivek…",
           "links": [
             {
               "source": "Inc42",
-              "link": "https://inc42.com/buzz/year-of-hiring-reset-unmannd-nets-5-mn-more/"
+              "link": "https://inc42.com/buzz/gainbitcoin-scam-cbi-files-two-chargesheets-against-23-accused/"
             }
           ]
         },
         {
-          "title": "[Update] MeitY Flags Meta’s Automated Takedowns, Seeks Corrective Action",
-          "summary": "Update | December 28, 20:00 IST The Ministry of Electronics and Information Technology (MeitY) has reportedly raised concerns with Meta…",
+          "title": "Jio Allianz Gets IRDAI Nod To Enter India’s General Insurance Market",
+          "summary": "Jio Allianz, a joint venture (JV) between Jio Financial Services (JFS) and German insurance major Allianz, has received approval from…",
           "links": [
             {
               "source": "Inc42",
-              "link": "https://inc42.com/buzz/update-meity-flags-metas-automated-takedowns-seeks-corrective-action/"
+              "link": "https://inc42.com/buzz/jio-allianz-gets-irdai-nod-to-enter-indias-general-insurance-market/"
             }
           ]
         }
       ]
     }
   ],
-  "date": "2026-12-29",
-  "generated_at": "2026-12-29T07:29:43.362241+00:00",
+  "date": "2026-12-30",
+  "generated_at": "2026-12-30T06:56:08.376220+00:00",
   "mode": "simple",
-  "story_count": 72,
+  "story_count": 71,
   "jobs": [
+    {
+      "title": "Product Manager - AI Inference & Model Serving",
+      "company": "Mirantis",
+      "location": "US Only",
+      "tags": [
+        "product"
+      ],
+      "link": "https://remoteOK.com/remote-jobs/remote-product-manager-ai-inference-model-serving-mirantis-1139563"
+    },
+    {
+      "title": "Product Manager, AI Inference Infrastructure",
+      "company": "Mirantis",
+      "location": "US Only",
+      "tags": [
+        "product"
+      ],
+      "link": "https://remoteOK.com/remote-jobs/remote-product-manager-ai-inference-infrastructure-mirantis-1139562"
+    },
+    {
+      "title": "Specialist Adoption Architect",
+      "company": "Red Hat",
+      "location": "US Only",
+      "tags": [
+        "devops"
+      ],
+      "link": "https://remoteOK.com/remote-jobs/remote-specialist-adoption-architect-red-hat-1139560"
+    },
+    {
+      "title": "Cloud Services Software Engineer",
+      "company": "NVIDIA",
+      "location": "US Only",
+      "tags": [
+        "devops"
+      ],
+      "link": "https://remoteOK.com/remote-jobs/remote-cloud-services-software-engineer-nvidia-1139558"
+    },
+    {
+      "title": "Senior HPC Networking Engineer",
+      "company": "Mirantis",
+      "location": "US Only",
+      "tags": [
+        "customer support"
+      ],
+      "link": "https://remoteOK.com/remote-jobs/remote-senior-hpc-networking-engineer-mirantis-1139549"
+    },
+    {
+      "title": "Principal Specialist Sales Engineer, Zero Trust Branch - South/East Majors",
+      "company": "Zscaler",
+      "location": "US Only",
+      "tags": [
+        "customer support"
+      ],
+      "link": "https://remoteOK.com/remote-jobs/remote-principal-specialist-sales-engineer-zero-trust-branch-south-east-majors-zscaler-1139548"
+    },
+    {
+      "title": "Senior Director of Engineering, Security Solutions (AI-First)",
+      "company": "PDI Technologies",
+      "location": "US Only",
+      "tags": [
+        "programming"
+      ],
+      "link": "https://remoteOK.com/remote-jobs/remote-senior-director-of-engineering-security-solutions-ai-first-pdi-technologies-1139541"
+    },
     {
       "title": "Director, Federal PPS & Partner Delivery (Remote)",
       "company": "CrowdStrike",
@@ -239,72 +312,6 @@
         "devops"
       ],
       "link": "https://remoteOK.com/remote-jobs/remote-professional-services-technical-operations-engineer-agentic-ai-remote-crowdstrike-1139534"
-    },
-    {
-      "title": "Senior Marketing Orchestration Manager",
-      "company": "Ping Identity",
-      "location": "US Only",
-      "tags": [
-        "devops"
-      ],
-      "link": "https://remoteOK.com/remote-jobs/remote-senior-marketing-orchestration-manager-ping-identity-1139533"
-    },
-    {
-      "title": "Staff Machine Learning Scientist (R14406)",
-      "company": "Oportun",
-      "location": "Worldwide",
-      "tags": [
-        "product"
-      ],
-      "link": "https://remoteOK.com/remote-jobs/remote-staff-machine-learning-scientist-r14406-oportun-1139531"
-    },
-    {
-      "title": "Full Stack Software Engineer",
-      "company": "SkyCell AG",
-      "location": "Remote",
-      "tags": [
-        "full stack",
-        "dev",
-        "design",
-        "react"
-      ],
-      "link": "https://remoteOK.com/remote-jobs/remote-full-stack-software-engineer-skycell-ag-1139530"
-    },
-    {
-      "title": "Program Manager, Customer Data & AI Enablement",
-      "company": "Thomson Reuters",
-      "location": "Canada Only",
-      "tags": [
-        "devops"
-      ],
-      "link": "https://remoteOK.com/remote-jobs/remote-program-manager-customer-data-ai-enablement-thomson-reuters-1139529"
-    },
-    {
-      "title": "Platform Professional Services Architect (Remote, MEX)",
-      "company": "CrowdStrike",
-      "location": "North America",
-      "tags": [
-        "devops"
-      ],
-      "link": "https://remoteOK.com/remote-jobs/remote-platform-professional-services-architect-remote-mex-crowdstrike-1139527"
-    },
-    {
-      "title": "Subcontractor Manager - Incident Response Services (Remote)",
-      "company": "CrowdStrike",
-      "location": "US Only",
-      "tags": [
-        "devops"
-      ],
-      "link": "https://remoteOK.com/remote-jobs/remote-subcontractor-manager-incident-response-services-remote-crowdstrike-1139525"
-    },
-    {
-      "title": "Engineering Manager, Trigger and Catalogue",
-      "company": "GitLab",
-      "location": "UK Only",
-      "tags": [
-        "programming"
-      ],
-      "link": "https://remoteOK.com/remote-jobs/remote-engineering-manager-trigger-and-catalogue-gitlab-1139521"
     }
   ]
 }

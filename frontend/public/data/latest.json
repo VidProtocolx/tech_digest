@@ -6,42 +6,32 @@
       "name": "AI",
       "stories": [
         {
-          "title": "How will we know when we’ve found life beyond Earth?",
-          "summary": "MIT Technology Review Explains: Let our writers untangle the complex, messy world of science and technology to help you understand what’s coming next. You can read more from the series here. Fifty years ago, an ungainly ",
+          "title": "Job titles of the future: Neural implant trainer",
+          "summary": "One morning in the summer of 2023, Nicholas Card sat down for the first of 84 training sessions with Casey Harrell, a climate activist whose speech was greatly impaired by amyotrophic lateral sclerosis (ALS). Days earlie",
           "links": [
             {
               "source": "MIT Technology Review",
-              "link": "https://www.technologyreview.com/2026/12/29/1152476/biosignatures-how-will-we-know-life-beyond-earth/"
+              "link": "https://www.technologyreview.com/2026/12/30/1151811/job-titles-nicholas-card-neural-implant-trainer/"
             }
           ]
         },
         {
-          "title": "Four predictions for cybersecurity in 2027",
-          "summary": "In the final stretch of 2026, it seemed like every day brought news of another outage, breach, vulnerability, or cyberattack. Not even the world’s biggest companies or government agencies were immune. Over a single week ",
+          "title": "Here are the climate highs and lows of 2026",
+          "summary": "Covering climate change in any given year requires making sense of a mishmash of advances and setbacks. We’re constantly bombarded with news of technological breakthroughs, market stumbles, policy progress, and worsening",
           "links": [
             {
               "source": "MIT Technology Review",
-              "link": "https://www.technologyreview.com/2026/12/29/1154954/four-predictions-for-cybersecurity-in-2027/"
+              "link": "https://www.technologyreview.com/2026/12/30/1153957/climate-good-news-bad-news-2026/"
             }
           ]
         },
         {
-          "title": "60 of our biggest announcements in 2026",
-          "summary": "Large cream 2026 over a dark grid of animated 3D colored blocks displaying Google product, hardware, and AI launch visuals",
+          "title": "Roundtables: Unveiling the 10 Breakthrough Technologies of 2027",
+          "summary": "Tuesday, January 12, 2027 Each year, MIT Technology Review publishes an annual list of the top ten breakthrough technologies that will have the greatest impact on how we live and work in the future. Join editor in chief ",
           "links": [
             {
-              "source": "Google AI",
-              "link": "https://blog.google/innovation-and-ai/technology/ai/google-announcements-recap-2026/"
-            }
-          ]
-        },
-        {
-          "title": "The latest AI news we announced in December 2026",
-          "summary": "Curved arc highlighting Frontier & creative models above cards for Gemini Titanium, Nano Banana 3, and Lyria 4 on light blue.",
-          "links": [
-            {
-              "source": "Google AI",
-              "link": "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-december-2026/"
+              "source": "MIT Technology Review",
+              "link": "https://www.technologyreview.com/2026/12/30/1154540/roundtables-unveiling-the-10-breakthrough-technologies-of-2027/"
             }
           ]
         }
@@ -51,82 +41,82 @@
       "name": "Tech & Startups",
       "stories": [
         {
-          "title": "Meta has been selling a sunny story about AI, but in private, its chief AI officer painted a different picture",
-          "summary": "If you think anything is private anymore, ask Alexandr Wang how his day is going.",
+          "title": "Is Kalshi stacked against the little guy?",
+          "summary": "Kalshi says everyone gets a fair shake, but a Wall Street Journal investigation suggests some players have a big edge.",
           "links": [
             {
               "source": "TechCrunch",
-              "link": "https://techcrunch.com/2026/12/29/meta-has-been-selling-a-sunny-story-about-ai-but-in-private-its-chief-ai-officer-painted-a-different-picture/"
+              "link": "https://techcrunch.com/2026/12/30/is-kalshi-stacked-against-the-little-guy/"
             }
           ]
         },
         {
-          "title": "We dug, we pestered, we published: our favorite scoops of 2026",
-          "summary": "Below is a list of some of our favorites that covered cybersecurity and defense, AI, EVs and autonomous vehicles, venture capital, and climate tech.",
+          "title": "The worst hacks, breaches, and cyberattacks of 2026",
+          "summary": "From the massive DOGE data breach and the compromise of critical infrastructure to the hack of federal agencies, here are the most damaging security incidents and data breaches of 2026.",
           "links": [
             {
               "source": "TechCrunch",
-              "link": "https://techcrunch.com/2026/12/29/we-dug-we-pestered-we-published-our-favorite-scoops-of-2026/"
+              "link": "https://techcrunch.com/2026/12/30/the-worst-hacks-breaches-and-cyberattacks-of-2026/"
             }
           ]
         },
         {
-          "title": "XPeng CEO says humanoid robots could become more profitable than its cars",
-          "summary": "XPeng founder and CEO He Xiaopeng told TechCrunch that he expects the company’s humanoid robotics business to generate more profit than its automotive business within three to four years.",
+          "title": "Geothermal promises to start reshaping the grid in 2027",
+          "summary": "Geothermal power made big strides in the past year, setting it up for a big 2027.",
           "links": [
             {
               "source": "TechCrunch",
-              "link": "https://techcrunch.com/2026/12/29/xpeng-ceo-says-humanoid-robots-could-become-more-profitable-than-its-cars/"
+              "link": "https://techcrunch.com/2026/12/30/geothermal-promises-to-start-reshaping-the-grid-in-2027/"
             }
           ]
         },
         {
-          "title": "SpaceX made Future Ventures’ investors a lot of money. Now they want more.",
-          "summary": "Steve Jurvetson and Maryanna Saenko have made their Future Ventures investors a lot of money, largely thanks to SpaceX. And although plenty more people now want in, the two are keeping their new fund small and pouring it",
+          "title": "Treating yourself after the holidays? How Oura Ring 5 and RingConn Gen 3 compare",
+          "summary": "While both have plenty to offer, there are differences that could make one a better fit than the other for you.",
           "links": [
             {
               "source": "TechCrunch",
-              "link": "https://techcrunch.com/2026/12/29/spacex-made-future-ventures-investors-a-lot-of-money-now-they-want-more/"
+              "link": "https://techcrunch.com/2026/12/30/treating-yourself-after-the-holidays-how-oura-ring-5-and-ringconn-gen-3-compare/"
             }
           ]
         },
         {
-          "title": "Why nuclear startups are supersizing their small modular reactors",
-          "summary": "Nuclear startups are hoping that small modular reactors will bring costs down, but it is still unclear whether the approach will offer a significant cost advantage over conventional nuclear power plants.",
+          "title": "How to get the AI pop-ups in your Google Docs to go away",
+          "summary": "Here's what you need to do to get those pesky \"write with Gemini\" pop-ups to go away.",
           "links": [
             {
               "source": "TechCrunch",
-              "link": "https://techcrunch.com/2026/12/29/why-nuclear-startups-are-supersizing-their-small-modular-reactors/"
+              "link": "https://techcrunch.com/2026/12/30/how-to-turn-off-ai-in-your-google-docs/"
             }
           ]
         },
         {
-          "title": "Nvidia’s biggest startup bets since 2023, from AI labs to robots",
-          "summary": "Over the last few years, Nvidia has used its ballooning fortunes to invest in more than 100 AI startups. Here are the semiconductor giant's largest investments.",
+          "title": "The 21 top fintech, proptech, smart cities startups from Disrupt Startup Battlefield",
+          "summary": "Every year, TechCrunch’s Startup Battlefield pitch contest draws thousands of applicants. Here is the full list of the 21 fintech, proptech, smart cities Startup Battlefield 200 selectees, along with a note on what makes",
           "links": [
             {
               "source": "TechCrunch",
-              "link": "https://techcrunch.com/2026/12/29/nvidias-ai-empire-a-look-at-its-top-startup-investments/"
+              "link": "https://techcrunch.com/2026/12/30/the-21-top-fintech-proptech-smart-cities-startups-from-disrupt-startup-battlefield/"
             }
           ]
         },
         {
-          "title": "The 18 top logistics and industrial startups from Disrupt Startup Battlefield",
-          "summary": "Every year, TechCrunch’s Startup Battlefield pitch contest draws thousands of applicants. Here is the full list of the 18 logistics and industrial Startup Battlefield 200 selectees, along with a note on what makes them s",
+          "title": "The EPA won’t pull the plug on its online archive just yet",
+          "summary": "After initially setting a December 31st deadline to shutter its searchable web archive , the Environmental Protection Agency (EPA) now says it's going to keep the repository of tens of thousands of historical records ali",
           "links": [
             {
-              "source": "TechCrunch",
-              "link": "https://techcrunch.com/2026/12/29/the-18-top-logistics-and-industrial-startups-from-disrupt-startup-battlefield/"
+              "source": "The Verge",
+              "link": "https://www.theverge.com/policy/1063798/epa-web-archive-delay"
             }
           ]
         },
         {
-          "title": "AI will get cheaper to use, and pricier to build, in 2027",
-          "summary": "AI investors and founders predict cheaper intelligence, infrastructure consolidation, and pressure on frontier labs’ pricing power in 2027, reshaping how AI companies compete and where investors place their next bets.",
+          "title": "Trump signs ban on prediction market gambling involving war and death",
+          "summary": "On Tuesday night, the White House announced that the president has signed new legislation widening the bans on what contracts Commodity Futures Trading Commission (CFTC)-registered prediction markets like Kalshi and Poly",
           "links": [
             {
-              "source": "TechCrunch",
-              "link": "https://techcrunch.com/2026/12/29/ai-will-get-cheaper-to-use-and-pricier-to-build-in-2027/"
+              "source": "The Verge",
+              "link": "https://www.theverge.com/news/1063637/death-bets-prediction-market-law"
             }
           ]
         }
@@ -136,93 +126,165 @@
       "name": "India",
       "stories": [
         {
-          "title": "Can Battery Smart’s ₹1,650 Cr IPO Clear The Path To Profits?",
-          "summary": "Battery swapping company Battery Smart has built a business around letting commercial EV drivers use batteries without buying them. Its…",
+          "title": "[Update] CoinSwitch Seeks FEMA Clarity Amid ED Probe Into ₹47,000 Cr Transactions",
+          "summary": "Update | December 31, 2026, 12:00 IST CoinSwitch has sought clarity on the applicability of FEMA to virtual digital asset…",
           "links": [
             {
               "source": "Inc42",
-              "link": "https://inc42.com/buzz/can-battery-smarts-%e2%82%b91650-cr-ipo-clear-the-path-to-profits/"
+              "link": "https://inc42.com/buzz/coinswitchs-%e2%82%b947000-cr-cross-border-crypto-transactions-under-ed-radar/"
             }
           ]
         },
         {
-          "title": "India’s Defence AI And The Missing Link",
-          "summary": "For a country’s defence forces, having access to more intelligence does not automatically translate to easier decision-making. A drone may…",
+          "title": "Fintech Funding Stays Flat At $2.2 Bn As Deal Count Tanks",
+          "summary": "The fintech sector continued to dominate India’s startup funding charts in 2026, even as investor interest tilted towards lending platforms,…",
           "links": [
             {
               "source": "Inc42",
-              "link": "https://inc42.com/features/indias-defence-ai-and-the-missing-link/"
+              "link": "https://inc42.com/buzz/fintech-funding-stays-flat-at-2-2-bn-as-deal-count-tanks/"
             }
           ]
         },
         {
-          "title": "Nexus Venture-Backed MoveInSync Files IPO Papers, Eyes ₹320 Cr Fresh Issue",
-          "summary": "Bengaluru-based employee commute solutions provider MoveInSync has filed its DRHP for an IPO comprising a fresh issue of up to…",
+          "title": "Zoho Customer Records Copied After Hackers Breach Employee Accounts",
+          "summary": "Enterprise SaaS major Zoho has disclosed a security incident involving the potential exposure of customer information after two of its…",
           "links": [
             {
               "source": "Inc42",
-              "link": "https://inc42.com/buzz/nexus-venture-backed-moveinsync-files-ipo-papers-eyes-%e2%82%b9320-cr-fresh-issue/"
+              "link": "https://inc42.com/buzz/zoho-customer-records-copied-after-hackers-breach-employee-accounts/"
             }
           ]
         },
         {
-          "title": "End Of The Road For Minus Zero, FarEye Files DRHP & More",
-          "summary": "Another Startup Bites The Dust It is the end of the road for Minus Zero. Five years after setting out…",
+          "title": "Bengaluru Retains Startup Funding Crown In 2026, Mumbai Leads IPOs",
+          "summary": "Bengaluru retained its position as India’s most-funded startup hub in 2026, attracting nearly half of the capital raised during the…",
           "links": [
             {
               "source": "Inc42",
-              "link": "https://inc42.com/buzz/end-of-the-road-for-minus-zero-fareye-files-drhp-more/"
+              "link": "https://inc42.com/buzz/bengaluru-retains-startup-funding-crown-in-2026-mumbai-leads-ipos/"
             }
           ]
         },
         {
-          "title": "How Newtral Is Using AI To End Manufacturers’ Compliance Woes",
-          "summary": "For manufacturers and exporters, compliance is rapidly evolving from a corporate governance priority to a business-critical requirement. As sustainability disclosures,…",
+          "title": "Beyond The Big Three: Hyderabad Bucks Startup Funding Slowdown In 2026",
+          "summary": "Hyderabad pulled ahead of India’s other emerging startup hubs in 2026, recording growth in both funding and deal activity. Meanwhile,…",
           "links": [
             {
               "source": "Inc42",
-              "link": "https://inc42.com/startups/how-newtral-is-using-ai-to-end-manufacturers-compliance-woes/"
+              "link": "https://inc42.com/buzz/beyond-the-big-three-hyderabad-bucks-startup-funding-slowdown-in-2026/"
             }
           ]
         },
         {
-          "title": "Data Breach At Indian Express Exposes Email IDs & Phone Numbers",
-          "summary": "Media publication The Indian Express (Digital) has been hit by a cybersecurity incident. The media portal has informed its subscribers…",
+          "title": "Fintech, AI Corner Nearly 40% Of India’s Startup Funding In 2026",
+          "summary": "India’s fintech sector retained its funding crown in 2026, but AI came close to taking it. Fintech startups raised $2.24…",
           "links": [
             {
               "source": "Inc42",
-              "link": "https://inc42.com/buzz/data-breach-at-indian-express-exposes-email-ids-phone-numbers/"
+              "link": "https://inc42.com/startups/fintech-ai-corner-nearly-40-of-indias-startup-funding-in-2026/"
             }
           ]
         },
         {
-          "title": "GainBitcoin Scam: CBI Files Two Chargesheets Against 23 Accused",
-          "summary": "The Central Bureau of Investigation (CBI) has filed two chargesheets against 23 people, including alleged masterminds Ajay Bhardwaj and Vivek…",
+          "title": "Can India Make AI Companies Answer For Their Systems’ Mistakes?",
+          "summary": "An AI assistant that gets an order’s delivery status wrong may inconvenience a customer. One that processes a refund incorrectly…",
           "links": [
             {
               "source": "Inc42",
-              "link": "https://inc42.com/buzz/gainbitcoin-scam-cbi-files-two-chargesheets-against-23-accused/"
+              "link": "https://inc42.com/features/can-india-make-ai-companies-answer-for-their-systems-mistakes/"
             }
           ]
         },
         {
-          "title": "Jio Allianz Gets IRDAI Nod To Enter India’s General Insurance Market",
-          "summary": "Jio Allianz, a joint venture (JV) between Jio Financial Services (JFS) and German insurance major Allianz, has received approval from…",
+          "title": "Will India’s 2026 Startup M&A Revival Carry Into 2027?",
+          "summary": "After two years of subdued activity, mergers and acquisitions (M&As) in the Indian startup ecosystem picked up pace in 2026,…",
           "links": [
             {
               "source": "Inc42",
-              "link": "https://inc42.com/buzz/jio-allianz-gets-irdai-nod-to-enter-indias-general-insurance-market/"
+              "link": "https://inc42.com/buzz/will-indias-2026-startup-ma-revival-carry-into-2027/"
             }
           ]
         }
       ]
     }
   ],
-  "date": "2026-12-30",
-  "generated_at": "2026-12-30T06:56:08.376220+00:00",
+  "date": "2026-12-31",
+  "generated_at": "2026-12-31T06:58:38.269285+00:00",
   "mode": "simple",
-  "story_count": 71,
+  "story_count": 62,
   "jobs": [
+    {
+      "title": "Sales Engineering Director - Emerging Markets",
+      "company": "Zscaler",
+      "location": "EMEA",
+      "tags": [
+        "programming"
+      ],
+      "link": "https://remoteOK.com/remote-jobs/remote-sales-engineering-director-emerging-markets-zscaler-1139589"
+    },
+    {
+      "title": "Lead Salesforce Developer",
+      "company": "Fundingo",
+      "location": "Remote",
+      "tags": [
+        "salesforce",
+        "dev",
+        "design",
+        "infosec"
+      ],
+      "link": "https://remoteOK.com/remote-jobs/remote-lead-salesforce-developer-fundingo-1139586"
+    },
+    {
+      "title": "Principal Enterprise Strategist - Services Engagement",
+      "company": "CDW",
+      "location": "US Only",
+      "tags": [
+        "devops"
+      ],
+      "link": "https://remoteOK.com/remote-jobs/remote-principal-enterprise-strategist-services-engagement-cdw-1139579"
+    },
+    {
+      "title": "Founding Software Engineer",
+      "company": "Neuroscale AI",
+      "location": "Remote",
+      "tags": [
+        "dev",
+        "design",
+        "saas",
+        "react"
+      ],
+      "link": "https://remoteOK.com/remote-jobs/remote-founding-software-engineer-neuroscale-ai-1139578"
+    },
+    {
+      "title": "Staff DevOps Eng",
+      "company": "Ad Hoc",
+      "location": "Mc Lean",
+      "tags": [
+        "design",
+        "ansible",
+        "sys admin",
+        "infosec"
+      ],
+      "link": "https://remoteOK.com/remote-jobs/remote-staff-devops-eng-ad-hoc-1139577"
+    },
+    {
+      "title": "Senior Software Engineer - Distributed Systems Engineer, EDA Infrastructure",
+      "company": "NVIDIA",
+      "location": "US Only",
+      "tags": [
+        "devops"
+      ],
+      "link": "https://remoteOK.com/remote-jobs/remote-senior-software-engineer-distributed-systems-engineer-eda-infrastructure-nvidia-1139576"
+    },
+    {
+      "title": "System Software Engineer",
+      "company": "NVIDIA",
+      "location": "US Only",
+      "tags": [
+        "programming"
+      ],
+      "link": "https://remoteOK.com/remote-jobs/remote-system-software-engineer-nvidia-1139573"
+    },
     {
       "title": "Product Manager - AI Inference & Model Serving",
       "company": "Mirantis",
@@ -249,69 +311,6 @@
         "devops"
       ],
       "link": "https://remoteOK.com/remote-jobs/remote-specialist-adoption-architect-red-hat-1139560"
-    },
-    {
-      "title": "Cloud Services Software Engineer",
-      "company": "NVIDIA",
-      "location": "US Only",
-      "tags": [
-        "devops"
-      ],
-      "link": "https://remoteOK.com/remote-jobs/remote-cloud-services-software-engineer-nvidia-1139558"
-    },
-    {
-      "title": "Senior HPC Networking Engineer",
-      "company": "Mirantis",
-      "location": "US Only",
-      "tags": [
-        "customer support"
-      ],
-      "link": "https://remoteOK.com/remote-jobs/remote-senior-hpc-networking-engineer-mirantis-1139549"
-    },
-    {
-      "title": "Principal Specialist Sales Engineer, Zero Trust Branch - South/East Majors",
-      "company": "Zscaler",
-      "location": "US Only",
-      "tags": [
-        "customer support"
-      ],
-      "link": "https://remoteOK.com/remote-jobs/remote-principal-specialist-sales-engineer-zero-trust-branch-south-east-majors-zscaler-1139548"
-    },
-    {
-      "title": "Senior Director of Engineering, Security Solutions (AI-First)",
-      "company": "PDI Technologies",
-      "location": "US Only",
-      "tags": [
-        "programming"
-      ],
-      "link": "https://remoteOK.com/remote-jobs/remote-senior-director-of-engineering-security-solutions-ai-first-pdi-technologies-1139541"
-    },
-    {
-      "title": "Director, Federal PPS & Partner Delivery (Remote)",
-      "company": "CrowdStrike",
-      "location": "US Only",
-      "tags": [
-        "devops"
-      ],
-      "link": "https://remoteOK.com/remote-jobs/remote-director-federal-pps-partner-delivery-remote-crowdstrike-1139536"
-    },
-    {
-      "title": "Professional Services Associate Project Manager (Remote)",
-      "company": "CrowdStrike",
-      "location": "US Only",
-      "tags": [
-        "devops"
-      ],
-      "link": "https://remoteOK.com/remote-jobs/remote-professional-services-associate-project-manager-remote-crowdstrike-1139535"
-    },
-    {
-      "title": "Professional Services Technical Operations Engineer- Agentic AI (Remote)",
-      "company": "CrowdStrike",
-      "location": "US Only",
-      "tags": [
-        "devops"
-      ],
-      "link": "https://remoteOK.com/remote-jobs/remote-professional-services-technical-operations-engineer-agentic-ai-remote-crowdstrike-1139534"
     }
   ]
 }

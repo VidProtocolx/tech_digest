@@ -1,0 +1,316 @@
+{
+  "overview": "",
+  "top_stories": [],
+  "sections": [
+    {
+      "name": "AI",
+      "stories": [
+        {
+          "title": "Job titles of the future: Neural implant trainer",
+          "summary": "One morning in the summer of 2023, Nicholas Card sat down for the first of 84 training sessions with Casey Harrell, a climate activist whose speech was greatly impaired by amyotrophic lateral sclerosis (ALS). Days earlie",
+          "links": [
+            {
+              "source": "MIT Technology Review",
+              "link": "https://www.technologyreview.com/2026/12/30/1151811/job-titles-nicholas-card-neural-implant-trainer/"
+            }
+          ]
+        },
+        {
+          "title": "Here are the climate highs and lows of 2026",
+          "summary": "Covering climate change in any given year requires making sense of a mishmash of advances and setbacks. We’re constantly bombarded with news of technological breakthroughs, market stumbles, policy progress, and worsening",
+          "links": [
+            {
+              "source": "MIT Technology Review",
+              "link": "https://www.technologyreview.com/2026/12/30/1153957/climate-good-news-bad-news-2026/"
+            }
+          ]
+        },
+        {
+          "title": "Roundtables: Unveiling the 10 Breakthrough Technologies of 2027",
+          "summary": "Tuesday, January 12, 2027 Each year, MIT Technology Review publishes an annual list of the top ten breakthrough technologies that will have the greatest impact on how we live and work in the future. Join editor in chief ",
+          "links": [
+            {
+              "source": "MIT Technology Review",
+              "link": "https://www.technologyreview.com/2026/12/30/1154540/roundtables-unveiling-the-10-breakthrough-technologies-of-2027/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Tech & Startups",
+      "stories": [
+        {
+          "title": "Is Kalshi stacked against the little guy?",
+          "summary": "Kalshi says everyone gets a fair shake, but a Wall Street Journal investigation suggests some players have a big edge.",
+          "links": [
+            {
+              "source": "TechCrunch",
+              "link": "https://techcrunch.com/2026/12/30/is-kalshi-stacked-against-the-little-guy/"
+            }
+          ]
+        },
+        {
+          "title": "The worst hacks, breaches, and cyberattacks of 2026",
+          "summary": "From the massive DOGE data breach and the compromise of critical infrastructure to the hack of federal agencies, here are the most damaging security incidents and data breaches of 2026.",
+          "links": [
+            {
+              "source": "TechCrunch",
+              "link": "https://techcrunch.com/2026/12/30/the-worst-hacks-breaches-and-cyberattacks-of-2026/"
+            }
+          ]
+        },
+        {
+          "title": "Geothermal promises to start reshaping the grid in 2027",
+          "summary": "Geothermal power made big strides in the past year, setting it up for a big 2027.",
+          "links": [
+            {
+              "source": "TechCrunch",
+              "link": "https://techcrunch.com/2026/12/30/geothermal-promises-to-start-reshaping-the-grid-in-2027/"
+            }
+          ]
+        },
+        {
+          "title": "Treating yourself after the holidays? How Oura Ring 5 and RingConn Gen 3 compare",
+          "summary": "While both have plenty to offer, there are differences that could make one a better fit than the other for you.",
+          "links": [
+            {
+              "source": "TechCrunch",
+              "link": "https://techcrunch.com/2026/12/30/treating-yourself-after-the-holidays-how-oura-ring-5-and-ringconn-gen-3-compare/"
+            }
+          ]
+        },
+        {
+          "title": "How to get the AI pop-ups in your Google Docs to go away",
+          "summary": "Here's what you need to do to get those pesky \"write with Gemini\" pop-ups to go away.",
+          "links": [
+            {
+              "source": "TechCrunch",
+              "link": "https://techcrunch.com/2026/12/30/how-to-turn-off-ai-in-your-google-docs/"
+            }
+          ]
+        },
+        {
+          "title": "The 21 top fintech, proptech, smart cities startups from Disrupt Startup Battlefield",
+          "summary": "Every year, TechCrunch’s Startup Battlefield pitch contest draws thousands of applicants. Here is the full list of the 21 fintech, proptech, smart cities Startup Battlefield 200 selectees, along with a note on what makes",
+          "links": [
+            {
+              "source": "TechCrunch",
+              "link": "https://techcrunch.com/2026/12/30/the-21-top-fintech-proptech-smart-cities-startups-from-disrupt-startup-battlefield/"
+            }
+          ]
+        },
+        {
+          "title": "The EPA won’t pull the plug on its online archive just yet",
+          "summary": "After initially setting a December 31st deadline to shutter its searchable web archive , the Environmental Protection Agency (EPA) now says it's going to keep the repository of tens of thousands of historical records ali",
+          "links": [
+            {
+              "source": "The Verge",
+              "link": "https://www.theverge.com/policy/1063798/epa-web-archive-delay"
+            }
+          ]
+        },
+        {
+          "title": "Trump signs ban on prediction market gambling involving war and death",
+          "summary": "On Tuesday night, the White House announced that the president has signed new legislation widening the bans on what contracts Commodity Futures Trading Commission (CFTC)-registered prediction markets like Kalshi and Poly",
+          "links": [
+            {
+              "source": "The Verge",
+              "link": "https://www.theverge.com/news/1063637/death-bets-prediction-market-law"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "India",
+      "stories": [
+        {
+          "title": "[Update] CoinSwitch Seeks FEMA Clarity Amid ED Probe Into ₹47,000 Cr Transactions",
+          "summary": "Update | December 31, 2026, 12:00 IST CoinSwitch has sought clarity on the applicability of FEMA to virtual digital asset…",
+          "links": [
+            {
+              "source": "Inc42",
+              "link": "https://inc42.com/buzz/coinswitchs-%e2%82%b947000-cr-cross-border-crypto-transactions-under-ed-radar/"
+            }
+          ]
+        },
+        {
+          "title": "Fintech Funding Stays Flat At $2.2 Bn As Deal Count Tanks",
+          "summary": "The fintech sector continued to dominate India’s startup funding charts in 2026, even as investor interest tilted towards lending platforms,…",
+          "links": [
+            {
+              "source": "Inc42",
+              "link": "https://inc42.com/buzz/fintech-funding-stays-flat-at-2-2-bn-as-deal-count-tanks/"
+            }
+          ]
+        },
+        {
+          "title": "Zoho Customer Records Copied After Hackers Breach Employee Accounts",
+          "summary": "Enterprise SaaS major Zoho has disclosed a security incident involving the potential exposure of customer information after two of its…",
+          "links": [
+            {
+              "source": "Inc42",
+              "link": "https://inc42.com/buzz/zoho-customer-records-copied-after-hackers-breach-employee-accounts/"
+            }
+          ]
+        },
+        {
+          "title": "Bengaluru Retains Startup Funding Crown In 2026, Mumbai Leads IPOs",
+          "summary": "Bengaluru retained its position as India’s most-funded startup hub in 2026, attracting nearly half of the capital raised during the…",
+          "links": [
+            {
+              "source": "Inc42",
+              "link": "https://inc42.com/buzz/bengaluru-retains-startup-funding-crown-in-2026-mumbai-leads-ipos/"
+            }
+          ]
+        },
+        {
+          "title": "Beyond The Big Three: Hyderabad Bucks Startup Funding Slowdown In 2026",
+          "summary": "Hyderabad pulled ahead of India’s other emerging startup hubs in 2026, recording growth in both funding and deal activity. Meanwhile,…",
+          "links": [
+            {
+              "source": "Inc42",
+              "link": "https://inc42.com/buzz/beyond-the-big-three-hyderabad-bucks-startup-funding-slowdown-in-2026/"
+            }
+          ]
+        },
+        {
+          "title": "Fintech, AI Corner Nearly 40% Of India’s Startup Funding In 2026",
+          "summary": "India’s fintech sector retained its funding crown in 2026, but AI came close to taking it. Fintech startups raised $2.24…",
+          "links": [
+            {
+              "source": "Inc42",
+              "link": "https://inc42.com/startups/fintech-ai-corner-nearly-40-of-indias-startup-funding-in-2026/"
+            }
+          ]
+        },
+        {
+          "title": "Can India Make AI Companies Answer For Their Systems’ Mistakes?",
+          "summary": "An AI assistant that gets an order’s delivery status wrong may inconvenience a customer. One that processes a refund incorrectly…",
+          "links": [
+            {
+              "source": "Inc42",
+              "link": "https://inc42.com/features/can-india-make-ai-companies-answer-for-their-systems-mistakes/"
+            }
+          ]
+        },
+        {
+          "title": "Will India’s 2026 Startup M&A Revival Carry Into 2027?",
+          "summary": "After two years of subdued activity, mergers and acquisitions (M&As) in the Indian startup ecosystem picked up pace in 2026,…",
+          "links": [
+            {
+              "source": "Inc42",
+              "link": "https://inc42.com/buzz/will-indias-2026-startup-ma-revival-carry-into-2027/"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "date": "2026-12-31",
+  "generated_at": "2026-12-31T06:58:38.269285+00:00",
+  "mode": "simple",
+  "story_count": 62,
+  "jobs": [
+    {
+      "title": "Sales Engineering Director - Emerging Markets",
+      "company": "Zscaler",
+      "location": "EMEA",
+      "tags": [
+        "programming"
+      ],
+      "link": "https://remoteOK.com/remote-jobs/remote-sales-engineering-director-emerging-markets-zscaler-1139589"
+    },
+    {
+      "title": "Lead Salesforce Developer",
+      "company": "Fundingo",
+      "location": "Remote",
+      "tags": [
+        "salesforce",
+        "dev",
+        "design",
+        "infosec"
+      ],
+      "link": "https://remoteOK.com/remote-jobs/remote-lead-salesforce-developer-fundingo-1139586"
+    },
+    {
+      "title": "Principal Enterprise Strategist - Services Engagement",
+      "company": "CDW",
+      "location": "US Only",
+      "tags": [
+        "devops"
+      ],
+      "link": "https://remoteOK.com/remote-jobs/remote-principal-enterprise-strategist-services-engagement-cdw-1139579"
+    },
+    {
+      "title": "Founding Software Engineer",
+      "company": "Neuroscale AI",
+      "location": "Remote",
+      "tags": [
+        "dev",
+        "design",
+        "saas",
+        "react"
+      ],
+      "link": "https://remoteOK.com/remote-jobs/remote-founding-software-engineer-neuroscale-ai-1139578"
+    },
+    {
+      "title": "Staff DevOps Eng",
+      "company": "Ad Hoc",
+      "location": "Mc Lean",
+      "tags": [
+        "design",
+        "ansible",
+        "sys admin",
+        "infosec"
+      ],
+      "link": "https://remoteOK.com/remote-jobs/remote-staff-devops-eng-ad-hoc-1139577"
+    },
+    {
+      "title": "Senior Software Engineer - Distributed Systems Engineer, EDA Infrastructure",
+      "company": "NVIDIA",
+      "location": "US Only",
+      "tags": [
+        "devops"
+      ],
+      "link": "https://remoteOK.com/remote-jobs/remote-senior-software-engineer-distributed-systems-engineer-eda-infrastructure-nvidia-1139576"
+    },
+    {
+      "title": "System Software Engineer",
+      "company": "NVIDIA",
+      "location": "US Only",
+      "tags": [
+        "programming"
+      ],
+      "link": "https://remoteOK.com/remote-jobs/remote-system-software-engineer-nvidia-1139573"
+    },
+    {
+      "title": "Product Manager - AI Inference & Model Serving",
+      "company": "Mirantis",
+      "location": "US Only",
+      "tags": [
+        "product"
+      ],
+      "link": "https://remoteOK.com/remote-jobs/remote-product-manager-ai-inference-model-serving-mirantis-1139563"
+    },
+    {
+      "title": "Product Manager, AI Inference Infrastructure",
+      "company": "Mirantis",
+      "location": "US Only",
+      "tags": [
+        "product"
+      ],
+      "link": "https://remoteOK.com/remote-jobs/remote-product-manager-ai-inference-infrastructure-mirantis-1139562"
+    },
+    {
+      "title": "Specialist Adoption Architect",
+      "company": "Red Hat",
+      "location": "US Only",
+      "tags": [
+        "devops"
+      ],
+      "link": "https://remoteOK.com/remote-jobs/remote-specialist-adoption-architect-red-hat-1139560"
+    }
+  ]
+}

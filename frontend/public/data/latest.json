@@ -6,32 +6,12 @@
       "name": "AI",
       "stories": [
         {
-          "title": "Job titles of the future: Neural implant trainer",
-          "summary": "One morning in the summer of 2023, Nicholas Card sat down for the first of 84 training sessions with Casey Harrell, a climate activist whose speech was greatly impaired by amyotrophic lateral sclerosis (ALS). Days earlie",
+          "title": "How Copenhagen charts a path forward for clean shipping",
+          "summary": "Denmark ranks among the top five countries in the Climate Change Performance Index, which tracks nations’ efforts to mitigate warming. But international transport—including shipping—is one of the Scandinavian nation’s la",
           "links": [
             {
               "source": "MIT Technology Review",
-              "link": "https://www.technologyreview.com/2026/12/30/1151811/job-titles-nicholas-card-neural-implant-trainer/"
-            }
-          ]
-        },
-        {
-          "title": "Here are the climate highs and lows of 2026",
-          "summary": "Covering climate change in any given year requires making sense of a mishmash of advances and setbacks. We’re constantly bombarded with news of technological breakthroughs, market stumbles, policy progress, and worsening",
-          "links": [
-            {
-              "source": "MIT Technology Review",
-              "link": "https://www.technologyreview.com/2026/12/30/1153957/climate-good-news-bad-news-2026/"
-            }
-          ]
-        },
-        {
-          "title": "Roundtables: Unveiling the 10 Breakthrough Technologies of 2027",
-          "summary": "Tuesday, January 12, 2027 Each year, MIT Technology Review publishes an annual list of the top ten breakthrough technologies that will have the greatest impact on how we live and work in the future. Join editor in chief ",
-          "links": [
-            {
-              "source": "MIT Technology Review",
-              "link": "https://www.technologyreview.com/2026/12/30/1154540/roundtables-unveiling-the-10-breakthrough-technologies-of-2027/"
+              "link": "https://www.technologyreview.com/2026/12/31/1151823/dispatch-copenhagen-charts-path-clean-shipping/"
             }
           ]
         }
@@ -41,82 +21,82 @@
       "name": "Tech & Startups",
       "stories": [
         {
-          "title": "Is Kalshi stacked against the little guy?",
-          "summary": "Kalshi says everyone gets a fair shake, but a Wall Street Journal investigation suggests some players have a big edge.",
+          "title": "The government squeezes in one more startup stake before 2027",
+          "summary": "The FAA is already paying this AI startup to help untangle air traffic, and now it has a shot at owning up to 10% of it, too.",
           "links": [
             {
               "source": "TechCrunch",
-              "link": "https://techcrunch.com/2026/12/30/is-kalshi-stacked-against-the-little-guy/"
+              "link": "https://techcrunch.com/2026/12/31/the-government-squeezes-in-one-more-startup-stake-before-2027/"
             }
           ]
         },
         {
-          "title": "The worst hacks, breaches, and cyberattacks of 2026",
-          "summary": "From the massive DOGE data breach and the compromise of critical infrastructure to the hack of federal agencies, here are the most damaging security incidents and data breaches of 2026.",
+          "title": "AI is coming up with math that even experts find strange",
+          "summary": "AI may be coming up with ideas of its own now, including a strange new kind of math.",
           "links": [
             {
               "source": "TechCrunch",
-              "link": "https://techcrunch.com/2026/12/30/the-worst-hacks-breaches-and-cyberattacks-of-2026/"
+              "link": "https://techcrunch.com/2026/12/31/ai-is-coming-up-with-math-that-even-experts-find-strange/"
             }
           ]
         },
         {
-          "title": "Geothermal promises to start reshaping the grid in 2027",
-          "summary": "Geothermal power made big strides in the past year, setting it up for a big 2027.",
+          "title": "The AI graveyard: a running list of projects and startups that didn’t make it",
+          "summary": "From Apple's repeatedly delayed Siri AI to OpenAI's messy \"super app\" launch, here's a look at the AI projects that shut down or missed expectations.",
           "links": [
             {
               "source": "TechCrunch",
-              "link": "https://techcrunch.com/2026/12/30/geothermal-promises-to-start-reshaping-the-grid-in-2027/"
+              "link": "https://techcrunch.com/2026/12/31/the-ai-graveyard-a-running-list-of-projects-and-startups-that-didnt-make-it/"
             }
           ]
         },
         {
-          "title": "Treating yourself after the holidays? How Oura Ring 5 and RingConn Gen 3 compare",
-          "summary": "While both have plenty to offer, there are differences that could make one a better fit than the other for you.",
+          "title": "Elizabeth Holmes heads into 2027 still fighting her conviction",
+          "summary": "Elizabeth Holmes wants a do-over, but she'll have to wait until the new year to find out if she gets one.",
           "links": [
             {
               "source": "TechCrunch",
-              "link": "https://techcrunch.com/2026/12/30/treating-yourself-after-the-holidays-how-oura-ring-5-and-ringconn-gen-3-compare/"
+              "link": "https://techcrunch.com/2026/12/31/elizabeth-holmes-heads-into-2027-still-fighting-her-conviction/"
             }
           ]
         },
         {
-          "title": "How to get the AI pop-ups in your Google Docs to go away",
-          "summary": "Here's what you need to do to get those pesky \"write with Gemini\" pop-ups to go away.",
+          "title": "The next wave of fusion power startups promises to do it cheaper and faster",
+          "summary": "AI promises to enable a new wave of fusion startups to make rapid progress on their plans to make commercial power plants.",
           "links": [
             {
               "source": "TechCrunch",
-              "link": "https://techcrunch.com/2026/12/30/how-to-turn-off-ai-in-your-google-docs/"
+              "link": "https://techcrunch.com/2026/12/31/the-next-wave-of-fusion-power-startups-promise-to-do-it-cheaper-and-faster/"
             }
           ]
         },
         {
-          "title": "The 21 top fintech, proptech, smart cities startups from Disrupt Startup Battlefield",
-          "summary": "Every year, TechCrunch’s Startup Battlefield pitch contest draws thousands of applicants. Here is the full list of the 21 fintech, proptech, smart cities Startup Battlefield 200 selectees, along with a note on what makes",
+          "title": "Nearly 190 new unicorns were minted in 2026 — here they are",
+          "summary": "In 2026, AI ignited an investor frenzy, with more startups achieving unicorn status every month. Here's the full list of startups that were minted as unicorns this year.",
           "links": [
             {
               "source": "TechCrunch",
-              "link": "https://techcrunch.com/2026/12/30/the-21-top-fintech-proptech-smart-cities-startups-from-disrupt-startup-battlefield/"
+              "link": "https://techcrunch.com/2026/12/31/nearly-190-new-unicorns-were-minted-in-2026-here-they-are/"
             }
           ]
         },
         {
-          "title": "The EPA won’t pull the plug on its online archive just yet",
-          "summary": "After initially setting a December 31st deadline to shutter its searchable web archive , the Environmental Protection Agency (EPA) now says it's going to keep the repository of tens of thousands of historical records ali",
+          "title": "What made California storms bad enough to postpone the Rose Parade",
+          "summary": "California is reeling from unrelenting rain with a series of storms battering the state through New Years' Day. With the National Weather Service (NWS) forecasting \"extreme rainfall amounts potentially bring[ing] life-th",
           "links": [
             {
               "source": "The Verge",
-              "link": "https://www.theverge.com/policy/1063798/epa-web-archive-delay"
+              "link": "https://www.theverge.com/news/1063877/california-storms-el-nino-rose-parade-new-year"
             }
           ]
         },
         {
-          "title": "Trump signs ban on prediction market gambling involving war and death",
-          "summary": "On Tuesday night, the White House announced that the president has signed new legislation widening the bans on what contracts Commodity Futures Trading Commission (CFTC)-registered prediction markets like Kalshi and Poly",
+          "title": "2026: a year in art on The Verge",
+          "summary": "2026 has been the year of the great data center backlash, the 50th anniversary of Apple, pervert glasses, Mayor Mamdani, and seemingly new AI shake-ups and nonsense every day. We collaborated across The Verge to create a",
           "links": [
             {
               "source": "The Verge",
-              "link": "https://www.theverge.com/news/1063637/death-bets-prediction-market-law"
+              "link": "https://www.theverge.com/tech/1063368/art-2026-best"
             }
           ]
         }
@@ -126,42 +106,42 @@
       "name": "India",
       "stories": [
         {
-          "title": "[Update] CoinSwitch Seeks FEMA Clarity Amid ED Probe Into ₹47,000 Cr Transactions",
-          "summary": "Update | December 31, 2026, 12:00 IST CoinSwitch has sought clarity on the applicability of FEMA to virtual digital asset…",
+          "title": "From 3one4 To Antler: Who Backed The Most Startups In 2026",
+          "summary": "India’s startup funding reached a four-year high of $11.1 Bn in 2026, rising 8% from $10.2 Bn in 2025, according…",
           "links": [
             {
               "source": "Inc42",
-              "link": "https://inc42.com/buzz/coinswitchs-%e2%82%b947000-cr-cross-border-crypto-transactions-under-ed-radar/"
+              "link": "https://inc42.com/buzz/from-3one4-to-antler-who-backed-the-most-startups-in-2026/"
             }
           ]
         },
         {
-          "title": "Fintech Funding Stays Flat At $2.2 Bn As Deal Count Tanks",
-          "summary": "The fintech sector continued to dominate India’s startup funding charts in 2026, even as investor interest tilted towards lending platforms,…",
+          "title": "MoveInSync: A Look At Shareholding Pattern & Key Personnel",
+          "summary": "Earlier this week, employee commute solutions provider MoveInSync Technology Solutions filed its draft red herring prospectus (DRHP) with SEBI for…",
           "links": [
             {
               "source": "Inc42",
-              "link": "https://inc42.com/buzz/fintech-funding-stays-flat-at-2-2-bn-as-deal-count-tanks/"
+              "link": "https://inc42.com/buzz/moveinsync-a-look-at-shareholding-pattern-key-personnel/"
             }
           ]
         },
         {
-          "title": "Zoho Customer Records Copied After Hackers Breach Employee Accounts",
-          "summary": "Enterprise SaaS major Zoho has disclosed a security incident involving the potential exposure of customer information after two of its…",
+          "title": "The Climb To $1 Tn: What 2027 Holds For India’s Startups And Digital Economy",
+          "summary": "2026 was the rebalancing year for Indian startups. 2027 will be the year they start climbing again. That’s Inc42’s thesis…",
           "links": [
             {
               "source": "Inc42",
-              "link": "https://inc42.com/buzz/zoho-customer-records-copied-after-hackers-breach-employee-accounts/"
+              "link": "https://inc42.com/features/2027-outlook-india-startups-and-digital-economy/"
             }
           ]
         },
         {
-          "title": "Bengaluru Retains Startup Funding Crown In 2026, Mumbai Leads IPOs",
-          "summary": "Bengaluru retained its position as India’s most-funded startup hub in 2026, attracting nearly half of the capital raised during the…",
+          "title": "Spinny’s Revenue Jumps 25% YoY To ₹5,820 Cr In FY26",
+          "summary": "Valuedrive Technologies, which operates used-car retail platform Spinny, reported a 24.9% increase in its consolidated operating revenue to ₹5,820.5 Cr…",
           "links": [
             {
               "source": "Inc42",
-              "link": "https://inc42.com/buzz/bengaluru-retains-startup-funding-crown-in-2026-mumbai-leads-ipos/"
+              "link": "https://inc42.com/buzz/spinnys-revenue-jumps-25-yoy-to-%e2%82%b95820-cr-in-fy26/"
             }
           ]
         },
@@ -176,43 +156,79 @@
           ]
         },
         {
-          "title": "Fintech, AI Corner Nearly 40% Of India’s Startup Funding In 2026",
-          "summary": "India’s fintech sector retained its funding crown in 2026, but AI came close to taking it. Fintech startups raised $2.24…",
+          "title": "Electric Two-Wheeler Registrations Fall 21% In Dec, Ola Electric Slips To Eighth Spot",
+          "summary": "Ola Electric slipped to eighth spot in electric two-wheeler (E2W) registrations in December from sixth in November, with River and…",
           "links": [
             {
               "source": "Inc42",
-              "link": "https://inc42.com/startups/fintech-ai-corner-nearly-40-of-indias-startup-funding-in-2026/"
+              "link": "https://inc42.com/buzz/electric-two-wheeler-registrations-fall-21-in-dec-ola-electric-slips-to-eighth-spot/"
             }
           ]
         },
         {
-          "title": "Can India Make AI Companies Answer For Their Systems’ Mistakes?",
-          "summary": "An AI assistant that gets an order’s delivery status wrong may inconvenience a customer. One that processes a refund incorrectly…",
+          "title": "2026 In 10 Charts: The Year AI Took Over Everything",
+          "summary": "Back in 2021, an Indian startup needed little more than an app, users and a growth chart to land a…",
           "links": [
             {
               "source": "Inc42",
-              "link": "https://inc42.com/features/can-india-make-ai-companies-answer-for-their-systems-mistakes/"
+              "link": "https://inc42.com/features/2026-in-10-charts-the-year-ai-took-over-everything/"
             }
           ]
         },
         {
-          "title": "Will India’s 2026 Startup M&A Revival Carry Into 2027?",
-          "summary": "After two years of subdued activity, mergers and acquisitions (M&As) in the Indian startup ecosystem picked up pace in 2026,…",
+          "title": "Fitch Upgrades OYO Parent PRISM’s Rating On Debt Repayment Plan",
+          "summary": "Fitch Ratings has upgraded OYO parent Oravel Stays’ long-term issuer default ratings to ‘B+’ from ‘B’, with a positive outlook,…",
           "links": [
             {
               "source": "Inc42",
-              "link": "https://inc42.com/buzz/will-indias-2026-startup-ma-revival-carry-into-2027/"
+              "link": "https://inc42.com/buzz/fitch-upgrades-oyo-parent-prisms-rating-on-debt-repayment-plan/"
             }
           ]
         }
       ]
     }
   ],
-  "date": "2026-12-31",
-  "generated_at": "2026-12-31T06:58:38.269285+00:00",
+  "date": "2027-01-01",
+  "generated_at": "2027-01-01T07:22:59.644274+00:00",
   "mode": "simple",
-  "story_count": 62,
+  "story_count": 43,
   "jobs": [
+    {
+      "title": "Enterprise Account Director, Department of Defense",
+      "company": "Yubico Inc.",
+      "location": "US Only",
+      "tags": [
+        "devops"
+      ],
+      "link": "https://remoteOK.com/remote-jobs/remote-enterprise-account-director-department-of-defense-yubico-inc-1139611"
+    },
+    {
+      "title": "Sr. Principal Engineer, Frontier Agentic AI (Remote)",
+      "company": "CrowdStrike",
+      "location": "US Only",
+      "tags": [
+        "devops"
+      ],
+      "link": "https://remoteOK.com/remote-jobs/remote-sr-principal-engineer-frontier-agentic-ai-remote-crowdstrike-1139602"
+    },
+    {
+      "title": "DevOps Engineer (US Remote)",
+      "company": "Motorola Solutions",
+      "location": "US Only",
+      "tags": [
+        "devops"
+      ],
+      "link": "https://remoteOK.com/remote-jobs/remote-devops-engineer-us-remote-motorola-solutions-1139601"
+    },
+    {
+      "title": "Senior COBOL Programmer, zOS Mainframe",
+      "company": "Unisys",
+      "location": "US Only",
+      "tags": [
+        "programming"
+      ],
+      "link": "https://remoteOK.com/remote-jobs/remote-senior-cobol-programmer-zos-mainframe-unisys-1139594"
+    },
     {
       "title": "Sales Engineering Director - Emerging Markets",
       "company": "Zscaler",
@@ -275,42 +291,6 @@
         "devops"
       ],
       "link": "https://remoteOK.com/remote-jobs/remote-senior-software-engineer-distributed-systems-engineer-eda-infrastructure-nvidia-1139576"
-    },
-    {
-      "title": "System Software Engineer",
-      "company": "NVIDIA",
-      "location": "US Only",
-      "tags": [
-        "programming"
-      ],
-      "link": "https://remoteOK.com/remote-jobs/remote-system-software-engineer-nvidia-1139573"
-    },
-    {
-      "title": "Product Manager - AI Inference & Model Serving",
-      "company": "Mirantis",
-      "location": "US Only",
-      "tags": [
-        "product"
-      ],
-      "link": "https://remoteOK.com/remote-jobs/remote-product-manager-ai-inference-model-serving-mirantis-1139563"
-    },
-    {
-      "title": "Product Manager, AI Inference Infrastructure",
-      "company": "Mirantis",
-      "location": "US Only",
-      "tags": [
-        "product"
-      ],
-      "link": "https://remoteOK.com/remote-jobs/remote-product-manager-ai-inference-infrastructure-mirantis-1139562"
-    },
-    {
-      "title": "Specialist Adoption Architect",
-      "company": "Red Hat",
-      "location": "US Only",
-      "tags": [
-        "devops"
-      ],
-      "link": "https://remoteOK.com/remote-jobs/remote-specialist-adoption-architect-red-hat-1139560"
     }
   ]
 }
